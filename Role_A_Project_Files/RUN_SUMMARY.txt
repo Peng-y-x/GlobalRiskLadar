@@ -1,0 +1,27 @@
+Archive inventory, first available 15-minute slot through pilot cutoff
+events 405606 ZIPs 37.56 GiB 7291 missing slots
+gkg 405611 ZIPs 2698.28 GiB 7286 missing slots
+mentions 405606 ZIPs 63.56 GiB 7291 missing slots
+sha256_uncompressed 72a32f8505773912d7ebad969149658dbd0f90c5ac178315deafe481eaba90d9 first 20150218230000 exclusive_cutoff 20261128231500 unmatched 61 duplicate_slots 0 after_cutoff 0
+Selection: complete days ranked by combined compressed bytes within each window, median and 95th percentile, 12:00 UTC release. {'20220325120000': 'gkg_1_ordinary', '20211201120000': 'gkg_1_busy', '20240202120000': 'gkg_2_ordinary', '20230920120000': 'gkg_2_busy', '20240712120000': 'gkg_3_ordinary', '20240731120000': 'gkg_3_busy'}
+Pilot sample rows
+20261128230000.export.CSV.zip 236 13785 96534
+20261128230000.mentions.CSV.zip 906 27178 203678
+20261128230000.gkg.csv.zip 424 1747022 5370205
+Historical samples: 18 files; 50854 rows; 44653794 compressed bytes; 71421463 Parquet bytes (raw binary lines)
+P05_OK app=application_1788279331828_9040 rows=3
+DELTA_RECOVERY_OK app=application_1788279331828_9042 files=3 rows=1566 versions=0..2
+CLAIM_OK two independent SQLite connections, one winner
+FENCE_OK expired owner rejected
+LEDGER_RECOVERY_OK files,rows,min_attempts,max_attempts (3, 1566, 2, 2)
+DISCOVERY_REPLAY_OK releases=5 files=10 unique_records= 100 speed=60 deterministic=yes detected_missing=yes
+CORRUPT_ARCHIVE_REJECTED same_size=yes staged_rows=0
+KAFKA_PILOT_OK broker=3.1.0 topics=2 sent=110 first_before_restart=12 redelivered_run=110 unique=100 offsets_reconciled=yes application_1788279331828_9046
+BACKFILL_DAY_OK 20240325 files=192 rows=508782 app=application_1788279331828_9048
+CONTROLLED_STOP 20240325
+SKIP_COMMITTED 20240325 downloaded=0
+BACKFILL_DAY_OK 20240326 files=192 rows=574502 app=application_1788279331828_9053
+BACKUP_OK source_zips 384 rows 1083284 active_parquet_files 2 archive_bytes 71067756
+STREAM_DELTA_OK input_offsets=110 unique_rows=100 post_merge_restart=passed checkpoint=committed application_1788279331828_9057
+HDFS /user/yp2933_nyu_edu/global-risk-radar/pilot/run-gg2dpjlc
+Node working directory /home/yp2933_nyu_edu/global-risk-radar/pilot/run-gg2dpjlc

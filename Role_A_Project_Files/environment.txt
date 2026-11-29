@@ -1,0 +1,31 @@
+Captured at 2026-11-28T23:06:45+00:00
+nyu-dataproc-m
+yp2933_nyu_edu
+Python 3.11.14
+openjdk version "11.0.30" 2026-01-20
+OpenJDK Runtime Environment Temurin-11.0.30+7 (build 11.0.30+7)
+OpenJDK 64-Bit Server VM Temurin-11.0.30+7 (build 11.0.30+7, mixed mode)
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.3
+      /_/
+                        
+Using Scala version 2.12.18, OpenJDK 64-Bit Server VM, 11.0.30
+Branch dataproc-branch-3.5.3
+Compiled by user  on 2026-07-07T22:26:02Z
+Revision 886d43259c059ef58de2363c5258e3cc53d47c9e
+Url https://bigdataoss-internal.googlesource.com/third_party/apache/spark
+Type --help for more information.
+hdfs://nyu-dataproc-m
+       300 K         299.9 K           500 G         499.6 G           22           57            434.6 M /user/yp2933_nyu_edu
+	Application-Id : application_1788279331828_9040
+	Queue : default
+	State : FINISHED
+	Final-State : SUCCEEDED
+	Aggregate Resource Allocation : 26335 MB-seconds, 12 vcore-seconds
+3.1.0 (Commit:da51f31195fa066c)
+4912bf902a1c453aba3bd838ff212dedd357155212f9bb37a6b47d97f2827ebc  deps/delta-spark_2.12-3.3.3.jar
+45ad193053fd30cebe6d9ab1889873cde39b223a0f210e00ebee8b6642476901  deps/delta-storage-3.3.3.jar
+84c0993cd4f7f2f01e92d8104ea9bdf631aff72fc5e6ea62eb3bdf1d56528fc3  deps/kafka_client.zip

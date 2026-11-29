@@ -1,0 +1,1 @@
+Five original lines per source. Full pilot expected counts and MD5s are in sample.tsv. Use lastupdate.txt for the official ZIP URLs, or sample/ in the HDFS pilot. The fixture files intentionally have no TSV header.

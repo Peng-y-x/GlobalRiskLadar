@@ -1,0 +1,2 @@
+sha256_uncompressed 72a32f8505773912d7ebad969149658dbd0f90c5ac178315deafe481eaba90d9 first 20150218230000 exclusive_cutoff 20261128231500 unmatched 61 duplicate_slots 0 after_cutoff 0
+Selection: complete days ranked by combined compressed bytes within each window, median and 95th percentile, 12:00 UTC release. {'20220325120000': 'gkg_1_ordinary', '20211201120000': 'gkg_1_busy', '20240202120000': 'gkg_2_ordinary', '20230920120000': 'gkg_2_busy', '20240712120000': 'gkg_3_ordinary', '20240731120000': 'gkg_3_busy'}
