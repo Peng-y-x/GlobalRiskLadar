@@ -1,0 +1,20 @@
+{
+  "schema_version": "grr.bronze.v1",
+  "release_id": "20240325-first-5",
+  "ingest_run_id": "example-replay",
+  "ingested_utc": "2026-12-02T00:00:00+00:00",
+  "feed": "mentions",
+  "file_id": "73c317228272dc2a9d3d4bbfe0adcc45c1756b2e908534cbce1a6955a8960039",
+  "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240325000000.mentions.CSV.zip",
+  "manifest_md5": "336203cb980d5fe47526734fe392d5ad",
+  "archive_member": "20240325000000.mentions.CSV",
+  "line_no": 1,
+  "available_utc": "2024-03-25T00:00:00+00:00",
+  "record_id": "a64adb500a56ab4f2cbd317ec82afb8ded2d4dc83ee33227254b363fb60207aa",
+  "payload_sha256": "ba89a1896091baed1e0fb7984a355e7d1b1d21cf03a3152712dd72ff2812e484",
+  "raw_b64": "MTE2NTczNTM5NQkyMDI0MDMyNTAwMDAwMAkyMDI0MDMyNTAwMDAwMAkxCXRyYXZlbGRhaWx5bmV3cy5hc2lhCWh0dHBzOi8vd3d3LnRyYXZlbGRhaWx5bmV3cy5hc2lhL3N0YXRpc3RpY3MtdHJlbmRzL3NreXNjYW5uZXJzLWhvcml6b25zLXJlcG9ydC11bnZlaWxzLXNoaWZ0cy1pbi1hcGFjLXRyYXZlbC10cmVuZHMvCTQJLTEJMTE3NQkxMTY2CTEJNTAJMjIzNQkxLjQ1MzQ4ODM3MjA5MzAyCQkK",
+  "mode": "replay",
+  "producer_run_id": "example-replay",
+  "scheduled_utc": "2026-12-02T00:00:00+00:00",
+  "sent_utc": "2026-12-02T00:00:00+00:00"
+}

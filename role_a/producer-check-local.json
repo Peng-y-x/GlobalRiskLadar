@@ -1,0 +1,14 @@
+{
+  "input_mode": "synthetic",
+  "slots": 5,
+  "unique_ids": 100,
+  "records_in_same_slot": 20,
+  "ordinary_vs_skipped": "equal",
+  "missing_feeds_repaired": 1,
+  "failed_sends_retried": 1,
+  "replay_order_equal": true,
+  "interrupted_after": 5,
+  "resumed": 95,
+  "invalid_speeds_rejected": 4,
+  "rate_limit_checked": true
+}

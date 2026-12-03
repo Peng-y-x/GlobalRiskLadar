@@ -1,0 +1,487 @@
+{
+  "bronze": {
+    "schema_version": "grr.bronze.v1",
+    "release_id": "gdelt-20261128T2300Z-v1",
+    "ingest_run_id": "role-a-gPJry5",
+    "ingested_utc": "2026-12-02T22:08:37.253724+00:00",
+    "data_mode": "real",
+    "source_manifest_sha256": "4773bef6c66805ce8e56ea5586149b74278a154a0006b91957472242e8d40cae",
+    "files": [
+      {
+        "feed": "gkg",
+        "filename": "20261128230000.gkg.csv.zip",
+        "canonical_url": "https://data.gdeltproject.org/gdeltv2/20261128230000.gkg.csv.zip",
+        "manifest_md5": "9b3e40b037f0a385770e2e5a394c918a",
+        "zip_bytes": 1747022,
+        "file_id": "29b4c56206e8d4f86ca886ea3985fcc5c2a6fb360287486a6797d8a3a230d2af",
+        "available_utc": "2026-11-28T23:00:00+00:00",
+        "archive_member": "20261128230000.gkg.csv",
+        "rows": 424,
+        "rejected": 0,
+        "raw_bytes": 5370205,
+        "content_digest": "1dd96e595f307f7f5c1b71406455ada9a712779d751203164e14c8e82fff98ca"
+      },
+      {
+        "feed": "events",
+        "filename": "20261128230000.export.CSV.zip",
+        "canonical_url": "https://data.gdeltproject.org/gdeltv2/20261128230000.export.CSV.zip",
+        "manifest_md5": "b59196302f2e6bc7654060147603c1ef",
+        "zip_bytes": 13785,
+        "file_id": "31e12ba6f8106962146732335ed260d07d5f090d822ec85fabcbe16db391b1e7",
+        "available_utc": "2026-11-28T23:00:00+00:00",
+        "archive_member": "20261128230000.export.CSV",
+        "rows": 236,
+        "rejected": 0,
+        "raw_bytes": 96534,
+        "content_digest": "1510a8ccd2d96900077c81c3ed7ad652ef2a8290e40426441b675a057cdce7a8"
+      },
+      {
+        "feed": "mentions",
+        "filename": "20261128230000.mentions.CSV.zip",
+        "canonical_url": "https://data.gdeltproject.org/gdeltv2/20261128230000.mentions.CSV.zip",
+        "manifest_md5": "21b34d67585ecd9603ae96a52266c63a",
+        "zip_bytes": 27178,
+        "file_id": "5d64b53b6ca5578a7486f5e4dc9af5dbbc923b773b2db7ffb0232f47df05b6be",
+        "available_utc": "2026-11-28T23:00:00+00:00",
+        "archive_member": "20261128230000.mentions.CSV",
+        "rows": 906,
+        "rejected": 0,
+        "raw_bytes": 203678,
+        "content_digest": "f33f2a47afac58bd2ce78b2800f8ae800d1d1741d01765c51db2a53d4ec896d7"
+      }
+    ],
+    "bronze_path": "/user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/clean/bronze_records",
+    "delta_version": 0,
+    "source_files_path": "/user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/stage/source_files.parquet",
+    "staged_uri": "/user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/stage",
+    "rows_expected": 1566,
+    "rows_accepted": 1566,
+    "rows_rejected": 0,
+    "raw_payload_count": 1566,
+    "file_count": 3,
+    "application_id": "application_1788279331828_13753",
+    "schema": {
+      "type": "struct",
+      "fields": [
+        {
+          "name": "schema_version",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "release_id",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "ingest_run_id",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "ingested_utc",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "feed",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "file_id",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "canonical_url",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "manifest_md5",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "archive_member",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "line_no",
+          "type": "long",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "available_utc",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "record_id",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "payload_sha256",
+          "type": "string",
+          "nullable": true,
+          "metadata": {}
+        },
+        {
+          "name": "raw_payload",
+          "type": "binary",
+          "nullable": true,
+          "metadata": {}
+        }
+      ]
+    },
+    "input_cutoff_exclusive": "2026-11-28T23:15:00Z"
+  },
+  "comparison": {
+    "clean": {
+      "application": "application_1788279331828_13753",
+      "delta_version": 0,
+      "rows": 1566
+    },
+    "before": {
+      "application": "application_1788279331828_13756",
+      "delta_version": 0,
+      "rows": 1566,
+      "fault": "RuntimeError: INJECTED_BEFORE_DELTA"
+    },
+    "after": {
+      "application": "application_1788279331828_13761",
+      "delta_version": 0,
+      "rows": 1566,
+      "fault": "RuntimeError: INJECTED_AFTER_DELTA"
+    }
+  },
+  "bronze_drill": "A05_OK /user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/clean/release.json",
+  "producer_checks": {
+    "input_mode": "real verified archive subset",
+    "slots": 5,
+    "unique_ids": 100,
+    "records_in_same_slot": 20,
+    "ordinary_vs_skipped": "equal",
+    "missing_feeds_repaired": 1,
+    "failed_sends_retried": 1,
+    "replay_order_equal": true,
+    "interrupted_after": 5,
+    "resumed": 95,
+    "invalid_speeds_rejected": 4,
+    "rate_limit_checked": true
+  },
+  "postgres": "PG_DRILL_OK migrations=1 reapplied=yes isolated_roles=4 reader_write=denied interrupted_pointer=first validated_pointer=next",
+  "fixture": {
+    "data_mode": "fixture",
+    "rows": 15,
+    "feeds": 3,
+    "schema_version": "grr.bronze.v1",
+    "pyarrow": "16.1.0",
+    "note": "Source snippets only. Fixed ingestion timestamp for deterministic local examples."
+  },
+  "doctor": {
+    "profile": "cluster",
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.11.14",
+    "free_disk_bytes": 1005528600576,
+    "pyarrow": "16.1.0",
+    "numpy": "1.26.4",
+    "fixture_compatible": true,
+    "spark": "Welcome to ____ __ / __/__ ___ _____/ /__ _\\ \\/ _ \\/ _ `/ __/ '_/ /___/ .__/\\_,_/_/ /_/\\_\\ version 3.5.3 /_/ Using Scala version 2.12.18, OpenJDK 64-Bit Server VM, 11.0.30 Branch dataproc-branch-3.5.3 Compiled by user on 2026-07-07T22:26:02Z Revision 886d43259c059ef58de2363c5258e3cc53d47c9e Url https://bigdataoss-internal.googlesource.com/third_party/apache/spark Type --help for more information.",
+    "java": "openjdk version \"11.0.30\" 2026-01-20 OpenJDK Runtime Environment Temurin-11.0.30+7 (build 11.0.30+7) OpenJDK 64-Bit Server VM Temurin-11.0.30+7 (build 11.0.30+7, mixed mode)",
+    "postgres": "psql (PostgreSQL) 17.6",
+    "connector_hashes": {
+      "delta-spark_2.12-3.3.3.jar": true,
+      "delta-storage-3.3.3.jar": true,
+      "spark-sql-kafka-0-10_2.12-3.5.3.jar": true,
+      "spark-token-provider-kafka-0-10_2.12-3.5.3.jar": true,
+      "kafka-clients-3.4.1.jar": true,
+      "commons-pool2-2.11.1.jar": true
+    },
+    "cluster_compatible": true,
+    "DATABASE_URL": "unconfigured",
+    "GRR_KAFKA_BOOTSTRAP": "unconfigured"
+  },
+  "archive_coverage": {
+    "start": "2024-03-27T00:00:00Z",
+    "end_exclusive": "2024-03-27T01:00:00Z",
+    "expected_slots_per_feed": 4,
+    "files_by_feed": {
+      "events": 4,
+      "mentions": 4
+    },
+    "compressed_bytes": 1246155,
+    "raw_bytes": 7702083,
+    "rows": 26458,
+    "staged_parquet_bytes": 6453407,
+    "stage_seconds": 2.415,
+    "silver_bytes": null,
+    "limit_bytes": 16777216
+  },
+  "archive_backup": {
+    "files": 8,
+    "rows": 26458,
+    "archive_bytes": 4232630,
+    "sha256": "069fa2c11b359035dc7d5760a6812ce0d329d01d3a902bc4bc971f612bf388d9",
+    "delta_version": 0,
+    "verified_members": 20,
+    "delta_data_bytes": 5781199
+  },
+  "archive_application": "application_1788279331828_13758",
+  "backup_location": "/home/yp2933_nyu_edu/global-risk-radar/role-a-gPJry5/20240327-first-hour/verified-release.tar.gz",
+  "stream": {
+    "reconciliation": {
+      "input_offsets": 110,
+      "unique_rows": 100,
+      "duplicate_deliveries": 10,
+      "quarantine": 0,
+      "checkpoint_batch": 0,
+      "offset_ranges": {
+        "grr-test-events/0": [
+          0,
+          50
+        ],
+        "grr-test-mentions/0": [
+          0,
+          60
+        ]
+      }
+    },
+    "producer": {
+      "offered": 100,
+      "acknowledged": 100,
+      "skipped": 0,
+      "missing": 0,
+      "failed": 0,
+      "cursor": "2024-03-25T01:15:00+00:00",
+      "elapsed_seconds": 2.044783393999751,
+      "offered_per_second": 48.904935502431115,
+      "acknowledged_per_second": 48.904935502431115,
+      "configured_max_rate": 300.0
+    },
+    "live_producer": {
+      "offered": 5591,
+      "acknowledged": 5591,
+      "skipped": 0,
+      "missing": 0,
+      "failed": 0,
+      "cursor": "2026-12-02T22:45:00+00:00",
+      "elapsed_seconds": 58.001346478000414,
+      "offered_per_second": 96.3943139168439,
+      "acknowledged_per_second": 96.3943139168439,
+      "configured_max_rate": 500.0
+    },
+    "broker_scope": "private YARN executor",
+    "recovery": "new spark-submit process",
+    "root": "/user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/stream-1796250828",
+    "application_id": "application_1788279331828_13773"
+  },
+  "stream_portable_audit": {
+    "offsets": 110,
+    "unique_rows": 100,
+    "duplicate_deliveries": 10,
+    "quarantine": 0,
+    "committed_batch": 0,
+    "end_offsets_exclusive": {
+      "grr-test-mentions": {
+        "0": 60
+      },
+      "grr-test-events": {
+        "0": 50
+      }
+    },
+    "source_hashes_match": true
+  },
+  "live_discovery": {
+    "fetched_at": "2026-12-02T22:21:27.315631+00:00",
+    "start": "2026-12-02T22:30:00+00:00",
+    "end": "2026-12-02T22:45:00+00:00",
+    "feeds": {
+      "events": 1156,
+      "mentions": 4435
+    },
+    "live_scope": [
+      "events",
+      "mentions"
+    ],
+    "gkg_scope": "case windows only"
+  },
+  "implementation_sha256": {
+    "001_namespaces.sql": "53e89da6614af8a82aeddee8691cf6297e5cdc596b5accbae52daea3927fb0aa",
+    "archive.py": "80eefad1aafc3dca585fbe8ef1188cb48b9c8414cb093fc97cf2081d81e84ef7",
+    "audit_stream_snapshot.py": "5d11436b29d9b634a174cff10058229055f88e6ec2afb2dbee1164af503d456c",
+    "bronze.py": "8242772fb45cccd5b933cef763a132c8948f9f0b30bc90ae2e569f79965a652d",
+    "check_envelopes.py": "682d9528e27042b29458a745afd93c61aa3eede054e667d72344402f780e1804",
+    "db_drill.sh": "55251f76f4c15083a44c54db78e738c565b755568bf8b531352383fddc93be65",
+    "doctor.py": "e688a2a58decc08f734663d32e3c55224fd57ca8c72f73fa357acd0d7ed5323c",
+    "evidence.py": "b15363e112d5bea66561e578107686c644bb1d8d25ba7250e73a5343d5a3821d",
+    "fixture.py": "0118e5feb0ff76ce93560689177d334b63108d21aadaf389e94d03d6a0dda1af",
+    "live_probe.py": "d1f1c095f2c5f27e7c208d8e834776f015247d7e97bd86f5543c6dc41d7c80f0",
+    "producer.py": "dd828cddb7dcee4b731b75b1ae806810288a6781f86d2f51f9c5669d7c2dba31",
+    "producer_checks.py": "9d0241226b5529dffd2d239c8ae71badf261676d5919031495097ce8bbdf6d1f",
+    "publish.py": "0ea375fa0ef41c7746e1457e4d76025badae37b0f35d3420fc59995165deb012",
+    "read_release.py": "7c9400e66a295417b58438ab6c1c3beb14665cd3d1b2497b92b8ad932aab20ae",
+    "read_release.sh": "4313e3256c86f52e2d14ccf0ea9e0c82185672567c9dc4134ca15921a849e25f",
+    "replay_reference.py": "2dd05333e396808b92929dade42745ae6c4e56229126b43acfd2875b4d883c1f",
+    "run_archive.sh": "3793bd4d721e1cecb2cb7e1afb5ec6b0355b3f72396cc145f16d75e0cfc5230c",
+    "run_bronze.sh": "e1d2fc8a8a7881ce1c15d5883680e307b2baa1eab8431939c0a9e05ced8c3003",
+    "run_stream.sh": "4c426da5f420d6c564a5dc2bd8ec48b0120288e5040b2853834b147b0e74e812",
+    "run_stream_drill.sh": "21aaec3648d4969a2046f7508133b6e4d74c05ef295d872e46db7de4d7b0a180",
+    "stream.py": "5093d7d43a9d9087c56df53a460b2a4d820eb09fe1d5c92a9f9bfafff7ef8c57",
+    "stream_drill.py": "0bcfb122462b62f5ac1d0d9c2958c2fa9bf5631562506a0fb2d65417e8196dca",
+    "verify_stream.py": "e6fdd4438a2313d50b8803967d97665732f8a108c4c2109a5a7412fc3b06ef24"
+  },
+  "raw_access": {
+    "person_2": "User relayed independent course-account counts",
+    "rows": {
+      "events": 236,
+      "mentions": 906,
+      "gkg": 424
+    }
+  },
+  "independent_reader_app": "CONSUMER_OK gdelt-20261128T2300Z-v1 application_1788279331828_13765",
+  "reader_counts_and_fields": [
+    "FEED events 236",
+    "FEED gkg 424",
+    "FEED mentions 906",
+    "FIRST_ROW gkg tab_separated_fields 27",
+    "FIRST_ROW mentions tab_separated_fields 16",
+    "FIRST_ROW events tab_separated_fields 61"
+  ],
+  "handoff_uploaded": "HANDOFF_STAGED",
+  "hdfs_backup": "HDFS_BACKUP_OK /user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/backups/20240327-first-hour 069fa2c11b359035dc7d5760a6812ce0d329d01d3a902bc4bc971f612bf388d9",
+  "envelope_validation": "ENVELOPE_CHECK_OK valid=1 rejected=5 same_id_content_conflict_pair=1",
+  "replay_reference": "REPLAY_REFERENCE_OK 100 e951434cbe22bf8a0926a547769728c38b8195ba041cef88bf3503622c32e925 5932be8488db5125630c0a25d472acd2a85f8af5ced6f60e77e56bf26acd312a",
+  "hdfs_quota_after": "307200          306599    536870912000    535958224463           54          547          912687537 /user/yp2933_nyu_edu",
+  "archive_checks": [
+    {
+      "feed": "mentions",
+      "filename": "20240327000000.mentions.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327000000.mentions.CSV.zip",
+      "manifest_md5": "fdab405cc55d9451831014d76cc16c8e",
+      "zip_bytes": 140252,
+      "file_id": "a6c095011242b3198ce4fd96f4ea299d821920661b552d6ec7dd3450b6a5feda",
+      "available_utc": "2024-03-27T00:00:00+00:00",
+      "archive_member": "20240327000000.mentions.CSV",
+      "rows": 3759,
+      "rejected": 0,
+      "raw_bytes": 840161,
+      "content_digest": "13fcc9666b11c82985d4d7f85de0c23868de2afcc577e7d382b31a8c3ac87fde"
+    },
+    {
+      "feed": "events",
+      "filename": "20240327000000.export.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327000000.export.CSV.zip",
+      "manifest_md5": "59ef32ac9a5a074cac47cbbddfec5e4f",
+      "zip_bytes": 178670,
+      "file_id": "c3ee9ba6db0bad3170be0510aa3f3159d2d4b445efd6738ac184c2102a7e2378",
+      "available_utc": "2024-03-27T00:00:00+00:00",
+      "archive_member": "20240327000000.export.CSV",
+      "rows": 2777,
+      "rejected": 0,
+      "raw_bytes": 1144581,
+      "content_digest": "00fb7e983a3fef8a4c785679b034e61f58fa48d526af32752b2595fca704b20c"
+    },
+    {
+      "feed": "mentions",
+      "filename": "20240327001500.mentions.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327001500.mentions.CSV.zip",
+      "manifest_md5": "5d71471e89d0734a14f4d464d76ac7fb",
+      "zip_bytes": 148711,
+      "file_id": "0672389955c8a5f3f2182b7231a3a48cd6d65333e16ed59dba62f84f07926bce",
+      "available_utc": "2024-03-27T00:15:00+00:00",
+      "archive_member": "20240327001500.mentions.CSV",
+      "rows": 3945,
+      "rejected": 0,
+      "raw_bytes": 865291,
+      "content_digest": "b1c313ff28aad1fddf9564e4a11205c58736defe10c65f18d3444759fd976496"
+    },
+    {
+      "feed": "events",
+      "filename": "20240327001500.export.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327001500.export.CSV.zip",
+      "manifest_md5": "b7f742afa9dab0bf3647fc9566009440",
+      "zip_bytes": 149079,
+      "file_id": "b7b73083f81de75d6e654d798092bf343986dbc508388ca2da4bb22a17f03a15",
+      "available_utc": "2024-03-27T00:15:00+00:00",
+      "archive_member": "20240327001500.export.CSV",
+      "rows": 2309,
+      "rejected": 0,
+      "raw_bytes": 941423,
+      "content_digest": "e14f0b630f0ece7e96c1c6b0df242da3787144f19623a0c0b7483d789d7c0f66"
+    },
+    {
+      "feed": "events",
+      "filename": "20240327003000.export.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327003000.export.CSV.zip",
+      "manifest_md5": "85298f0527f3647fd9402a533997c8f4",
+      "zip_bytes": 158312,
+      "file_id": "3252a20c95516ebb418816c3fdd6dd8595d9b225f9a707e2fae9eac13e290ce2",
+      "available_utc": "2024-03-27T00:30:00+00:00",
+      "archive_member": "20240327003000.export.CSV",
+      "rows": 2462,
+      "rejected": 0,
+      "raw_bytes": 1005765,
+      "content_digest": "43fc06657fda8a6eacb02ec80a6138ee88ab51bf0eab0f29f7300edcac3d9cbe"
+    },
+    {
+      "feed": "mentions",
+      "filename": "20240327003000.mentions.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327003000.mentions.CSV.zip",
+      "manifest_md5": "b8a59de4a48c9e23012ac2b2bd79bf42",
+      "zip_bytes": 156646,
+      "file_id": "989f1aa2a48fa0ad6e21961a501bdf7487d0ffcbf34f67a971b6fbd6cdf4d8aa",
+      "available_utc": "2024-03-27T00:30:00+00:00",
+      "archive_member": "20240327003000.mentions.CSV",
+      "rows": 4292,
+      "rejected": 0,
+      "raw_bytes": 916443,
+      "content_digest": "68af2b24d9d88389da8243822bb1fa747b700046814e5e1fd388dbac5dd6aec9"
+    },
+    {
+      "feed": "events",
+      "filename": "20240327004500.export.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327004500.export.CSV.zip",
+      "manifest_md5": "4ae3526a25f0aaeb7e944ae2c93a7566",
+      "zip_bytes": 150123,
+      "file_id": "3ba400954f7414dbe837301a366736cf856af68f9e9bf9e494ef0b760d16c86c",
+      "available_utc": "2024-03-27T00:45:00+00:00",
+      "archive_member": "20240327004500.export.CSV",
+      "rows": 2384,
+      "rejected": 0,
+      "raw_bytes": 980647,
+      "content_digest": "980d8150fa0e30c4648da3b40913612de812e8580c3cf4375dae35b147fb7fb1"
+    },
+    {
+      "feed": "mentions",
+      "filename": "20240327004500.mentions.CSV.zip",
+      "canonical_url": "https://data.gdeltproject.org/gdeltv2/20240327004500.mentions.CSV.zip",
+      "manifest_md5": "a4ff1ab27f411fd737088c26505139f6",
+      "zip_bytes": 164362,
+      "file_id": "54a8eb3ea829b39f17d454d38240761e5e3cc9f50f9dd62e647c8e5d19225a9d",
+      "available_utc": "2024-03-27T00:45:00+00:00",
+      "archive_member": "20240327004500.mentions.CSV",
+      "rows": 4530,
+      "rejected": 0,
+      "raw_bytes": 1007772,
+      "content_digest": "c5e6e26c4d899339cf0c85c32981fffe98c4b2cf9c7fb0c95a32f1c728f365ad"
+    }
+  ],
+  "working_directory": "/home/yp2933_nyu_edu/global-risk-radar/role-a-gPJry5"
+}
