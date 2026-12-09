@@ -1,0 +1,12 @@
+raw/
+ready/
+published/
+manifest/
+*.pid
+*.lock
+*.log
+!closeout/verification.log
+*.tgz
+*.jar
+PAUSE
+__pycache__/
