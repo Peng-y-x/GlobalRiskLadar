@@ -1,0 +1,28 @@
+{
+  "eval_utc": [
+    "20240101",
+    "20250101"
+  ],
+  "warmup_days": 552,
+  "case": "Baltimore",
+  "end_exclusive": true,
+  "master_sha256": "17a6cc5ac4ef0c5e67ba358960d5ff412ca8f4df1c5bc074a754bf07dec0fb5d",
+  "core": {
+    "start": "20220628",
+    "end": "20250101",
+    "days": 918,
+    "listed": 175918,
+    "missing": 338,
+    "zip_bytes": 17903040368,
+    "sha256": "b7d4af104370e1e84610c0566fd17246df3e29dfb6e868a6b2a251e9a8f78f8d"
+  },
+  "gkg": {
+    "start": "20230801",
+    "end": "20240501",
+    "days": 274,
+    "listed": 26297,
+    "missing": 7,
+    "zip_bytes": 162647692453,
+    "sha256": "48fe879fb04242a02107bef0b950fdadcf5b50a4b246cfbce81484c21d7e335b"
+  }
+}
