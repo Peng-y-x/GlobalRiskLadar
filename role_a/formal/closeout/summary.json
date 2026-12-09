@@ -1,0 +1,78 @@
+{
+  "run": "formal-2024-22yH5g",
+  "status": "CLOSED_WITH_EXCLUSIONS",
+  "verified_utc": "2026-12-09T13:52:30.626754+00:00",
+  "scope": {
+    "eval_utc": [
+      "20240101",
+      "20250101"
+    ],
+    "warmup_days": 552,
+    "case": "Baltimore",
+    "end_exclusive": true,
+    "master_sha256": "17a6cc5ac4ef0c5e67ba358960d5ff412ca8f4df1c5bc074a754bf07dec0fb5d",
+    "core": {
+      "start": "20220628",
+      "end": "20250101",
+      "days": 918,
+      "listed": 175918,
+      "missing": 338,
+      "zip_bytes": 17903040368,
+      "sha256": "b7d4af104370e1e84610c0566fd17246df3e29dfb6e868a6b2a251e9a8f78f8d"
+    },
+    "gkg": {
+      "start": "20230801",
+      "end": "20240501",
+      "days": 274,
+      "listed": 26297,
+      "missing": 7,
+      "zip_bytes": 162647692453,
+      "sha256": "48fe879fb04242a02107bef0b950fdadcf5b50a4b246cfbce81484c21d7e335b"
+    }
+  },
+  "phases": {
+    "warmup": {
+      "days": 549,
+      "rows": 243733034,
+      "zips": 105178,
+      "source_gaps_on_released_days": 230,
+      "parts": 2314,
+      "parquet_bytes": 25291545353
+    },
+    "evaluation": {
+      "days": 366,
+      "rows": 169284576,
+      "zips": 70268,
+      "source_gaps_on_released_days": 4,
+      "parts": 1601,
+      "parquet_bytes": 17588925938
+    },
+    "case": {
+      "days": 274,
+      "rows": 39921994,
+      "zips": 26297,
+      "source_gaps_on_released_days": 7,
+      "parts": 5201,
+      "parquet_bytes": 136545882371
+    }
+  },
+  "feed_rows": {
+    "warmup_events": 64230169,
+    "warmup_mentions": 179502865,
+    "evaluation_mentions": 123904957,
+    "evaluation_events": 45379619,
+    "case_gkg": 39921994
+  },
+  "excluded_warmup_days": {
+    "20221110": 16,
+    "20221111": 150,
+    "20230323": 14
+  },
+  "http_status_counts": {
+    "404": 180
+  },
+  "total_rows": 452939604,
+  "release_count": 1189,
+  "rejected_rows": 0,
+  "verification": "Local raw, ready and published receipts reconciled to frozen manifests. HDFS release JSON matched. Delta v0 file names and sizes matched HDFS. Row and payload checks from original Spark publication. No full payload rescan at closeout."
+}
