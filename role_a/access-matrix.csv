@@ -1,5 +1,5 @@
-role,raw_sample_hdfs,bronze_v1_hdfs,shared_postgres_read,own_shared_dev_schema_write,shared_serving_write_denied,evidence
-Person 1,verified,verified,pending_endpoint,pending_endpoint,pending_endpoint,Source archive verification and independent consumer Spark job
-Person 2,verified,pending_person,pending_endpoint,pending_endpoint,pending_endpoint,Independent raw counts relayed by user on 2026-12-02: Events 236 / Mentions 906 / GKG 424
-Person 3,pending_person,pending_person,pending_endpoint,pending_endpoint,pending_endpoint,No independent course-account result supplied
-Person 4,pending_person,pending_person,pending_endpoint,pending_endpoint,pending_endpoint,No independent course-account result supplied
+role,formal_hdfs_acl,team_bundle_acl,formal_read_test,replay_audit,shared_postgres,shared_kafka,evidence
+Person 1,owner,owner,verified_core,verified,pending_endpoint,pending_endpoint,See evidence/team-verification.json
+Person 2,read_only,read_only,pending_peer,pending_peer,pending_endpoint,pending_endpoint,Earlier sample TSV counts and isolated integration reported separately
+Person 3,read_only,read_only,pending_peer,pending_peer,pending_endpoint,pending_endpoint,Confirm inventory and validation scope
+Person 4,read_only,read_only,pending_peer,pending_peer,pending_endpoint,pending_endpoint,Confirm portable audit and clean setup
