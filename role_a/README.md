@@ -2,7 +2,7 @@
 
 For the 2024 historical analysis use [the team handoff](HANDOFF.md), [coverage and exclusions](COVERAGE.md), [formal pipeline](formal/README.md) and [owner verification](evidence/team-verification.json). Run `python3 role_a/verify_handoff.py` to check the summary without the cluster. [Recovery instructions](RECOVERY.md) separate recorded results from the joint integration test. [December 2 evidence](dataproc-evidence.json) describes the earlier pilot and private broker.
 
-For current GDELT Events and Mentions, start with [the live reader and operations guide](LIVE.md). The [initial run evidence](live-verification.json) records the first two Delta versions, a clean restart, the owner’s YARN read and historical regression checks. The live writer uses a private broker. Teammates read the published HDFS output.
+For current GDELT Events and Mentions, start with [the live reader and operations guide](LIVE.md). The [initial run evidence](live-verification.json) records the first two Delta versions, a clean restart, the owner’s YARN read and historical regression checks. The live writer uses a private broker. Teammates can consume the [read-only Kafka mirror](KAFKA.md) on the master or read the published HDFS output.
 
 ## Reproduce the checked-in fixture
 
