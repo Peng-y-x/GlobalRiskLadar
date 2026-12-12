@@ -1,21 +1,51 @@
 # Global Risk Radar
 
-Start with the [NYU Dataproc handoff](role_a/HANDOFF.md) for the 2024 historical data and the recorded Kafka recovery test. The approved course account is required for HDFS. Code, commands and compact evidence are in Git. Bulk data, JARs and the full daily index stay on Dataproc.
+Use `main` for the 2024 evaluation and live GDELT ingestion. This repository contains the code, data contracts, verification results and team instructions. The Bronze tables, full release index and Spark dependencies are on **NYU Dataproc HDFS**. Sign in with your own course account to read them.
 
-| Task | Start here |
-|---|---|
-| Check counts and gaps without cluster access | [Coverage](role_a/COVERAGE.md) · [Verified summary](role_a/formal/closeout/summary.json) |
-| Parse Bronze into Silver | [Daily manifests and reader checks](role_a/HANDOFF.md) |
-| Align PortWatch dates and case studies | [Coverage limits](role_a/formal/closeout/README.md) |
-| Reproduce the ingestion pipeline | [Formal run code and prerequisites](role_a/formal/README.md) |
-| Inspect streaming recovery or plan a joint test | [Recovery runbook](role_a/RECOVERY.md) · [Access status](role_a/access-matrix.csv) |
-| Review earlier pilots | [Original Dataproc pilot](Role_A_Project_Files/README_en.md) · [Role A setup](role_a/README.md) |
+## Start with your role
 
-From a Python 3.11 checkout, the first command checks the archived summary and its hashes. The second runs a small synthetic producer test. Neither requires a broker.
+| Owner | First step | What to share |
+|---|---|---|
+| Person 2 · Parsing and scoring | [Read historical Bronze](role_a/HANDOFF.md) and [consume live releases](role_a/LIVE.md). Use the [Bronze field definitions](role_a/HANDOFF.md#bronze-v1-fields) for both. | Two `CONSUMER_OK` lines and one `LIVE_CONSUMER_OK` line with YARN application IDs. Then share Silver paths and eligible scoring dates. |
+| Person 3 · PortWatch validation | Check [coverage and gaps](role_a/COVERAGE.md) and [excluded dates](role_a/formal/closeout/excluded.csv). Start with March 25–26, 2024 UTC. | Agreed evaluation dates, missing-data policy and Baltimore case window. |
+| Person 4 · Dashboard and benchmarks | Follow the [recorded replay audit](role_a/HANDOFF.md) and review [live run evidence](role_a/live-verification.json) and the [SQL schema](role_a/001_namespaces.sql). | `PORTABLE_STREAM_OK`, environment versions and which results came from live tests. |
+| Person 1 · Ingestion and recovery | Maintain the [historical pipeline](role_a/formal/README.md), [live writer](role_a/LIVE.md) and [recovery tests](role_a/RECOVERY.md). | Published manifests, read checks and [access status](role_a/access-matrix.csv). |
+
+## First read on Dataproc
+
+For a new checkout, run the following on the Dataproc master. If you already have the repository, update your local `main` and start at the [team bundle check](role_a/HANDOFF.md#1-verify-the-team-bundle).
+
+```bash
+git clone https://github.com/Peng-y-x/GlobalRiskLadar.git
+cd GlobalRiskLadar
+python3 role_a/verify_handoff.py
+```
+
+1. Expect `SUMMARY_OK 1189 452939604 201743 9116`. This checks the Git copy of the historical summary.
+2. [Download and verify the team bundle](role_a/HANDOFF.md#1-verify-the-team-bundle). Keep the same shell open. The commands set `B` and `R` for the readers.
+3. Choose the [historical reader](role_a/HANDOFF.md) or [live reader](role_a/LIVE.md). Use the scripts in this checkout and the verified JARs from the bundle. Write downstream outputs and checkpoints in your own workspace.
+
+## Shared data
+
+Use full paths. Parent directories allow traversal. Person 1 runs Kafka privately. Teammates can read HDFS without a Kafka endpoint.
+
+| Dataset | HDFS path | How to use it |
+|---|---|---|
+| Team bundle | `/user/yp2933_nyu_edu/global-risk-radar/team-2024-v1` | Verified JARs, frozen index and recorded replay |
+| Historical index | `/user/yp2933_nyu_edu/global-risk-radar/formal/formal-2024-22yH5g/closeout/releases.csv` | Select dates and follow each daily `release_json` at Delta version 0 |
+| Live manifests | `/user/yp2933_nyu_edu/global-risk-radar/live-core-v1/manifests` | Process each verified JSON once, including late arrivals |
+| Live Delta table | `/user/yp2933_nyu_edu/global-risk-radar/live-core-v1/bronze_records` | Pin the manifest's Delta version and filter by `release_id` to isolate one batch |
+
+**Keep the evaluation frozen.** The [historical release](role_a/formal/closeout/summary.json) contains 452,939,604 rows across warm-up, 2024 Events and Mentions, and the Baltimore GKG case. All 366 evaluation dates were released. July 3 and September 1 each lack one paired time slot. Keep missing days distinct from zero counts. Exclude live rows and [pilot data](Role_A_Project_Files/README_en.md) from the evaluation.
+
+## Verification
+
+The [owner's historical checks](role_a/evidence/team-verification.json) and [two live batches](role_a/live-verification.json) document successful reads and a clean restart. Independent teammate reads, shared service tests, downstream scores and a full backup restore require separate evidence. For older experiments and environment setup, see the [ingestion guide](role_a/README.md).
+
+Run the offline checks from the repository root with Python 3.11.
 
 ```bash
 python3 role_a/verify_handoff.py
-python3 role_a/producer_checks.py
+python3 -B -m unittest discover -s role_a
+python3 -B role_a/producer_checks.py
 ```
-
-The formal run covers the 2024 evaluation year, earlier warm-up data and the Baltimore GKG window. The original multi-year proposal is broader. Cross-account Spark reads, shared service tests, downstream scores and full backup restoration require their own evidence.
