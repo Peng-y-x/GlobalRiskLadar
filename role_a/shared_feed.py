@@ -60,6 +60,10 @@ def live():
                 print("DISCOVERY_RETRY",type(exc).__name__,flush=True)
                 time.sleep(60)
                 continue
+            for missing in json.loads(Path("gaps.json").read_text() if Path("gaps.json").exists() else "{}"):
+                if not Path(missing+".gap-acked").exists():
+                    dead_letter(p,missing,"missing_pair_in_inventory")
+                    Path(missing+".gap-acked").touch()
             retry = Path("deferred.json")
             deferred = json.loads(retry.read_text()) if retry.exists() else {}
             for stamp in slots:
@@ -68,6 +72,7 @@ def live():
                 if deferred.get(stamp,0)>time.time():
                     continue
                 a = slot_args(stamp,"internal")
+                a.ledger_batch = 64
                 a.topic_prefix = LIVE
                 a.run_id = LIVE+"-"+stamp
                 for src in sources(a.manifest):
@@ -85,7 +90,10 @@ def live():
                     atomic(Path(stamp+".done"), json.dumps(dict(result,completed=utcnow())))
                     print("LIVE_ACK",stamp,result["acknowledged"],result["skipped"],flush=True)
                 atomic(retry,json.dumps(deferred))
-            time.sleep(60)
+            for _ in range(60):
+                if Path("STOP").exists():
+                    return
+                time.sleep(1)
 
 
 def replay(c):
