@@ -2,6 +2,8 @@
 
 Person 1 runs one producer and one writer. Persons 2–4 read the Delta table and JSON manifests on HDFS. The live table uses the existing Bronze v1 contract. The frozen [2024 releases](HANDOFF.md), historical GKG case and replay fixtures remain separate. Do not use live rows in the frozen evaluation.
 
+For direct access to Kafka messages before Bronze publication, see the [team Kafka guide](KAFKA.md). The mirror copies the original records on a second broker on the same host. It has independent access rules and no Bronze writer. Use one input for each Silver run to avoid double counting.
+
 ## Read a published slot
 
 From the repository root on the Dataproc master, use the verified Delta JARs in the [team bundle](HANDOFF.md#1-verify-the-team-bundle). Run step 1 of the handoff in the same shell to set `B` to the downloaded team directory. The live root allows traversal only. Use the two exact paths below.
