@@ -50,11 +50,14 @@ def execute(spark,a):
     if not re.fullmatch(r"(?:hdfs://[A-Za-z0-9.:-]*)?/[A-Za-z0-9_./=-]+",prefix) or ".." in prefix.split("/"):
         raise ValueError("Use a dedicated absolute filesystem namespace")
     offsets, target = prefix+"/deliveries", prefix+"/bronze_records"
+    target = getattr(a,"canonical_target",target)
     spark.sql(f"CREATE TABLE IF NOT EXISTS delta.`{target}` ("+
               ", ".join(k+" STRING" for k in STRINGS)+", line_no BIGINT, raw_payload BINARY) USING DELTA")
     opts=json.loads(Path(os.environ["GRR_SPARK_KAFKA_CONFIG"]).read_text()) if os.environ.get("GRR_SPARK_KAFKA_CONFIG") else {}
     if any(not k.startswith("kafka.") for k in opts):
         raise ValueError("Spark Kafka client options must use the kafka. prefix")
+    if os.environ.get("GRR_GROUP_PREFIX"):
+        opts["groupIdPrefix"] = os.environ["GRR_GROUP_PREFIX"]
     stream = (spark.readStream.format("kafka").options(**opts).option("kafka.bootstrap.servers",a.broker)
               .option("subscribe",a.topics).option("startingOffsets",a.starting_offsets)
               .option("failOnDataLoss","true").load())
