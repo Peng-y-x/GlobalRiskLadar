@@ -21,12 +21,12 @@ Expect `SUMMARY_OK 1189 452939604 201743 9116` and `BUNDLE_OK 1189 releases`. Th
 
 ## 2. Person 2 · Read Bronze and build Silver
 
-Run these two checks before processing large batches. Each check submits a small Spark job to YARN.
+Run these two checks before processing large batches. Each check submits a small Spark job to YARN. Use the repository reader with the verified JARs below. It handles zero-row files in the manifest. The frozen reader in the original bundle stays unchanged for provenance.
 
 ```bash
 export GRR_DELTA_JARS="$B/tools/delta-spark_2.12-3.3.3.jar,$B/tools/delta-storage-3.3.3.jar"
-bash "$B/tools/read_release.sh" "$R/core/20240325/release.json"
-bash "$B/tools/read_release.sh" "$R/gkg/20240325/release.json"
+bash role_a/read_release.sh "$R/core/20240325/release.json"
+bash role_a/read_release.sh "$R/gkg/20240325/release.json"
 ```
 
 | 25 March 2024 UTC | Raw records | First-row TSV fields |
