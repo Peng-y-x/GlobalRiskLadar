@@ -96,8 +96,30 @@ def initialize():
     subprocess.run([BINS/"kafka-storage.sh","format","-t",uid,"-c",config],check=True)
 
 
+def configure_ingest():
+    # Only the team consumer listener should limit the size of TLS records.
+    config = Path("server.properties")
+    rows = config.read_text().splitlines()
+    if any("INGEST://" in row for row in rows):
+        return
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        addr = "127.0.0.1:"+str(s.getsockname()[1])
+    if any(addr in row for row in rows):
+        raise RuntimeError("Port collision, retry before starting")
+    extra = {"listeners":",INGEST://"+addr, "advertised.listeners":",INGEST://"+addr,
+             "listener.security.protocol.map":",INGEST:SSL"}
+    updated = [row+extra.get(row.partition("=")[0],"") for row in rows]
+    tmp = config.with_suffix(".tmp")
+    tmp.write_text("\n".join(updated)+"\n")
+    tmp.replace(config)
+
+
 def operator():
-    return dict(bootstrap_servers=Path("endpoint").read_text(), security_protocol="SSL",
+    lines = Path("server.properties").read_text().splitlines()
+    advertised = next(row for row in lines if row.startswith("advertised.listeners="))
+    addr = advertised.split("INGEST://")[1].split(",")[0]
+    return dict(bootstrap_servers=addr, security_protocol="SSL",
                 ssl_cafile="ca.pem", ssl_certfile="operator.pem", ssl_keyfile="operator.pem", ssl_check_hostname=True)
 
 
@@ -222,6 +244,7 @@ def serve():
         raise RuntimeError("Compile TeamSslEngineFactory.java first. See KAFKA.md")
     os.environ["CLASSPATH"] = str(classes)
     initialize()
+    configure_ingest()
     with open("broker.log","a") as log, socket.socket(socket.AF_UNIX) as sock:
         proc = subprocess.Popen([BINS/"kafka-server-start.sh","server.properties"],stdout=log,stderr=subprocess.STDOUT)
         try:
