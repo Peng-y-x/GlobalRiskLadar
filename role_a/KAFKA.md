@@ -1,109 +1,123 @@
-# Shared Kafka for live GDELT
+# Shared Kafka v2 on NYU Dataproc
 
-## Quick start for Persons 2–4
+## Team quick start
 
-SSH to the **same NYU Dataproc master** as Person 1 (`nyu-dataproc-m`) with your own NYU account. From the [repository](https://github.com/Peng-y-x/GlobalRiskLadar) root on `main`, run the following.
+Use your own NYU login on `nyu-dataproc-m`. Update the repository on `main`. Choose one of the commands below. The first is the bounded cross-account check for Persons 2–4.
 
 ```bash
-hostname -s
 git pull --ff-only origin main
-python3 role_a/team_reader.py --spark
+python3 role_a/shared_yarn.py --source replay-a09
 ```
 
-Expect `TEAM_PROFILE_OK` with your role, then `TEAM_SPARK_OK` with a local Spark application ID and both topic counts. Send Person 1 those two lines and the UTC time. **Never send your private key or credential files.** The check reads retained messages with a temporary checkpoint, verifies the SHA-256 of every decoded payload and exits. Counts change as the feed advances. Run one test at a time on this shared host.
+Expect `TEAM_PROFILE_OK`, a YARN application ID and `SHARED_YARN_OK` with your personal output path. Report the ID, role, path and UTC time to Person 1. Never share PEM files. This exercise is limited by Kafka retention. Ask P1 for a fresh replay ID after expiry.
 
-| Team member | Allowed group prefix | Access |
+| Use case | Command from the repository root |
+|---|---|
+| Drain live Events and Mentions into your own HDFS area | `python3 role_a/shared_yarn.py` |
+| Read a new owner-launched replay | `python3 role_a/shared_yarn.py --source replay-<run-id>` |
+| Isolated reread of retained records | Add `--query check-02` to select a new output and checkpoint |
+| Enroll for a direct Kafka client | `python3 role_a/team_reader.py` |
+| Use a verified canonical release for Silver | Follow [LIVE.md](LIVE.md) and filter on release_id |
+
+Each YARN command runs Spark Structured Streaming AvailableNow. Reuse its query name to resume from the last durable checkpoint. The first offset is earliest retained. Unavailable offsets fail the job. The HDFS directory is `/user/<linux-login>/global-risk-radar/shared-v2/<source>/<sorted-feeds>/<query>`. It contains the user's deliveries, Bronze table and checkpoint. The canonical publisher is a separate owner-only mode. Never combine Kafka and published Delta records in the same scoring run.
+
+### Kafka clients
+
+The private bootstrap list for this installation is `192.168.1.70:43491,192.168.1.70:33849,192.168.1.70:39651`. Use the endpoint in the generated profile after a rebuild. Both master clients and YARN workers can reach the broker listeners on the private network. The old `127.0.0.1:46923` mirror is retired.
+
+The issuer and the client check each other's local Linux UID over a Unix socket. The client generates its own key and sends only its public key. The certificate lasts 24 hours. Run enrollment again to renew before a new direct client session. The YARN wrapper creates a private temporary profile per submission and localizes that job's short-lived credentials with Spark files. The standard master profile is `~/.grr-team-v2/consumer.properties` for Kafka and `~/.grr-team-v2/spark.json` for local Spark. Absolute master paths in that JSON do not exist on worker hosts. Use the YARN wrapper there.
+
+| Principal | Topic access | Consumer group prefix |
 |---|---|---|
-| Person 1 | `grr-p1-` | Reader for testing, separate operator identity |
-| Person 2 | `grr-p2-` | Read both topics |
-| Person 3 | `grr-p3-` | Read both topics |
-| Person 4 | `grr-p4-` | Read both topics |
+| P1 reader | Read grr-v2-* | grr-p1- |
+| P2 reader | Read grr-v2-* | grr-p2- |
+| P3 reader | Read grr-v2-* | grr-p3- |
+| P4 reader | Read grr-v2-* | grr-p4- |
+| Producer | Write and describe project topics | None |
 
-The bootstrap address is **`127.0.0.1:46923`** on this master. Mutual TLS is required. A local socket checks the Linux UID of the issuer and the reader. Each permitted user generates a private key locally and obtains a 24-hour certificate. Run `python3 role_a/team_reader.py` to enroll or renew. Restart long-running clients with their original checkpoint after renewal. Keep `~/.grr-team-v1/` private. For permission errors, report your hostname, account and the error text to Person 1.
-
-## Person 2 · A07 / A09
-
-The mirror follows live GDELT Events and Mentions from Person 1's source broker. Each topic has partition 0 and seven-day retention configured. It carries the same key, JSON value, timestamp and offsets as the source. The topics are `grr-live-core-v1-events` and `grr-live-core-v1-mentions`. GKG is historical only. Readers cannot produce, create topics or access another role's group.
-
-For a one-message console check after enrollment, Person 2 can run the following.
+Person 2 can read a message directly after enrollment. Other readers must use their own group prefix.
 
 ```bash
-/usr/lib/kafka/bin/kafka-console-consumer.sh --bootstrap-server 127.0.0.1:46923 \
-  --consumer.config "$HOME/.grr-team-v1/consumer.properties" \
-  --group grr-p2-console --topic grr-live-core-v1-events --from-beginning --max-messages 1
+cfg="$HOME/.grr-team-v2/consumer.properties"
+/usr/lib/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server "$(sed -n 's/^bootstrap.servers=//p' "$cfg")" \
+  --consumer.config "$cfg" --group grr-p2-console \
+  --topic grr-v2-live-events --from-beginning --max-messages 1
 ```
 
-For a Spark application use the same `local[1]` master and the four verified connector JARs downloaded by the check. Start with the generated options so the group prefix and TLS identity match your login.
+## Topic contract
 
-```python
-import json
-from pathlib import Path
-from pyspark.sql import functions as F
+| Topic | Partitions | Contents |
+|---|---:|---|
+| grr-v2-live-events | 8 | GDELT Events keyed by event ID |
+| grr-v2-live-mentions | 8 | Mentions keyed by event ID |
+| grr-v2-live-gkg | 4 | Reserved. GKG remains in historical scope |
+| grr-v2-replay-{id}-events / mentions / gkg | 8 / 8 / 4 | Separate topics per run and enabled feed. GKG uses the provider's GKG record ID |
+| grr-v2-dlq | 3 | Safe incident metadata keyed by slot or run. Test records carry an explicit marker |
 
-opts = json.loads((Path.home() / ".grr-team-v1/spark.json").read_text())
-messages = spark.readStream.format("kafka").options(**opts).load()
-raw = messages.select(
-    "topic", "partition", "offset", "timestamp",
-    F.col("key").cast("string").alias("message_key"),
-    F.col("value").cast("string").alias("envelope"),
-).withColumn("raw_payload", F.unbase64(F.get_json_object("envelope", "$.raw_b64")))
-```
+Values follow [Bronze v1](HANDOFF.md#bronze-v1-fields). Decode `raw_b64` to the original TSV bytes including line endings and verify `payload_sha256`. Use `record_id` for stable identity and topic, partition and offset for delivery identity. Preserve available_utc, ingested_utc, sent_utc, producer_run_id and the separate simulated scheduled_utc. Keep original event time from the raw fields for scoring. Ordering is per key within a partition. Transport is at least once. The Delta writer records malformed envelopes with a reason and fails on conflicting hashes. For missing source pairs and failed sends, inspect the owner's deferred.json, gaps.json, SQLite ledger and associated DLQ records. Retry the original verified slot and inspect its receipt before treating the gap as resolved.
 
-Use your own persistent checkpoint per query. The initial offset is earliest retained. Spark resumes from the checkpoint on restart. Validate hashes and deduplicate by record_id before scoring. Never write to the owner's checkpoint or Bronze table. Kafka can lead [published Bronze](LIVE.md). Use the verified manifests for reconciled releases and choose a single input per run. For YARN executors or other hosts use HDFS. For duplicate injection or crash drills use [separate replay topics](RECOVERY.md).
+Three Kafka 3.9.2 KRaft processes run on one master under the owner account. Each has an independent log. Private TEAM listeners require mutual TLS and use a smaller TLS packet size for Spark. Controller and inter-broker connections use separate loopback TLS listeners. Automatic topic creation and unclean leader elections are disabled. Replication factor is 3, minimum ISR is 2 and sends use acks=all. Retention is seven days. Plan shorter replay and recovery windows. This configuration tolerates a single broker process outage. It shares a host, disk and account quota, so it cannot tolerate loss of that master. There is no system-wide startup service or public endpoint.
 
 ## Owner operations
 
-This is a single-host, single-replica course service with no automatic start after a master reboot. The [live writer](LIVE.md) still owns the source and Bronze checkpoint. The second broker uses Kafka 3.9.2 with KRaft, mTLS and default-deny ACLs. It exposes two loopback data listeners. TEAM uses [smaller TLS records](TeamSslEngineFactory.java) for Java consumers. INGEST uses the standard TLS engine for the operator so that it can accept full producer batches. The two listeners enforce the same ACLs. [team_kafka.py](team_kafka.py) copies records independently of the Bronze writer. It starts at each destination end offset and checks the source range and returned offsets. If a gap occurs, preserve both logs and investigate before resuming. Never reset offsets or reformat the data directory to clear an error.
-
-The existing runtime is private. Keep its configuration, logs, keys, data and issuer outside Git. For a fresh installation start alongside the prepared source before it loses its earliest messages. Use Python 3.11 with cryptography, kafka-python 2.2.15 and JDK 11. Extract the official Kafka 2.13-3.9.2 binary distribution from the [Apache archive](https://archive.apache.org/dist/kafka/3.9.2/) into the private directory after checking its SHA-512. The first run selects a free loopback port. Update the instructions if it differs. Preserve the roster in P2, P3, P4 order. Set READER2, READER3 and READER4 to their respective Linux logins.
+The active private runtime is `$HOME/global-risk-radar/kafka-v2`. Do not reinitialize it, change the roster order, remove data or copy secret material into Git. Preserve the old v1 broker and checkpoint for audit. The owner live publisher holds the same lock as the previous writer.
 
 ```bash
-# Initial preparation only, from the repository root
-umask 077
-K="$HOME/global-risk-radar/team-kafka-v1"
-mkdir -m 700 "$K" || exit 1
-cp role_a/{team_kafka.py,team_reader.py,team_audit.py,TeamSslEngineFactory.java} "$K/"
-cd "$K" || exit 1
-# Extract the verified distribution here before compiling
-mkdir -p team-classes
-javac --release 11 -cp 'kafka_2.13-3.9.2/libs/*' -d team-classes TeamSslEngineFactory.java
-```
-
-The team connector directory on HDFS is `/user/yp2933_nyu_edu/global-risk-radar/team-kafka-deps-v2`. Its four files are kafka-clients 3.9.2, commons-pool2 2.11.1 and the Spark Kafka SQL and token provider JARs for 3.5.3 / Scala 2.12. The reader verifies the pinned bundle hash. Grant only the three teammates read access to files and traversal on the necessary directories.
-
-For a planned stop, run `touch STOP` in the **team** directory and wait for the supervisor and broker to exit. Before resuming, inspect the logs, move the marker aside and keep the existing directory. Confirm the source is running and no other team process owns the directory. The CA and service certificates last 60 days. Plan a coordinated rotation before expiration.
-
-```bash
-cd "$HOME/global-risk-radar/team-kafka-v1" || exit 1
+cd "$HOME/global-risk-radar/kafka-v2" || exit 1
 umask 077
 export PYTHONPATH="$HOME/global-risk-radar/pilot/run-gg2dpjlc/deps/kafka_client.zip"
+python3 shared_check.py
+tail -n 5 feed.log
+grep -E '^LIVE_YARN_COMMIT|^PUBLISHED_V2' publish.log | tail
+```
+
+Monitor the cluster heartbeat, broker membership, end offsets, live heartbeat, deferred slots, available disk and HDFS quota. The supervisor restarts an exited broker. Investigate a missing issuer, repeated writer failure or stale source before resuming. The operator and CA certificates last 60 days. Rotate them in a coordinated maintenance window. Use `shared_check.py --failover` only for a scheduled drill with all replicas synchronized. It intentionally stops one owned broker and writes a tagged test message to the DLQ.
+
+For a controlled stop, create `live/STOP` to stop the producer at a slot boundary and `STOP_PUBLISH` to drain the current writer. Wait for both recorded PIDs to exit. Then create `STOP` to shut down the three brokers. For a restart inspect logs, move stop markers aside and confirm no previous process is running. Set READER2, READER3, READER4 to the approved Linux logins in order. Run only the commands needed for the stopped services.
+
+```bash
 : "${READER2:?}" "${READER3:?}" "${READER4:?}"
-nohup nice -n 10 python3 -u team_kafka.py "$READER2" "$READER3" "$READER4" >>owner.log 2>&1 </dev/null &
-echo $! > owner.pid
-# After BROKER_READY and MIRRORED in owner.log
-python3 -u team_audit.py
+nohup nice -n 10 python3 -u shared_cluster.py "$READER2" "$READER3" "$READER4" >>cluster.log 2>&1 </dev/null &
+echo $! >cluster.pid
+# Wait for a new TEAM_READY line and verify with shared_check.py
+nohup nice -n 10 python3 -u shared_feed.py live >>feed.log 2>&1 </dev/null &
+echo $! >feed.pid
+nohup nice -n 10 python3 -u shared_publish.py serve >>publish.log 2>&1 </dev/null &
+echo $! >publish.pid
 ```
 
-Inspect `owner.log`, `broker.log` and `health.json`. The heartbeat alone cannot prove the mirror is current. Check lag against the source with [team_audit.py](team_audit.py). The audit compares the overlapping retained range at a point in time and checks group isolation. For a failed connection check the host, service and certificate first. Never disable TLS verification.
+Fresh installations require an unused mode-0700 working directory, the original live start anchor, an existing Bronze v1 Delta table and its named HDFS read permissions. Copy the shared Python modules, shared_drill.sh, team_kafka.py, team_reader.py, TeamSslEngineFactory.java, live.py, live_broker.py, producer.py, stream.py, bronze.py and verify_stream.py. Use JDK 11, Python 3.11, cryptography with UTC certificate fields, kafka-python 2.2.15, Spark 3.5.3 / Scala 2.12 and Delta 3.3.3. Verify the [Apache archive](https://archive.apache.org/dist/kafka/3.9.2/) SHA-512 before extracting kafka_2.13-3.9.2. Compile with `javac --release 11 -cp 'kafka_2.13-3.9.2/libs/*' -d team-classes TeamSslEngineFactory.java`. The pinned reader bundles are under the owner HDFS project root in team-kafka-deps-v2 and team-2024-v1. Fresh installations select new internal ports. A lost broker data directory requires recovery, never an automatic reformat.
 
-## Deployment evidence · 2026-12-12 UTC
+## Replay for Persons 1, 2 and 4
 
-These are observations on the Dataproc master under the Person 1 reader identity. Independent checks by Persons 2–4 are [pending](access-matrix.csv).
+Person 1 runs the producer in the private runtime. Other users consume with their own credentials. Use a fresh ID per attempt. The default sample comprises the first ten lines from each of ten verified source ZIPs in five paired slots from March 25, 2024, 00:00 to 01:15 UTC, end exclusive. To reconstruct `sample/`, copy the [verified bundle](HANDOFF.md#1-verify-the-team-bundle) reference/manifest.txt and archives into it, keeping the original ZIP names.
 
-| Topic | Before new slot | Added | Audited interval | Lag |
-|---|---:|---:|---:|---:|
-| Events | 6,347 | 913 | [0, 7260) | 0 |
-| Mentions | 14,001 | 1,879 | [0, 15880) | 0 |
-
-At 03:37:13 UTC the audit verified all 12 reader rules and confirmed that the P1 reader was denied the P2 group. There were no reader write grants. The SHA-256 digests matched on both brokers over length-prefixed offsets, timestamps, keys and values. At 03:37:37 UTC Spark validated all 23,140 payload hashes with zero buffer overflow errors in the final reader log.
-
-```text
-MIRROR_OK grr-live-core-v1-events 0 7260 lag 0 sha256 510c0d86eec634f79c011f91f189545ba39a0fb260cb4802bb19cdf93f468023
-MIRROR_OK grr-live-core-v1-mentions 0 15880 lag 0 sha256 9535a148a21cce75de53ee617c68afc7e5c997faf594c103fd3b3df7be289421
-GROUP_ISOLATION_OK P1 denied access to P2 group
-TEAM_SPARK_OK local-1797046636207 {'grr-live-core-v1-events': 7260, 'grr-live-core-v1-mentions': 15880}
+```bash
+python3 shared_feed.py replay test-02 --speed 100 --rate 200 --drill
+bash shared_drill.sh test-02 recovery-v1
 ```
 
-During commissioning, the Java reader retried full-sized TLS records. Applying the smaller TLS record limit to the producer connection also interrupted mirroring. After separating the listeners, the mirror resumed from its existing offsets and caught up all 2,792 new messages. This validates recovery for that interruption. A multi-account drill and an end-to-end dashboard latency measurement remain open.
+For normal replay omit `--drill`. Set `--manifest`, `--archives`, `--start`, `--end`, `--feeds` and `--limit 0` for a complete verified range. Use 1x, 10x and 100x for D07, with stress toward 1000x only after checking capacity. A run directory contains READY.json, trace.jsonl and the ledger. READY is written after confirmations and flush. The drill also records expected.json and adds ten duplicate deliveries. Its verifier checks payload hashes, all offsets and checkpoint completion. Feed counts exclude deliberate duplicate injections. Separate actual send and acknowledgment times from provider and simulated clocks. Measure consumer backlog and score and dashboard commit times separately before making throughput or freshness claims.
 
-The source Bronze Spark process for slot 20261212033000 received SIGKILL after writing its receipt. The cause was undetermined. Restarting the owner service with its original state published that receipt with zero new sends. The next slot 20261212034500 published successfully under application `local-1797046537810`. Both slots have completion markers after HDFS manifest verification.
+## Observed on December 12, 2026 UTC
+
+All checks below ran under Person 1. The issuer has a four-login allowlist. Persons 2–4 still need to return their own results. No one else's login was used. See the [access matrix](access-matrix.csv).
+
+| Check | Observed evidence |
+|---|---|
+| A07 live | From slot 02:00 through 14:30 inclusive, 51 paired releases, 102 source ZIPs verified, 36,537 Events and 86,830 Mentions. All 123,367 rows matched the send ledger and HDFS manifest counts, with no duplicate offsets or unresolved source failures in this window. |
+| A08 replay | Runs a09 and repeat2 matched the frozen reference for all 100 IDs, their order and hashes. Configured 100x, capped at 200 messages/s. The five-slot sends took 36.429 s and 36.454 s, averaging 2.745 and 2.743 acknowledged records/s. A09 deliberately added ten duplicates after the measured portion. |
+| A09 interrupted application | `application_1788279331828_16427` raised DRILL_POST_MERGE_PRE_CHECKPOINT after the Delta merge. |
+| A09 recovery | `application_1788279331828_16428` reused the same checkpoint. `application_1788279331828_16429` independently confirmed 110 matching delivery offsets, 100 canonical rows, 10 duplicates, zero quarantined, correct raw hashes and committed batch 0. |
+| Live writer | Application `application_1788279331828_16431` published 12 slots at Delta version 17. Application `application_1788279331828_16432` published the next 24 at version 18. Application `application_1788279331828_16433` automatically published another 2,868 rows for the 14:45 slot at version 19. Earlier manifests remain pinned to their original versions. |
+| Broker outage | Node 3 was gracefully stopped. With exactly two replicas in sync, the producer wrote a marked test record to grr-v2-dlq partition 1, offset 0. After automatic restart at 14:34 UTC the reader verified the same record and the check saw three replicas in sync for all 43 base partitions. |
+| Authorization | The operator checked the exact ten ACLs, including no reader write grants. P1's reader succeeded in its own group and was denied access to the P2 group. |
+
+The next observed 14:45 release brought the total to 52 paired slots and 126,235 records (37,301 Events and 88,934 Mentions). GDELT slot labels can lead the observed wall clock. Use sent_utc and the actual receipt times for operational timing.
+
+The A09 checkpoint is `/user/yp2933_nyu_edu/global-risk-radar/shared-v2/replay-a09/events-mentions/recovery-v3/checkpoint`. The live checkpoint is `/user/yp2933_nyu_edu/global-risk-radar/shared-v2/live/events-mentions/bronze-v1/checkpoint`. Each has a sibling deliveries table. The replay Bronze output is private to that run. Live writes merge into `/user/yp2933_nyu_edu/global-risk-radar/live-core-v1/bronze_records`. The publisher verifies both source digests and reads each manifest back from HDFS after atomic rename.
+
+The frozen manifest SHA-256 is `e951434cbe22bf8a0926a547769728c38b8195ba041cef88bf3503622c32e925`. Compare the reference file and expected_id_hash_pairs in the team bundle. Local producer traces record per-message timing. D07 still requires scoring, serving and dashboard observations to establish end-to-end latency or sustainable load.
+
+The former source paused when the 05:30 Events archive returned HTTP 404. It later passed its original size and MD5 checks. The old Spark process received SIGKILL while catching up. The owner retired the old local service and moved ingestion to YARN. The first v2 live submission lacked executor credential localization. After correction the same checkpoint resumed and all 51 releases above reconciled. The personal reader certificate lifetime remains 24 hours. Service certificates are bounded by the CA expiry.
