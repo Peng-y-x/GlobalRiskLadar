@@ -1,10 +1,10 @@
 # Live Events and Mentions on NYU Dataproc
 
-Person 1 runs one producer and one writer. Persons 2–4 read the Delta table and JSON manifests on HDFS. The live branch uses the existing Bronze v1 contract. The frozen [2024 releases](HANDOFF.md), historical GKG case and replay fixtures remain separate. Do not use live rows in the frozen evaluation.
+Person 1 runs one producer and one writer. Persons 2–4 read the Delta table and JSON manifests on HDFS. The live table uses the existing Bronze v1 contract. The frozen [2024 releases](HANDOFF.md), historical GKG case and replay fixtures remain separate. Do not use live rows in the frozen evaluation.
 
 ## Read a published slot
 
-From a checkout of this branch on the Dataproc master, use the verified Delta JARs in the [team bundle](HANDOFF.md#1-verify-the-team-bundle). The variable B points to the downloaded team directory. The live root allows traversal only. Use the two exact paths below.
+From the repository root on the Dataproc master, use the verified Delta JARs in the [team bundle](HANDOFF.md#1-verify-the-team-bundle). Run step 1 of the handoff in the same shell to set `B` to the downloaded team directory. The live root allows traversal only. Use the two exact paths below.
 
 ```bash
 L=/user/yp2933_nyu_edu/global-risk-radar/live-core-v1
