@@ -16,7 +16,7 @@ JAR_SHA = "27d7e4d66e12d66583d0b48e739ffcfb631d05ff5a04fce99985cd3a38d5727e"
 HOME = Path.home()/".grr-team-v1"
 
 
-def enroll():
+def enroll(v2=False):
     from cryptography.hazmat.primitives import serialization as ser
     from cryptography.hazmat.primitives.asymmetric import ec
     os.umask(0o077)
@@ -28,7 +28,7 @@ def enroll():
     point = key.public_key().public_bytes(ser.Encoding.X962,ser.PublicFormat.CompressedPoint)
     with socket.socket(socket.AF_UNIX) as conn:
         conn.settimeout(6)
-        conn.connect(f"/tmp/grr-kafka-{uid}.sock")
+        conn.connect(f"/tmp/grr-kafka-v2-{uid}.sock" if v2 else f"/tmp/grr-kafka-{uid}.sock")
         if struct.unpack("3i",conn.getsockopt(socket.SOL_SOCKET,socket.SO_PEERCRED,12))[1] != uid:
             raise PermissionError("Unexpected issuer UID")
         conn.sendall(point.hex().encode()+b"\n")
