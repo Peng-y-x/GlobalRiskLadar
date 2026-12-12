@@ -103,17 +103,20 @@ def spark_test():
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--legacy",dest="shared",action="store_false",help="Only for the retired master-local v1 mirror")
     p.add_argument("--spark",action="store_true",help="Run a one-time Structured Streaming read")
     p.add_argument("--worker",action="store_true",help=argparse.SUPPRESS)
     args=p.parse_args()
+    if args.shared:
+        HOME = Path.home()/".grr-team-v2"
     if args.worker:
         spark_test()
     else:
-        enroll()
+        enroll(v2=args.shared)
         if args.spark:
             subprocess.run(["spark-submit","--master","local[1]","--deploy-mode","client",
                 "--driver-memory","640m","--conf","spark.ui.enabled=false",
                 "--conf","spark.sql.catalogImplementation=in-memory","--conf","spark.sql.shuffle.partitions=2",
                 "--conf","spark.driver.extraJavaOptions=-XX:ActiveProcessorCount=2",
-                "--jars",jars(),str(Path(__file__).resolve()),"--worker"],
+                "--jars",jars(),str(Path(__file__).resolve()),"--worker",*([] if args.shared else ["--legacy"])],
                 cwd=HOME,env=dict(os.environ, SPARK_LOCAL_IP="127.0.0.1"),check=True)
