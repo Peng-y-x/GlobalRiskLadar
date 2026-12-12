@@ -73,7 +73,7 @@ Use Python 3.11 with PyArrow 16.1.0 and assertions enabled. Expect `PORTABLE_STR
 | `reference/example-envelope.json` | Example with illustrative send times |
 | `owner-reader.txt` | Owner's independent core read. Peer verification is tracked separately. |
 
-Person 4 can use this as a recorded demo and should report the audit result and environment. The SQL schema is in [001_namespaces.sql](001_namespaces.sql). Use the [team Kafka guide](KAFKA.md) for the read-only live mirror on the Dataproc master. Shared PostgreSQL remains unconfirmed. For a future live test, use [the integration runbook](RECOVERY.md). Keep a separate release ID for each scoring and serving run.
+Person 4 can use this as a recorded demo and should report the audit result and environment. The SQL schema is in [001_namespaces.sql](001_namespaces.sql). Use the [team Kafka guide](KAFKA.md) for the replicated Kafka service and YARN reader. Shared PostgreSQL remains unconfirmed. For recovery evidence, use [the integration runbook](RECOVERY.md). Keep a separate release ID for each scoring and serving run.
 
 ## Bronze v1 fields
 
