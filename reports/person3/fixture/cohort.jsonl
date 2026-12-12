@@ -1,0 +1,2 @@
+{"asset_id": "fixture:choke", "eligible": true, "kind": "chokepoint", "mean_2021": 100, "reason": "eligible", "selected": true, "valid_days": 365}
+{"asset_id": "fixture:port", "eligible": true, "kind": "port", "mean_2021": 100, "rank": 1, "reason": "selected", "selected": true, "valid_days": 365}

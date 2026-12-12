@@ -1,0 +1,154 @@
+{
+  "mode": "real",
+  "coverage": [
+    {
+      "day": "2024-03-25",
+      "kind": "port",
+      "expected": 2071,
+      "retrieved": 2071
+    },
+    {
+      "day": "2024-03-26",
+      "kind": "port",
+      "expected": 2071,
+      "retrieved": 2071
+    },
+    {
+      "day": "2024-03-27",
+      "kind": "port",
+      "expected": 2071
+    },
+    {
+      "day": "2024-03-25",
+      "kind": "chokepoint",
+      "expected": 28,
+      "retrieved": 28
+    },
+    {
+      "day": "2024-03-26",
+      "kind": "chokepoint",
+      "expected": 28,
+      "retrieved": 28
+    },
+    {
+      "day": "2024-03-27",
+      "kind": "chokepoint",
+      "expected": 28
+    }
+  ],
+  "receipts": [
+    {
+      "name": "chokepoint-count-2024-03-25.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-26+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "48270895c6bf4f32f711afaaa3b45131564a9c92240e6ed2400fa43e2c414d7c"
+    },
+    {
+      "name": "chokepoint-count-2024-03-26.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-26+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "48270895c6bf4f32f711afaaa3b45131564a9c92240e6ed2400fa43e2c414d7c"
+    },
+    {
+      "name": "chokepoint-count-2024-03-27.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-27+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-28+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "48270895c6bf4f32f711afaaa3b45131564a9c92240e6ed2400fa43e2c414d7c"
+    },
+    {
+      "name": "chokepoint-ids.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnIdsOnly=true",
+      "sha256": "bbafa95d56156723a288ad945e7b54e9ee3506a41c30a8ff8073adc60c4b0b7d"
+    },
+    {
+      "name": "chokepoint-metadata-end.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json",
+      "sha256": "a13521f49ffc71ff318d700291b76e5511b7aa58ecb183c7d41c10b7464430e1"
+    },
+    {
+      "name": "chokepoint-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json",
+      "sha256": "a13521f49ffc71ff318d700291b76e5511b7aa58ecb183c7d41c10b7464430e1"
+    },
+    {
+      "name": "chokepoint-page-0.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=10000",
+      "sha256": "ea5a899bbc0f3c133e629afd7a1bf1dee7a4165650889773a347b244f01281c2"
+    },
+    {
+      "name": "port-count-2024-03-25.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-26+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "c6a4751b595862932db79f067ea16d1d1d0a8af14149eaedcbf47b56d8a45bfb"
+    },
+    {
+      "name": "port-count-2024-03-26.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-26+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "c6a4751b595862932db79f067ea16d1d1d0a8af14149eaedcbf47b56d8a45bfb"
+    },
+    {
+      "name": "port-count-2024-03-27.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-27+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-28+00%3A00%3A00%27&returnCountOnly=true",
+      "sha256": "c6a4751b595862932db79f067ea16d1d1d0a8af14149eaedcbf47b56d8a45bfb"
+    },
+    {
+      "name": "port-ids.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnIdsOnly=true",
+      "sha256": "e75163c955c1c6df8a7a8b0fad3088c63db633c0dae617d7d49d8e526e14ef4a"
+    },
+    {
+      "name": "port-metadata-end.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0?f=json",
+      "sha256": "d74f13617adcb1736313d9ec2941581748780dbf11b81d991e06fb8e8aadccfd"
+    },
+    {
+      "name": "port-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0?f=json",
+      "sha256": "d74f13617adcb1736313d9ec2941581748780dbf11b81d991e06fb8e8aadccfd"
+    },
+    {
+      "name": "port-page-0.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000",
+      "sha256": "e70a409497bd0fc1a7adccf8c1b90fa0da8a4c299ba78240910c0fb443fe84e1"
+    },
+    {
+      "name": "port-page-1000.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000",
+      "sha256": "3a9fa637ab7a3651f7b725a4764f94b74679036a6467d6c15ca7d4cebf2b4af6"
+    },
+    {
+      "name": "port-page-2000.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000",
+      "sha256": "c324ee579a8151dd29a7dc22ce3dc8c20d6c9032093d77093806864eb35f2243"
+    },
+    {
+      "name": "port-page-3000.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=3000&resultRecordCount=1000",
+      "sha256": "bcdeb5e8350355c30ad540e553a55a0bc78cc5254d8d4b238a2a828d15cb330e"
+    },
+    {
+      "name": "port-page-4000.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=%2A&resultOffset=4000&resultRecordCount=1000",
+      "sha256": "985aabba270a3eae4b5759f8505b26a41c4a10e30670890c4bbb2d29178e22ef"
+    }
+  ],
+  "samples": [
+    {
+      "asset_id": "port:port1325",
+      "day": "2024-03-25",
+      "metric": "portcalls",
+      "unit": "calls/day",
+      "value": 3,
+      "quality": "reported",
+      "snapshot_id": "b6d199ffb5bc1e02c26faa584c760908edff17b363a74b45a1de18e2910c660f"
+    },
+    {
+      "asset_id": "chokepoint:chokepoint1",
+      "day": "2024-03-25",
+      "metric": "n_total",
+      "unit": "transits/day",
+      "value": 47,
+      "quality": "reported",
+      "snapshot_id": "7e9ba0b9c223ea02cfb6d91d83ccfed8089b386c91a3130a5917222f7da438ea"
+    }
+  ],
+  "attribution": "IMF PortWatch / UN Global Platform",
+  "utc_start": "2024-03-25",
+  "utc_end_exclusive": "2024-03-27"
+}

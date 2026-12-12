@@ -1,0 +1,23 @@
+{
+  "cohort_sha256": "201bc0116435cd0c6f60f031226671f46257df98b3d5adff074222709b5970a4",
+  "disruption_rows": 133,
+  "evaluation_window": [
+    "2024-01-01",
+    "2025-01-01"
+  ],
+  "input_hashes": {
+    "/tmp/grr-cohort/assets.jsonl": "cab1c8ffd6088d9ab888fbdc9af8695843fccd81f20f3f6a43a56a8fd130a851",
+    "/tmp/grr-history/traffic.jsonl": "2f2b448f0067b1f1d213d1d843e65efe8a2e29b2a6208000d8fb4942d515c0bb",
+    "configs/validation/person3-v1.json": "853eb8f24165126e8907e43461f512ab899de0f6d2691022134ecbd5fe71d642"
+  },
+  "label_rows": 106704,
+  "mode": "real",
+  "outputs": {
+    "asset_cells.jsonl": "84dfa6e11fb6c3a909cd8eec85293e55ea124ad02d8871814726d1051e04ff48",
+    "cohort.jsonl": "201bc0116435cd0c6f60f031226671f46257df98b3d5adff074222709b5970a4",
+    "disruptions.jsonl": "19a01a2c2480d29f2102c7329f2b4bb5dce6973abc14cd7e050eefac031f2a46",
+    "labels_daily.jsonl": "0fea8b7c13276d18693e3f5a80c7b6542d49ddd6fce93f3ea58b82c08a0fe5cb"
+  },
+  "score_status": "not supplied",
+  "selected_assets": 48
+}
