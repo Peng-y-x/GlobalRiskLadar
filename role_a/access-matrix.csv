@@ -1,5 +1,5 @@
 role,formal_hdfs_acl,team_bundle_acl,formal_read_test,replay_audit,shared_postgres,shared_kafka,evidence
-Person 1,owner,owner,verified_core_and_gkg,verified,pending_endpoint,verified_owner_mtls,See evidence/team-verification.json
-Person 2,read_only,read_only,pending_peer,pending_peer,pending_endpoint,read_acl_pending_peer,Earlier sample TSV counts and isolated integration reported separately
-Person 3,read_only,read_only,pending_peer,pending_peer,pending_endpoint,read_acl_pending_peer,Confirm inventory and validation scope
-Person 4,read_only,read_only,pending_peer,pending_peer,pending_endpoint,read_acl_pending_peer,Confirm portable audit and clean setup
+Person 1,owner,owner,verified_core_and_gkg,verified,pending_endpoint,v2_owner_yarn_verified,See KAFKA.md and evidence/team-verification.json
+Person 2,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Earlier sample TSV counts and isolated integration reported separately
+Person 3,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Confirm inventory and validation scope
+Person 4,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Confirm portable audit and clean setup
