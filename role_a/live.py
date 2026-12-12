@@ -127,6 +127,10 @@ def publish(stamp, addr):
         spark.stop()
 
 
+class PendingSource(Exception):
+    """Retry only the affected slot. Never reset the delivery ledger."""
+
+
 def process(stamp, producer, addr):
     a = slot_args(stamp, addr)
     def send(topic, key, row):
@@ -137,6 +141,13 @@ def process(stamp, producer, addr):
         print("SENT", stamp, result, flush=True)
         if not result["failed"] and not result["missing"]:
             break
+        if delay is None:
+            import sqlite3
+            from contextlib import closing
+            with closing(sqlite3.connect(a.state)) as db:
+                failed_send = db.execute("SELECT 1 FROM failures WHERE run=?", (a.run_id,)).fetchone()
+            if not failed_send:
+                raise PendingSource(stamp)
         if delay is None or Path("STOP").exists():
             raise RuntimeError("Incomplete source or delivery. Inspect sent.sqlite")
         time.sleep(delay)
@@ -190,13 +201,27 @@ def serve():
                     print("DISCOVERY_RETRY", utcnow(), type(exc).__name__, flush=True)
                     time.sleep(60)
                     continue
-                for stamp in slots:
+                # Check for newer releases frequently even during a long catch-up.
+                retry_file = Path("source-retry.json")
+                retries = json.loads(retry_file.read_text()) if retry_file.exists() else {}
+                due = [s for s in slots if time.time() >= retries.get(s, 0)]
+                work = due[:3] if len(due) <= 3 else [*due[:2], due[-1]]
+                for stamp in work:
                     if Path("STOP").exists():
                         return
                     quota = subprocess.check_output(["hdfs","dfs","-count","-q","/user/"+getpass.getuser()], text=True).split()
                     if int(quota[1]) < 15000 or int(quota[3]) < 55*1024**3 or shutil.disk_usage(".").free < 20*1024**3:
                         raise RuntimeError("Storage reserve reached")
-                    process(stamp, producer, opts["bootstrap_servers"])
+                    try:
+                        process(stamp, producer, opts["bootstrap_servers"])
+                    except PendingSource:
+                        retries[stamp] = time.time()+900
+                        print("SOURCE_DEFERRED", stamp, retries[stamp], flush=True)
+                    else:
+                        retries.pop(stamp, None)
+                    atomic(retry_file, json.dumps(retries))
+                if len(due) > len(work):
+                    continue
                 for _ in range(60):
                     if Path("STOP").exists():
                         return
