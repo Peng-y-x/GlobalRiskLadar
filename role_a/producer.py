@@ -139,8 +139,11 @@ def run(a, send, clock=time.monotonic, sleep=time.sleep):
                             db.execute("INSERT INTO deliveries VALUES(?,?,?,?,?,?,?)",
                                        (a.run_id,key,topic,part,offset,utcnow(),attempts))
                             db.execute("DELETE FROM failures WHERE run=? AND id=?", (a.run_id,key))
-                            db.commit()
                             metrics["acknowledged"] += 1
+                            # Only acknowledged sends enter the transaction. A crash can replay
+                            # its uncommitted tail, which Bronze merges by immutable record ID.
+                            if metrics["acknowledged"] % getattr(a, "ledger_batch", 1) == 0:
+                                db.commit()
                     except Exception as exc:
                         state, reason = "failed", type(exc).__name__ + ": " + str(exc)[:160]
                         metrics["failed"] += 1
