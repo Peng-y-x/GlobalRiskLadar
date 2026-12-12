@@ -14,9 +14,9 @@ The [December 2 evidence](dataproc-evidence.json) covers the isolated component 
 
 Use [the read-only replay audit](HANDOFF.md) for the saved output. Events offsets are [0,50) and Mentions offsets are [0,60), both on partition 0. Payload hashes match the reference. Real-time service availability and end-to-end performance remain unmeasured in a shared environment.
 
-## Future shared run · pending service access
+## Joint replay · requires separate writable topics
 
-No shared broker address or PostgreSQL credential is published here. Get the approved bootstrap servers, client configuration, topic permissions and retention settings from the service owner. Use ignored local configuration following [.env.example](.env.example). A07 covers Events and Mentions. GKG is scoped to the historical case. Person 1 owns the sink and checkpoint. Give readers access to the published output after validation.
+The [shared live broker](KAFKA.md) lets teammates consume A07. Use those records for the A09 reader check with a separate checkpoint. For fault injection and replay, get separate writable topics and client settings from the service owner. Keep all replay records out of both live brokers. Shared PostgreSQL is still pending. Use ignored local configuration following [.env.example](.env.example). A07 covers Events and Mentions. GKG is scoped to the historical case. Person 1 owns the sink and checkpoint. Give readers access to the published output after validation.
 
 From the repository root, reuse the downloaded `B` from the handoff. Set `GRR_DATA_ROOT` and `GRR_CHECKPOINT_ROOT` to distinct writable HDFS roots outside all releases. Use a fresh scenario and empty, authorized topics. Have the Delta and Spark Kafka JAR lists available and install kafka-python 2.2.15 for the producer. This example sends 100 messages once. It does not inject the ten duplicates.
 
