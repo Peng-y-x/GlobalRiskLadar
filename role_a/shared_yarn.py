@@ -66,9 +66,9 @@ def submit(a):
         env = dict(os.environ,GRR_SPARK_KAFKA_CONFIG=str(config),GRR_GROUP_PREFIX=info["role"]+"-yarn")
         env.pop("SPARK_LOCAL_IP",None)
         cmd = ["spark-submit","--master","yarn","--deploy-mode","client","--num-executors","2",
-               "--executor-cores","1","--driver-memory","1g","--executor-memory","1g",
+               "--executor-cores","1","--driver-memory","768m","--executor-memory","1g",
                "--conf","spark.dynamicAllocation.enabled=false","--conf","spark.sql.shuffle.partitions=4",
-               "--conf","spark.driver.extraJavaOptions=-XX:ActiveProcessorCount=2",
+               "--conf","spark.driver.extraJavaOptions=-XX:ActiveProcessorCount=2 -XX:+UseSerialGC -XX:ReservedCodeCacheSize=96m",
                "--conf","spark.ui.enabled=false","--conf","spark.sql.catalogImplementation=in-memory",
                "--conf","spark.databricks.delta.snapshotPartitions=2",
                "--conf","spark.sql.extensions=io.delta.sql.DeltaSparkSessionExtension",
