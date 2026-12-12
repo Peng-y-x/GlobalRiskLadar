@@ -81,6 +81,7 @@ def initialize():
         "listeners=TEAM://"+addr+",CONTROLLER://"+ctl, "advertised.listeners=TEAM://"+addr,
         "listener.security.protocol.map=TEAM:SSL,CONTROLLER:SSL",
         "controller.listener.names=CONTROLLER", "inter.broker.listener.name=TEAM",
+        "listener.name.team.ssl.engine.factory.class=grr.TeamSslEngineFactory",
         "ssl.client.auth=required", "ssl.keystore.type=PEM", "ssl.truststore.type=PEM",
         "ssl.keystore.location="+str(HERE/"broker.pem"), "ssl.truststore.location="+str(HERE/"ca.pem"),
         "authorizer.class.name=org.apache.kafka.metadata.authorizer.StandardAuthorizer",
@@ -168,7 +169,7 @@ def mirror():
     opts = dict(enable_auto_commit=False, group_id=None, auto_offset_reset="none")
     parts = [TopicPartition(topic,0) for topic in TOPICS]
     with closing(KafkaConsumer(**source,**opts)) as src, closing(KafkaConsumer(**operator(),**opts)) as dst, \
-         closing(KafkaProducer(**operator(),acks="all",retries=0,max_request_size=8388608)) as out:
+         closing(KafkaProducer(**operator(),acks="all",retries=0,batch_size=8192,max_request_size=8388608)) as out:
         src.assign(parts)
         dst.assign(parts)
         starts, ends, pos = src.beginning_offsets(parts), src.end_offsets(parts), dst.end_offsets(parts)
@@ -216,6 +217,10 @@ def serve():
     if Path("roster").read_text()!=roster:
         raise RuntimeError("Roster mismatch")
     os.environ.update(KAFKA_HEAP_OPTS="-Xms128m -Xmx384m -XX:ActiveProcessorCount=2",LOG_DIR=str(HERE/"logs"))
+    classes = HERE / "team-classes"
+    if not (classes/"grr/TeamSslEngineFactory.class").is_file():
+        raise RuntimeError("Compile TeamSslEngineFactory.java first. See KAFKA.md")
+    os.environ["CLASSPATH"] = str(classes)
     initialize()
     with open("broker.log","a") as log, socket.socket(socket.AF_UNIX) as sock:
         proc = subprocess.Popen([BINS/"kafka-server-start.sh","server.properties"],stdout=log,stderr=subprocess.STDOUT)
