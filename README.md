@@ -2,13 +2,13 @@
 
 Use `main` for the 2024 evaluation and live GDELT ingestion. This repository contains the code, data contracts, verification results and team instructions. The Bronze tables, full release index and Spark dependencies are on **NYU Dataproc HDFS**. Sign in with your own course account to read them.
 
-**Team Kafka** · On the NYU Dataproc master, run `python3 role_a/team_reader.py --spark` from the repository root. The [Kafka guide](role_a/KAFKA.md) covers read-only topics, individual consumer groups, enrollment and verification. The shared broker is reachable only from that same master.
+**Shared Kafka v2** · Sign in to the NYU Dataproc master and run `python3 role_a/shared_yarn.py --source replay-a09` for a bounded read on YARN. Use `python3 role_a/shared_yarn.py` for live Events and Mentions. See the [Kafka guide](role_a/KAFKA.md) for personal certificates, client settings, checkpoint paths, replay runs and recovery evidence. The old loopback mirror has been retired.
 
 ## Start with your role
 
 | Owner | First step | What to share |
 |---|---|---|
-| Person 2 · Parsing and scoring | [Read historical Bronze](role_a/HANDOFF.md). For live input choose [Kafka](role_a/KAFKA.md) or [published Delta](role_a/LIVE.md). Use the [Bronze field definitions](role_a/HANDOFF.md#bronze-v1-fields) for both. | Two `CONSUMER_OK` lines, `LIVE_CONSUMER_OK` with YARN IDs, and `TEAM_SPARK_OK` from the master. Then share Silver paths and eligible scoring dates. |
+| Person 2 · Parsing and scoring | [Read historical Bronze](role_a/HANDOFF.md). For live input choose [Kafka](role_a/KAFKA.md) or [published Delta](role_a/LIVE.md). Use the [Bronze field definitions](role_a/HANDOFF.md#bronze-v1-fields) for both. | Two `CONSUMER_OK` lines, `LIVE_CONSUMER_OK` with YARN IDs, and `SHARED_YARN_OK` with your own output path. Then share Silver paths and eligible scoring dates. |
 | Person 3 · PortWatch validation | Check [coverage and gaps](role_a/COVERAGE.md) and [excluded dates](role_a/formal/closeout/excluded.csv). Start with March 25–26, 2024 UTC. | Agreed evaluation dates, missing-data policy and Baltimore case window. |
 | Person 4 · Dashboard and benchmarks | Follow the [recorded replay audit](role_a/HANDOFF.md) and review [live run evidence](role_a/live-verification.json) and the [SQL schema](role_a/001_namespaces.sql). | `PORTABLE_STREAM_OK`, environment versions and which results came from live tests. |
 | Person 1 · Ingestion and recovery | Maintain the [historical pipeline](role_a/formal/README.md), [live writer](role_a/LIVE.md) and [recovery tests](role_a/RECOVERY.md). | Published manifests, read checks and [access status](role_a/access-matrix.csv). |
@@ -29,7 +29,7 @@ python3 role_a/verify_handoff.py
 
 ## Shared data
 
-Use full paths. Parent directories allow traversal. Person 1 maintains the source broker and a read-only team mirror. The HDFS readers work independently of Kafka client enrollment.
+Use full paths. Parent directories allow traversal. Person 1 runs the three brokers, live producer and canonical writer. Teammates have read access and separate consumer groups. The HDFS readers work independently of Kafka client enrollment.
 
 | Dataset | HDFS path | How to use it |
 |---|---|---|
@@ -42,7 +42,7 @@ Use full paths. Parent directories allow traversal. Person 1 maintains the sourc
 
 ## Verification
 
-The [owner's historical checks](role_a/evidence/team-verification.json) and [two live batches](role_a/live-verification.json) document successful reads and a clean restart. The [team Kafka audit](role_a/KAFKA.md) checks the mirror and group isolation. Independent teammate reads, joint recovery tests, downstream scores and a full backup restore require separate evidence. For older experiments and environment setup, see the [ingestion guide](role_a/README.md).
+The [owner's historical checks](role_a/evidence/team-verification.json) and [two live batches](role_a/live-verification.json) document successful reads and a clean restart. The [team Kafka audit](role_a/KAFKA.md) records the shared YARN restart test and group isolation. Independent teammate reads, downstream scores and a full backup restore require separate evidence. For older experiments and environment setup, see the [ingestion guide](role_a/README.md).
 
 Run the offline checks from the repository root with Python 3.11.
 
