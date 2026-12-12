@@ -1,0 +1,54 @@
+{
+  "run": "formal-2024-22yH5g",
+  "checked_date_utc": "2026-12-09",
+  "environment": "NYU Dataproc / HDFS / YARN",
+  "verified_as": "Person 1 (owner)",
+  "team_bundle": "/user/yp2933_nyu_edu/global-risk-radar/team-2024-v1",
+  "sha256_of_bundle_checksums": "81af9a7aafb5752729794cfc6b702214c168e9d4559e22390ab9dd38cf171238",
+  "bundle_files_verified": 46,
+  "source_zips_md5_verified": 10,
+  "source_archive": "pipeline-v3.tgz",
+  "source_archive_member_differences": [],
+  "verification_output": [
+    "SUMMARY_OK 1189 452939604 201743 9116",
+    "BUNDLE_OK 1189 releases"
+  ],
+  "delta_version": 0,
+  "owner_consumer_checks": [
+    {
+      "release": "gdelt-20240325-core-v1",
+      "events": 137364,
+      "mentions": 371418,
+      "application": "application_1788279331828_15386",
+      "result": "CONSUMER_OK"
+    },
+    {
+      "release": "gdelt-20240325-gkg-v1",
+      "gkg": 151247,
+      "application": "application_1788279331828_15388",
+      "result": "CONSUMER_OK"
+    }
+  ],
+  "recorded_replay_audit": {
+    "offsets": 110,
+    "unique_rows": 100,
+    "duplicate_deliveries": 10,
+    "quarantine": 0,
+    "committed_batch": 0,
+    "end_offsets_exclusive": {
+      "grr-test-mentions": {
+        "0": 60
+      },
+      "grr-test-events": {
+        "0": 50
+      }
+    },
+    "source_hashes_match": true
+  },
+  "access": "Named traversal and read-only permissions verified from owner for Persons 2, 3 and 4. Independent peer reads pending.",
+  "open_items": [
+    "Shared Kafka and PostgreSQL endpoint acceptance",
+    "Joint restarts and serving publication check",
+    "Independent full historical backup restore"
+  ]
+}

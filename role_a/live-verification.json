@@ -1,0 +1,55 @@
+{
+  "checked_utc_date": "2026-12-12",
+  "operator": "Person 1 on NYU Dataproc",
+  "scope": "First two real GDELT releases, supervised clean restart between batches",
+  "root": "/user/yp2933_nyu_edu/global-risk-radar/live-core-v1",
+  "broker": "Private authenticated loopback, persistent KRaft log, one partition per topic",
+  "writer": "Spark Structured Streaming local[1], AvailableNow per ready pair",
+  "record_check": "Per-source record IDs and SHA-256 of original bytes compared with committed Delta rows",
+  "offset_convention": "First and last Kafka offsets inclusive",
+  "releases": [
+    {
+      "manifest": "manifests/20261212020000.json",
+      "delta_version": 1,
+      "checkpoint_batch": 0,
+      "spark_application": "local-1797041270840",
+      "events": 903,
+      "mentions": 2040,
+      "events_offsets": [0, 902],
+      "mentions_offsets": [0, 2039],
+      "rows": 2943
+    },
+    {
+      "manifest": "manifests/20261212021500.json",
+      "delta_version": 2,
+      "checkpoint_batch": 1,
+      "spark_application": "local-1797041527623",
+      "events": 1085,
+      "mentions": 2040,
+      "events_offsets": [903, 1987],
+      "mentions_offsets": [2040, 4079],
+      "rows": 3125
+    }
+  ],
+  "total_rows": 6068,
+  "independent_owner_yarn_read": {
+    "application": "application_1788279331828_16269",
+    "release": "live-20261212020000",
+    "result": "LIVE_CONSUMER_OK",
+    "events": 903,
+    "mentions": 2040
+  },
+  "historical_reader_recheck": {
+    "revision": "d862a096bda2fbdf46a2e636fdd6ceb1090b282d",
+    "core": "application_1788279331828_16264",
+    "gkg": "application_1788279331828_16265",
+    "result": "CONSUMER_OK",
+    "events": 137364,
+    "mentions": 371418,
+    "gkg": 151247
+  },
+  "limits": [
+    "Reader permissions checked by the owner. Teammate account tests pending.",
+    "No shared Kafka endpoint, cross-account crash drill, or end-to-end dashboard measurement."
+  ]
+}

@@ -1,0 +1,17 @@
+2026-12-09 13:51:08,005 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-09 13:51:09,505 WARN shortcircuit.DomainSocketFactory: The short-circuit local reads feature cannot be used because libhadoop cannot be loaded.
+CHECKED core 20220628 1
+CHECKED core 20221006 101
+CHECKED core 20230114 199
+CHECKED core 20230424 298
+CHECKED core 20230802 398
+CHECKED core 20231110 498
+CHECKED core 20240218 598
+CHECKED core 20240528 698
+CHECKED core 20240905 798
+CHECKED core 20241214 898
+CHECKED gkg 20230801 916
+CHECKED gkg 20231109 1016
+CHECKED gkg 20240217 1116
+{'warmup': {'days': 549, 'rows': 243733034, 'zips': 105178, 'source_gaps_on_released_days': 230, 'parts': 2314, 'parquet_bytes': 25291545353}, 'evaluation': {'days': 366, 'rows': 169284576, 'zips': 70268, 'source_gaps_on_released_days': 4, 'parts': 1601, 'parquet_bytes': 17588925938}, 'case': {'days': 274, 'rows': 39921994, 'zips': 26297, 'source_gaps_on_released_days': 7, 'parts': 5201, 'parquet_bytes': 136545882371}} {'warmup_events': 64230169, 'warmup_mentions': 179502865, 'evaluation_mentions': 123904957, 'evaluation_events': 45379619, 'case_gkg': 39921994} [['20221110', 192, 16, 176, 0], ['20221111', 192, 150, 42, 0], ['20230323', 88, 14, 74, 104]] {404: 180}
+CLOSEOUT_VERIFIED 1189 452939604
