@@ -38,7 +38,7 @@ def issue(name, public, ca, signer, server=False):
                .issuer_name(ca.subject if ca else subject).public_key(public)
                .serial_number(x509.random_serial_number())
                .not_valid_before(now - dt.timedelta(minutes=2))
-               .not_valid_after(now + dt.timedelta(hours=24 if name.startswith("grr-p") else 24*60))
+               .not_valid_after(now + dt.timedelta(hours=24 if name in {"grr-p1", "grr-p2", "grr-p3", "grr-p4"} else 24*60))
                .add_extension(x509.BasicConstraints(ca=ca is None, path_length=None), critical=True))
     if ca:
         usage = [EKU.CLIENT_AUTH]
