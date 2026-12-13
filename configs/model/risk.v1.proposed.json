@@ -1,0 +1,44 @@
+{
+  "version": "grr.risk_reference.v1.b08.proposed",
+  "status": "draft_not_frozen",
+  "rules": {
+    "score": "100*stable_sigmoid(mean(all_required_z)); never_reweight_missing_components",
+    "drivers": "z/number_of_required_components; u_null_if_any_required_component_missing",
+    "threshold": "calendar_[d-365,d); latest_known_score_version_per_day; valid_scores_only",
+    "quantile": "exact_order_statistic_rank_ceil(98*n/100); integer_arithmetic",
+    "crossing": "strict_score_greater_than_threshold; null_if_score_or_threshold_unavailable",
+    "partition": "region_kind,region_id,variant,model_version,daily_grain,policy_hash",
+    "knowledge": "inherited_B07_feature_as_of_cutoff_is_conservative_knowledge_bound; no_publication_claim",
+    "real_gkg": "disabled_pending_theme_freeze",
+    "formal_alerts": "disabled_for_all_draft_reference_rows",
+    "score_meaning": "relative_anomaly_index_not_disruption_probability"
+  },
+  "baseline_policy_sha256": "1e06cfa29336c4029eb98f6e66f6a5a956abf2d05ae173820c72f4603999e2d9",
+  "variants": {
+    "core": [
+      "V",
+      "S",
+      "T",
+      "P"
+    ],
+    "gkg": [
+      "V",
+      "S",
+      "T",
+      "P",
+      "G"
+    ]
+  },
+  "model_versions": {
+    "core": "grr.core.v1.proposed",
+    "gkg": "grr.gkg.v1.proposed"
+  },
+  "threshold_lookback_days": 365,
+  "minimum_threshold_days": 300,
+  "review": {
+    "P02": "pending_freeze",
+    "GKG": "pending_theme_freeze_and_variant_calibration",
+    "asset_thresholds": "Person_3_C05; not_implemented_here",
+    "reference_only": true
+  }
+}

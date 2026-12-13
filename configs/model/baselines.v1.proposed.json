@@ -1,0 +1,42 @@
+{
+  "version": "grr.baseline_reference.v1.b07.proposed",
+  "status": "draft_not_frozen",
+  "rules": {
+    "history": "calendar_[d-90,d); missing_dates_absent; eligible_values_only",
+    "sd": "sample_ddof_1",
+    "knowledge": "feature_as_of_cutoff_is_conservative_knowledge_bound; no_publication_time_claim",
+    "selection": "latest_feature_knowledge_then_feature_id_then_observation_id; history_known_by_target_version",
+    "V_support": "all_events_and_distinct_region_documents",
+    "S_support": "valid_severity_events_and_distinct_documents_on_valid_severity_events",
+    "T_support": "all_events_and_valid_distinct_tone_documents",
+    "G_support": "minimum_3_evaluable_articles; real_disabled_until_theme_freeze",
+    "completeness": "incomplete_days_excluded_from_all_baseline_histories",
+    "zero_sd": "zero_only_if_absolute_difference_le_1e-12; otherwise_null_zero_variance_new_value",
+    "persistence": "count_V_strictly_greater_than_2_on_[d-6,d]; require_all_seven_valid; own_prior_90_day_baseline",
+    "history_vintages": "each_prior_standardized_value_uses_its_selected_feature_versions_own_knowledge_bound",
+    "stage": "draft_reference_calculations_only; scoring_disabled"
+  },
+  "daily_policy_sha256": "16829b915f2d1714cc97abf305c96cfbe2621838ede443153cd4eaf9281e7f30",
+  "methodology_sha256": "52b5ad913c03f5996133b649ff1c71a22ebc1dc736acb2a0ac5eb6bd1f58920b",
+  "lookback_days": 90,
+  "minimum_valid_days": 60,
+  "persistence_days": 7,
+  "persistence_threshold": 2,
+  "zero_sd_absolute_tolerance": 1e-12,
+  "support": {
+    "country": {
+      "events": 20,
+      "documents": 10
+    },
+    "cell": {
+      "events": 5,
+      "documents": 3
+    }
+  },
+  "gkg_minimum_articles": 3,
+  "review": {
+    "P02": "pending_freeze",
+    "GKG": "pending_theme_approval",
+    "history": "real_pilot_has_no_eligible_daily_history"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "data_mode": "fixture",
+  "input_rows": 6,
+  "accepted_rows": 5,
+  "rejected_rows": 1,
+  "tables": {
+    "events": 2,
+    "selected_events": 1,
+    "mentions": 2,
+    "orphan_mentions": 1,
+    "gkg_articles": 1,
+    "quarantine": 1,
+    "geography": 1,
+    "event_regions": 2,
+    "event_documents": 1,
+    "documents": 1,
+    "region_documents": 2
+  }
+}

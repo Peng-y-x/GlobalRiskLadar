@@ -1,0 +1,1502 @@
+{
+  "scope": "B07 private local baseline/persistence reference; implementation verified, owner acceptance pending",
+  "checked_date": "2026-12-07",
+  "branch": "parsing-scoring",
+  "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "code_state": "uncommitted_worktree",
+  "existing_tests": 126,
+  "new_b07_tests": 23,
+  "total_tests_passed": 149,
+  "test_log": "artifacts/b07/checks-20261207/tests.log",
+  "real_packet": "artifacts/b07/pilot-20261207",
+  "fixture_packet": "artifacts/b07/fixture-20261207",
+  "real_manifest_sha256": "8413bc6787d6d718ee33e5ca933f7d5386b0321167595c2af5a544c0a56a98b4",
+  "fixture_manifest_sha256": "ee0fb380858eddb53af1ad31d65e98763406a581211f34805168f8fd2695b00c",
+  "real_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "baseline_rows": 265,
+      "eligible_source_versions": 53,
+      "input_rows": 53,
+      "replay_rows": 0,
+      "selected_target_features": 53,
+      "standardized_rows_by_component": {
+        "G": 0,
+        "P": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0
+      },
+      "warmup_regions": 53
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "e20eaaedbb23e738ab15e68bdefbf1d961dea33a0554fae5ea9d14f218e39af1",
+    "status": "B07_READBACK_OK"
+  },
+  "fixture_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "baseline_rows": 100,
+      "eligible_source_versions": 400,
+      "input_rows": 400,
+      "replay_rows": 0,
+      "selected_target_features": 20,
+      "standardized_rows_by_component": {
+        "G": 20,
+        "P": 20,
+        "S": 20,
+        "T": 20,
+        "V": 20
+      },
+      "warmup_regions": 2
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "0e4340d2c96d367f2455af25aa9d4222922c8cc123c82dd01fa254073d28ac4d",
+    "status": "B07_READBACK_OK"
+  },
+  "independent_numpy_audit": {
+    "absolute_tolerance": 1e-09,
+    "baseline_rows": 100,
+    "data_mode": "fixture",
+    "exact_valid_day_counts": true,
+    "maximum_numeric_absolute_error": 4.440892098500626e-16,
+    "nulls_match": true,
+    "numpy_version": "2.3.5",
+    "relative_tolerance": 1e-09,
+    "scope": "single-version synthetic aggregates; version/knowledge behavior checked by unit tests",
+    "status": "B07_INDEPENDENT_NUMPY_AUDIT_OK"
+  },
+  "archived_real_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "baseline_rows": 265,
+      "eligible_source_versions": 53,
+      "input_rows": 53,
+      "replay_rows": 0,
+      "selected_target_features": 53,
+      "standardized_rows_by_component": {
+        "G": 0,
+        "P": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0
+      },
+      "warmup_regions": 53
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "e20eaaedbb23e738ab15e68bdefbf1d961dea33a0554fae5ea9d14f218e39af1",
+    "status": "B07_READBACK_OK"
+  },
+  "archived_fixture_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "baseline_rows": 100,
+      "eligible_source_versions": 400,
+      "input_rows": 400,
+      "replay_rows": 0,
+      "selected_target_features": 20,
+      "standardized_rows_by_component": {
+        "G": 20,
+        "P": 20,
+        "S": 20,
+        "T": 20,
+        "V": 20
+      },
+      "warmup_regions": 2
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "0e4340d2c96d367f2455af25aa9d4222922c8cc123c82dd01fa254073d28ac4d",
+    "status": "B07_READBACK_OK"
+  },
+  "previous_b06_readback": {
+    "counts": {
+      "b02": {
+        "distinct_documents": 61,
+        "event_documents": 257,
+        "events": {
+          "after_cutoff_rows": 0,
+          "eligible_rows": 236,
+          "input_rows": 236,
+          "replay_rows": 0,
+          "unique_source_versions": 236
+        },
+        "matched_mentions": 257,
+        "mentions": {
+          "after_cutoff_rows": 0,
+          "eligible_rows": 906,
+          "input_rows": 906,
+          "replay_rows": 0,
+          "unique_source_versions": 906
+        },
+        "orphan_mentions": 649,
+        "orphan_reasons": {
+          "no_eligible_event_at_cutoff": 649
+        },
+        "selected_events": 236,
+        "window_mentions": 906
+      },
+      "complete_feature_rows": 0,
+      "feature_rows": 53,
+      "feature_rows_by_kind": {
+        "cell": 33,
+        "country": 20
+      },
+      "geography": {
+        "cell_assignments": 146,
+        "country_assignments": 232,
+        "distinct_cells": 33,
+        "distinct_countries": 20,
+        "geography_rows": 236,
+        "overlapping_diagnostics": {
+          "invalid_coordinates": 0,
+          "missing_coordinates": 4,
+          "missing_country": 4,
+          "missing_feature_id": 4,
+          "unknown_country": 4
+        },
+        "primary_status_counts": {
+          "cell_eligible": 146,
+          "country_only": 86,
+          "missing_location": 4
+        },
+        "region_document_rows": 120,
+        "selected_events": 236,
+        "unmapped_source_codes": {}
+      },
+      "input_events": 236,
+      "input_mentions": 906,
+      "region_document_rows": 120,
+      "region_event_rows": 378
+    },
+    "json_schema_validated": true,
+    "methodology_status": "draft_not_frozen",
+    "scoring_enabled": false,
+    "snapshot_id": "5157bda649db83707886d8f5eca6ce76ea55b08cd848722faabd3be5f8897233",
+    "status": "B06_READBACK_OK"
+  },
+  "reader_archive": {
+    "path": "artifacts/b07/checks-20261207/b07-code.zip",
+    "sha256": "c38a02cb02fcf948753b561d3a854d9c95d87b51dbc4dc79d80ad67c4a900156"
+  },
+  "preserved_prior_manifests_sha256": {
+    "artifacts/b06/pilot-20261207-final/run_manifest.json": "5df0a43a7b29b9865e25177475efa11f54f515230dd6dac7b713e12242bf8aed",
+    "artifacts/b05/pilot-20261207-final/run_manifest.json": "c2cf0efffb58e36d64f9280fd4cb55eb2f6c2ad91635120aba8dd859685295c8",
+    "artifacts/silver/grr-silver-20261128T2300Z-private-v1/release.json": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6"
+  },
+  "installed_files_sha256": {
+    "src/grr/transform/baselines.py": "e560ba914955851afb71ac1433041f8345a36c9eeefc347ebbf3a48081aa429c",
+    "scripts/build_baselines.py": "4fbed9f4f3be3d0918132b8ca69072ed660e9acbd55eeb2ec316eef1462f72c8",
+    "scripts/audit_baseline_fixture.py": "8e645cebf9dcb38815c4fa90e3ec618220a3ac353f70e982dad5edf78462b760",
+    "configs/model/baselines.v1.proposed.json": "b45b327e8a8e8ac2ef4ed66a32f4d857225e58e1ac62dcc424741deb46377e3b",
+    "configs/model/baselines.v1.proposed.sha256": "c1ce04a32cabf34d9c33796c4e80e0836ea94b3d3e133639efc2ee4d5cd7093c",
+    "contracts/parsing-scoring/b07_baseline_snapshot.schema.json": "56c636be499d4f49b4a814dc2aa82802ff468c42f73c46e0015bd36ee599028b",
+    "tests/test_baselines.py": "c379da4d6c74b84436c42668600e465107726166ed0ada772558b5316baab420",
+    "docs/parsing-scoring/B07_BASELINES.md": "30aaab8ad37e2e3bccf53323a9f2c360dedfd1ac031bc2c401bcdecfd77558d4",
+    "docs/parsing-scoring/CHECKLIST.md": "21a39c29af55dbc83747a21645d85599456fcad74bbed33a6c26b909e9d38510",
+    "contracts/parsing-scoring/README.md": "aefbf936700a94b3d83d80811920545b23a4669c627ffe4d0e2f6725d2a91227",
+    "START_HERE.md": "4d7511b980b300ecf1a76928155b8333a81d24dccb38719ba563dd635be808fc",
+    "tests/fixtures/b07/expected.json": "fb723ed7eb851ac907a7826531296301822744633dc152a4c62117bf9d84e31d",
+    "tests/fixtures/b07/history.jsonl": "afecb60652d2d215dbc19d865b65783cde0fd0d4467546686e6668996b9e818e",
+    "tests/fixtures/b07/README.md": "c92edaba59401c2fdee8b9a23fadf99ab813c759e59fef5a5020f8da2a4f0c97"
+  },
+  "code_config_schema_sha256": {
+    "configs/geo/fips-to-iso.v1.proposed.json": "0e0ddb45db55863b76abdac651f0c059acd894748046fe882fef757e5bd2a843",
+    "configs/geo/geography.v1.proposed.json": "ade5dfafa6477b305f1c064352155c84933d04202578307fdfdbfc99b6bd5fc6",
+    "configs/geo/geography.v1.proposed.sha256": "a61b6b22eabdcae4061747e619efbf4086963db7586939341a4010cc3f513505",
+    "configs/geo/sources/geonames-countryInfo-20261207.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "configs/model/baselines.v1.proposed.json": "b45b327e8a8e8ac2ef4ed66a32f4d857225e58e1ac62dcc424741deb46377e3b",
+    "configs/model/baselines.v1.proposed.sha256": "c1ce04a32cabf34d9c33796c4e80e0836ea94b3d3e133639efc2ee4d5cd7093c",
+    "configs/model/daily_features.v1.proposed.json": "e8171480458204c4f71d40680ca25c55f4c9617b8f1f142191b9e076e2025ed4",
+    "configs/model/daily_features.v1.proposed.sha256": "472efda21063f3167f8b21f35dd22b6506c2f74565468e2178adc65446095a53",
+    "configs/model/deduplication.v1.proposed.json": "bd1b03e845dbdfe096d9fb36237245b4754db5b234e41484b68f0abb02d415ca",
+    "configs/model/deduplication.v1.proposed.sha256": "20f43991439ae67b3a8b7e5d16bb63f04f526c581010b52856b956b0b6c76cda",
+    "configs/model/history/methodology.v1.proposed.stage2.json": "7a396005278cfcde0d7aec1c36f568ff8373620b9635eae08a8355253715ffb5",
+    "configs/model/history/methodology.v1.proposed.stage2.sha256": "091ec3cf12fba30dfc1a153d9f503ca056f9a98880217aa850a73302532f36fe",
+    "configs/model/methodology.v1.proposed.json": "ba7484a6294efdd8934b796eb9aad163599b9496a160f4b54742e47e6c81cfd0",
+    "configs/model/methodology.v1.proposed.sha256": "82ae955c58d87fdfad82584cb10941b1b629777a51ddd08212ee9060d16288c3",
+    "contracts/parsing-scoring/b07_baseline_snapshot.schema.json": "56c636be499d4f49b4a814dc2aa82802ff468c42f73c46e0015bd36ee599028b",
+    "scripts/build_baselines.py": "4fbed9f4f3be3d0918132b8ca69072ed660e9acbd55eeb2ec316eef1462f72c8",
+    "src/grr/__init__.py": "57ae5d81d6db3bcfb0853541c3e198002e5942b533097543a9eb8fc11c1f3eb1",
+    "src/grr/transform/__init__.py": "5140650329780593323f2f7cdd86a50d63a1d944b431dbebd7927ab28251ade3",
+    "src/grr/transform/as_of.py": "9405babc30ffe0b4c71123917a9b527c0db494f33119740ee25461cad1aafacb",
+    "src/grr/transform/baselines.py": "e560ba914955851afb71ac1433041f8345a36c9eeefc347ebbf3a48081aa429c",
+    "src/grr/transform/daily_features.py": "ea4c5ac661567f5c4e7a28a44f45d6c1f6929e2700bb51cbb80f170cf0cbdf8a",
+    "src/grr/transform/geography.py": "6dd5c2d9a4408040d87f4af7b5868442946b672c696760854cd5d4c183630bf4",
+    "src/grr/transform/gkg_regions.py": "754b0371513a6f42115dfb6dde27ca4d713e486ba1f5207782d2a0501d70a1d2",
+    "src/grr/transform/layouts.py": "7ed73faf661c55086eb6f082030d589a3f1f78708cda6df8303ca24ba9c41ad9",
+    "src/grr/transform/parse_release.py": "11c013b91941138b9d0c7f4e70c7f36c6c1138531ed4f326e512049cb4620372",
+    "src/grr/transform/parser.py": "b79e5ceeafc57763f19fb18871aa27d17e3e2412870e87cf59c0a626ba12316f",
+    "src/grr/transform/silver_prepare.py": "ccf682fdeb15d3987e6d6ba6a408b4b01aac7117e06aa3ed86851d751ea5dc9d",
+    "src/grr/transform/silver_schema.py": "9dd3fcb3db9b05456fe22bac2bb0191893ca3717658dc9f9d7c141515c22b96e",
+    "src/grr/transform/silver_store.py": "3c6072b0ec40fb8667007b28fe191644a462f0378425649891413a8ab930ad49"
+  },
+  "commands": [
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/build_baselines.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\pilot-20261207"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/build_baselines.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\fixture-20261207"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/audit_baseline_fixture.py",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\fixture-20261207"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_qg7ys3c",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_qg7ys3c\\scripts\\build_baselines.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\pilot-20261207"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_qg7ys3c",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_qg7ys3c\\scripts\\build_baselines.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\fixture-20261207"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmprwt0_8h8",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmprwt0_8h8\\scripts\\build_daily_features.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b06\\pilot-20261207-final"
+      ]
+    }
+  ],
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "real_first_valid_dates": [
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "841909bffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84195c9ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8426415ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84274d9ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8429a1dffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8429a33ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842a101ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842a135ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842a931ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842a9cdffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842aa83ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842aa85ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842b9a3ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "842db61ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8430e1dffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8439333ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84446b5ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8444ad3ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84489c1ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84489e3ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "844995bffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84580a5ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84581bdffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "845883bffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8458887ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84589c9ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8458d67ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8458f51ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84618c5ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "8482d87ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "849b4e5ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "849b5dbffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "84be635ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "AU",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "BR",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "CA",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "CY",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "FJ",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "GB",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "HK",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "IL",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "IN",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "IT",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "JP",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "KR",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "LU",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "MX",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "NE",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "NG",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "NL",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "NZ",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "PT",
+      "region_kind": "country"
+    },
+    {
+      "first_observed_day": "2026-11-28",
+      "first_standardized_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "first_supported_raw_day": {
+        "G": null,
+        "P": null,
+        "S": null,
+        "T": null,
+        "V": null
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 1,
+      "region_id": "US",
+      "region_kind": "country"
+    }
+  ],
+  "fixture_warmup": [
+    {
+      "first_observed_day": "2026-05-13",
+      "first_standardized_day": {
+        "G": "2026-07-12",
+        "P": "2026-09-16",
+        "S": "2026-07-12",
+        "T": "2026-07-12",
+        "V": "2026-07-12"
+      },
+      "first_supported_raw_day": {
+        "G": "2026-05-13",
+        "P": "2026-07-18",
+        "S": "2026-05-13",
+        "T": "2026-05-13",
+        "V": "2026-05-13"
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 200,
+      "region_id": "8428309ffffffff",
+      "region_kind": "cell"
+    },
+    {
+      "first_observed_day": "2026-05-13",
+      "first_standardized_day": {
+        "G": "2026-07-12",
+        "P": "2026-09-16",
+        "S": "2026-07-12",
+        "T": "2026-07-12",
+        "V": "2026-07-12"
+      },
+      "first_supported_raw_day": {
+        "G": "2026-05-13",
+        "P": "2026-07-18",
+        "S": "2026-05-13",
+        "T": "2026-05-13",
+        "V": "2026-05-13"
+      },
+      "last_observed_day": "2026-11-28",
+      "observed_days": 200,
+      "region_id": "GB",
+      "region_kind": "country"
+    }
+  ],
+  "real_quality_reason_counts": {
+    "current_ineligible_or_missing": 265,
+    "gkg_disabled_pending_theme_freeze": 53,
+    "incomplete_day_coverage": 212,
+    "insufficient_component_documents": 141,
+    "insufficient_component_events": 117,
+    "insufficient_history": 265,
+    "methodology_not_frozen": 265,
+    "persistence_requires_seven_valid_volume_days": 53
+  },
+  "methodology_status": "draft_not_frozen",
+  "scoring_enabled": false,
+  "pending": [
+    "P02 support/knowledge/version policy and geography approval",
+    "Actual GKG theme dictionary freeze",
+    "Verified complete daily/historical data and real warm-up coverage",
+    "Person 3/4 consumer acceptance",
+    "B08 risk/threshold reference and B09 Spark parity/publication",
+    "User approval for next stage and Git publication"
+  ],
+  "publication": {
+    "commit": false,
+    "push": false,
+    "pull_request": false,
+    "b07_spark_run": false,
+    "teammate_message_sent": false
+  },
+  "limitations": [
+    "Real 15-minute source release is insufficient for complete daily features and historical baselines",
+    "Synthetic 200-day aggregates are correctness fixtures, never real GDELT coverage",
+    "Feature as_of_cutoff is a conservative reference knowledge bound, not a measured publication/first-seen time",
+    "Separate reference schema retains legacy production proposal unchanged; downstream acceptance pending",
+    "Independent NumPy audit covers single-version synthetic calendars; version/knowledge behavior is tested separately"
+  ]
+}

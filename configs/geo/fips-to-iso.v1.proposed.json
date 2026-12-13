@@ -1,0 +1,1544 @@
+{
+  "version": "grr.country.geonames.20261207.v1.proposed",
+  "status": "draft_not_frozen",
+  "target": "ISO_3166_1_alpha_2",
+  "source": {
+    "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+    "table_url": "https://www.geonames.org/countries/",
+    "retrieved_date": "2026-12-07",
+    "last_modified_http": "Mon, 07 Dec 2026 02:51:52 GMT",
+    "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "attribution": "GeoNames (www.geonames.org), countryInfo.txt, snapshot 2026-12-07",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "columns": [
+      "ISO",
+      "ISO3",
+      "ISO-Numeric",
+      "fips",
+      "Country"
+    ]
+  },
+  "mappings": {
+    "AA": {
+      "country_code": "AW",
+      "country_name": "Aruba",
+      "iso_alpha3": "ABW",
+      "iso_numeric": "533"
+    },
+    "AC": {
+      "country_code": "AG",
+      "country_name": "Antigua and Barbuda",
+      "iso_alpha3": "ATG",
+      "iso_numeric": "028"
+    },
+    "AE": {
+      "country_code": "AE",
+      "country_name": "United Arab Emirates",
+      "iso_alpha3": "ARE",
+      "iso_numeric": "784"
+    },
+    "AF": {
+      "country_code": "AF",
+      "country_name": "Afghanistan",
+      "iso_alpha3": "AFG",
+      "iso_numeric": "004"
+    },
+    "AG": {
+      "country_code": "DZ",
+      "country_name": "Algeria",
+      "iso_alpha3": "DZA",
+      "iso_numeric": "012"
+    },
+    "AJ": {
+      "country_code": "AZ",
+      "country_name": "Azerbaijan",
+      "iso_alpha3": "AZE",
+      "iso_numeric": "031"
+    },
+    "AL": {
+      "country_code": "AL",
+      "country_name": "Albania",
+      "iso_alpha3": "ALB",
+      "iso_numeric": "008"
+    },
+    "AM": {
+      "country_code": "AM",
+      "country_name": "Armenia",
+      "iso_alpha3": "ARM",
+      "iso_numeric": "051"
+    },
+    "AN": {
+      "country_code": "AD",
+      "country_name": "Andorra",
+      "iso_alpha3": "AND",
+      "iso_numeric": "020"
+    },
+    "AO": {
+      "country_code": "AO",
+      "country_name": "Angola",
+      "iso_alpha3": "AGO",
+      "iso_numeric": "024"
+    },
+    "AQ": {
+      "country_code": "AS",
+      "country_name": "American Samoa",
+      "iso_alpha3": "ASM",
+      "iso_numeric": "016"
+    },
+    "AR": {
+      "country_code": "AR",
+      "country_name": "Argentina",
+      "iso_alpha3": "ARG",
+      "iso_numeric": "032"
+    },
+    "AS": {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "iso_alpha3": "AUS",
+      "iso_numeric": "036"
+    },
+    "AU": {
+      "country_code": "AT",
+      "country_name": "Austria",
+      "iso_alpha3": "AUT",
+      "iso_numeric": "040"
+    },
+    "AV": {
+      "country_code": "AI",
+      "country_name": "Anguilla",
+      "iso_alpha3": "AIA",
+      "iso_numeric": "660"
+    },
+    "AY": {
+      "country_code": "AQ",
+      "country_name": "Antarctica",
+      "iso_alpha3": "ATA",
+      "iso_numeric": "010"
+    },
+    "BA": {
+      "country_code": "BH",
+      "country_name": "Bahrain",
+      "iso_alpha3": "BHR",
+      "iso_numeric": "048"
+    },
+    "BB": {
+      "country_code": "BB",
+      "country_name": "Barbados",
+      "iso_alpha3": "BRB",
+      "iso_numeric": "052"
+    },
+    "BC": {
+      "country_code": "BW",
+      "country_name": "Botswana",
+      "iso_alpha3": "BWA",
+      "iso_numeric": "072"
+    },
+    "BD": {
+      "country_code": "BM",
+      "country_name": "Bermuda",
+      "iso_alpha3": "BMU",
+      "iso_numeric": "060"
+    },
+    "BE": {
+      "country_code": "BE",
+      "country_name": "Belgium",
+      "iso_alpha3": "BEL",
+      "iso_numeric": "056"
+    },
+    "BF": {
+      "country_code": "BS",
+      "country_name": "Bahamas",
+      "iso_alpha3": "BHS",
+      "iso_numeric": "044"
+    },
+    "BG": {
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "iso_alpha3": "BGD",
+      "iso_numeric": "050"
+    },
+    "BH": {
+      "country_code": "BZ",
+      "country_name": "Belize",
+      "iso_alpha3": "BLZ",
+      "iso_numeric": "084"
+    },
+    "BK": {
+      "country_code": "BA",
+      "country_name": "Bosnia and Herzegovina",
+      "iso_alpha3": "BIH",
+      "iso_numeric": "070"
+    },
+    "BL": {
+      "country_code": "BO",
+      "country_name": "Bolivia",
+      "iso_alpha3": "BOL",
+      "iso_numeric": "068"
+    },
+    "BM": {
+      "country_code": "MM",
+      "country_name": "Myanmar",
+      "iso_alpha3": "MMR",
+      "iso_numeric": "104"
+    },
+    "BN": {
+      "country_code": "BJ",
+      "country_name": "Benin",
+      "iso_alpha3": "BEN",
+      "iso_numeric": "204"
+    },
+    "BO": {
+      "country_code": "BY",
+      "country_name": "Belarus",
+      "iso_alpha3": "BLR",
+      "iso_numeric": "112"
+    },
+    "BP": {
+      "country_code": "SB",
+      "country_name": "Solomon Islands",
+      "iso_alpha3": "SLB",
+      "iso_numeric": "090"
+    },
+    "BR": {
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "iso_alpha3": "BRA",
+      "iso_numeric": "076"
+    },
+    "BT": {
+      "country_code": "BT",
+      "country_name": "Bhutan",
+      "iso_alpha3": "BTN",
+      "iso_numeric": "064"
+    },
+    "BU": {
+      "country_code": "BG",
+      "country_name": "Bulgaria",
+      "iso_alpha3": "BGR",
+      "iso_numeric": "100"
+    },
+    "BV": {
+      "country_code": "BV",
+      "country_name": "Bouvet Island",
+      "iso_alpha3": "BVT",
+      "iso_numeric": "074"
+    },
+    "BX": {
+      "country_code": "BN",
+      "country_name": "Brunei",
+      "iso_alpha3": "BRN",
+      "iso_numeric": "096"
+    },
+    "BY": {
+      "country_code": "BI",
+      "country_name": "Burundi",
+      "iso_alpha3": "BDI",
+      "iso_numeric": "108"
+    },
+    "CA": {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "iso_alpha3": "CAN",
+      "iso_numeric": "124"
+    },
+    "CB": {
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "iso_alpha3": "KHM",
+      "iso_numeric": "116"
+    },
+    "CD": {
+      "country_code": "TD",
+      "country_name": "Chad",
+      "iso_alpha3": "TCD",
+      "iso_numeric": "148"
+    },
+    "CE": {
+      "country_code": "LK",
+      "country_name": "Sri Lanka",
+      "iso_alpha3": "LKA",
+      "iso_numeric": "144"
+    },
+    "CF": {
+      "country_code": "CG",
+      "country_name": "Republic of the Congo",
+      "iso_alpha3": "COG",
+      "iso_numeric": "178"
+    },
+    "CG": {
+      "country_code": "CD",
+      "country_name": "Democratic Republic of the Congo",
+      "iso_alpha3": "COD",
+      "iso_numeric": "180"
+    },
+    "CH": {
+      "country_code": "CN",
+      "country_name": "China",
+      "iso_alpha3": "CHN",
+      "iso_numeric": "156"
+    },
+    "CI": {
+      "country_code": "CL",
+      "country_name": "Chile",
+      "iso_alpha3": "CHL",
+      "iso_numeric": "152"
+    },
+    "CJ": {
+      "country_code": "KY",
+      "country_name": "Cayman Islands",
+      "iso_alpha3": "CYM",
+      "iso_numeric": "136"
+    },
+    "CK": {
+      "country_code": "CC",
+      "country_name": "Cocos Islands",
+      "iso_alpha3": "CCK",
+      "iso_numeric": "166"
+    },
+    "CM": {
+      "country_code": "CM",
+      "country_name": "Cameroon",
+      "iso_alpha3": "CMR",
+      "iso_numeric": "120"
+    },
+    "CN": {
+      "country_code": "KM",
+      "country_name": "Comoros",
+      "iso_alpha3": "COM",
+      "iso_numeric": "174"
+    },
+    "CO": {
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "iso_alpha3": "COL",
+      "iso_numeric": "170"
+    },
+    "CQ": {
+      "country_code": "MP",
+      "country_name": "Northern Mariana Islands",
+      "iso_alpha3": "MNP",
+      "iso_numeric": "580"
+    },
+    "CS": {
+      "country_code": "CR",
+      "country_name": "Costa Rica",
+      "iso_alpha3": "CRI",
+      "iso_numeric": "188"
+    },
+    "CT": {
+      "country_code": "CF",
+      "country_name": "Central African Republic",
+      "iso_alpha3": "CAF",
+      "iso_numeric": "140"
+    },
+    "CU": {
+      "country_code": "CU",
+      "country_name": "Cuba",
+      "iso_alpha3": "CUB",
+      "iso_numeric": "192"
+    },
+    "CV": {
+      "country_code": "CV",
+      "country_name": "Cabo Verde",
+      "iso_alpha3": "CPV",
+      "iso_numeric": "132"
+    },
+    "CW": {
+      "country_code": "CK",
+      "country_name": "Cook Islands",
+      "iso_alpha3": "COK",
+      "iso_numeric": "184"
+    },
+    "CY": {
+      "country_code": "CY",
+      "country_name": "Cyprus",
+      "iso_alpha3": "CYP",
+      "iso_numeric": "196"
+    },
+    "DA": {
+      "country_code": "DK",
+      "country_name": "Denmark",
+      "iso_alpha3": "DNK",
+      "iso_numeric": "208"
+    },
+    "DJ": {
+      "country_code": "DJ",
+      "country_name": "Djibouti",
+      "iso_alpha3": "DJI",
+      "iso_numeric": "262"
+    },
+    "DO": {
+      "country_code": "DM",
+      "country_name": "Dominica",
+      "iso_alpha3": "DMA",
+      "iso_numeric": "212"
+    },
+    "DR": {
+      "country_code": "DO",
+      "country_name": "Dominican Republic",
+      "iso_alpha3": "DOM",
+      "iso_numeric": "214"
+    },
+    "EC": {
+      "country_code": "EC",
+      "country_name": "Ecuador",
+      "iso_alpha3": "ECU",
+      "iso_numeric": "218"
+    },
+    "EG": {
+      "country_code": "EG",
+      "country_name": "Egypt",
+      "iso_alpha3": "EGY",
+      "iso_numeric": "818"
+    },
+    "EI": {
+      "country_code": "IE",
+      "country_name": "Ireland",
+      "iso_alpha3": "IRL",
+      "iso_numeric": "372"
+    },
+    "EK": {
+      "country_code": "GQ",
+      "country_name": "Equatorial Guinea",
+      "iso_alpha3": "GNQ",
+      "iso_numeric": "226"
+    },
+    "EN": {
+      "country_code": "EE",
+      "country_name": "Estonia",
+      "iso_alpha3": "EST",
+      "iso_numeric": "233"
+    },
+    "ER": {
+      "country_code": "ER",
+      "country_name": "Eritrea",
+      "iso_alpha3": "ERI",
+      "iso_numeric": "232"
+    },
+    "ES": {
+      "country_code": "SV",
+      "country_name": "El Salvador",
+      "iso_alpha3": "SLV",
+      "iso_numeric": "222"
+    },
+    "ET": {
+      "country_code": "ET",
+      "country_name": "Ethiopia",
+      "iso_alpha3": "ETH",
+      "iso_numeric": "231"
+    },
+    "EZ": {
+      "country_code": "CZ",
+      "country_name": "Czechia",
+      "iso_alpha3": "CZE",
+      "iso_numeric": "203"
+    },
+    "FG": {
+      "country_code": "GF",
+      "country_name": "French Guiana",
+      "iso_alpha3": "GUF",
+      "iso_numeric": "254"
+    },
+    "FI": {
+      "country_code": "FI",
+      "country_name": "Finland",
+      "iso_alpha3": "FIN",
+      "iso_numeric": "246"
+    },
+    "FJ": {
+      "country_code": "FJ",
+      "country_name": "Fiji",
+      "iso_alpha3": "FJI",
+      "iso_numeric": "242"
+    },
+    "FK": {
+      "country_code": "FK",
+      "country_name": "Falkland Islands",
+      "iso_alpha3": "FLK",
+      "iso_numeric": "238"
+    },
+    "FM": {
+      "country_code": "FM",
+      "country_name": "Micronesia",
+      "iso_alpha3": "FSM",
+      "iso_numeric": "583"
+    },
+    "FO": {
+      "country_code": "FO",
+      "country_name": "Faroe Islands",
+      "iso_alpha3": "FRO",
+      "iso_numeric": "234"
+    },
+    "FP": {
+      "country_code": "PF",
+      "country_name": "French Polynesia",
+      "iso_alpha3": "PYF",
+      "iso_numeric": "258"
+    },
+    "FR": {
+      "country_code": "FR",
+      "country_name": "France",
+      "iso_alpha3": "FRA",
+      "iso_numeric": "250"
+    },
+    "FS": {
+      "country_code": "TF",
+      "country_name": "French Southern Territories",
+      "iso_alpha3": "ATF",
+      "iso_numeric": "260"
+    },
+    "GA": {
+      "country_code": "GM",
+      "country_name": "Gambia",
+      "iso_alpha3": "GMB",
+      "iso_numeric": "270"
+    },
+    "GB": {
+      "country_code": "GA",
+      "country_name": "Gabon",
+      "iso_alpha3": "GAB",
+      "iso_numeric": "266"
+    },
+    "GG": {
+      "country_code": "GE",
+      "country_name": "Georgia",
+      "iso_alpha3": "GEO",
+      "iso_numeric": "268"
+    },
+    "GH": {
+      "country_code": "GH",
+      "country_name": "Ghana",
+      "iso_alpha3": "GHA",
+      "iso_numeric": "288"
+    },
+    "GI": {
+      "country_code": "GI",
+      "country_name": "Gibraltar",
+      "iso_alpha3": "GIB",
+      "iso_numeric": "292"
+    },
+    "GJ": {
+      "country_code": "GD",
+      "country_name": "Grenada",
+      "iso_alpha3": "GRD",
+      "iso_numeric": "308"
+    },
+    "GK": {
+      "country_code": "GG",
+      "country_name": "Guernsey",
+      "iso_alpha3": "GGY",
+      "iso_numeric": "831"
+    },
+    "GL": {
+      "country_code": "GL",
+      "country_name": "Greenland",
+      "iso_alpha3": "GRL",
+      "iso_numeric": "304"
+    },
+    "GM": {
+      "country_code": "DE",
+      "country_name": "Germany",
+      "iso_alpha3": "DEU",
+      "iso_numeric": "276"
+    },
+    "GP": {
+      "country_code": "GP",
+      "country_name": "Guadeloupe",
+      "iso_alpha3": "GLP",
+      "iso_numeric": "312"
+    },
+    "GQ": {
+      "country_code": "GU",
+      "country_name": "Guam",
+      "iso_alpha3": "GUM",
+      "iso_numeric": "316"
+    },
+    "GR": {
+      "country_code": "GR",
+      "country_name": "Greece",
+      "iso_alpha3": "GRC",
+      "iso_numeric": "300"
+    },
+    "GT": {
+      "country_code": "GT",
+      "country_name": "Guatemala",
+      "iso_alpha3": "GTM",
+      "iso_numeric": "320"
+    },
+    "GV": {
+      "country_code": "GN",
+      "country_name": "Guinea",
+      "iso_alpha3": "GIN",
+      "iso_numeric": "324"
+    },
+    "GY": {
+      "country_code": "GY",
+      "country_name": "Guyana",
+      "iso_alpha3": "GUY",
+      "iso_numeric": "328"
+    },
+    "HA": {
+      "country_code": "HT",
+      "country_name": "Haiti",
+      "iso_alpha3": "HTI",
+      "iso_numeric": "332"
+    },
+    "HK": {
+      "country_code": "HK",
+      "country_name": "Hong Kong",
+      "iso_alpha3": "HKG",
+      "iso_numeric": "344"
+    },
+    "HM": {
+      "country_code": "HM",
+      "country_name": "Heard Island and McDonald Islands",
+      "iso_alpha3": "HMD",
+      "iso_numeric": "334"
+    },
+    "HO": {
+      "country_code": "HN",
+      "country_name": "Honduras",
+      "iso_alpha3": "HND",
+      "iso_numeric": "340"
+    },
+    "HR": {
+      "country_code": "HR",
+      "country_name": "Croatia",
+      "iso_alpha3": "HRV",
+      "iso_numeric": "191"
+    },
+    "HU": {
+      "country_code": "HU",
+      "country_name": "Hungary",
+      "iso_alpha3": "HUN",
+      "iso_numeric": "348"
+    },
+    "IC": {
+      "country_code": "IS",
+      "country_name": "Iceland",
+      "iso_alpha3": "ISL",
+      "iso_numeric": "352"
+    },
+    "ID": {
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "iso_alpha3": "IDN",
+      "iso_numeric": "360"
+    },
+    "IM": {
+      "country_code": "IM",
+      "country_name": "Isle of Man",
+      "iso_alpha3": "IMN",
+      "iso_numeric": "833"
+    },
+    "IN": {
+      "country_code": "IN",
+      "country_name": "India",
+      "iso_alpha3": "IND",
+      "iso_numeric": "356"
+    },
+    "IO": {
+      "country_code": "IO",
+      "country_name": "British Indian Ocean Territory",
+      "iso_alpha3": "IOT",
+      "iso_numeric": "086"
+    },
+    "IR": {
+      "country_code": "IR",
+      "country_name": "Iran",
+      "iso_alpha3": "IRN",
+      "iso_numeric": "364"
+    },
+    "IS": {
+      "country_code": "IL",
+      "country_name": "Israel",
+      "iso_alpha3": "ISR",
+      "iso_numeric": "376"
+    },
+    "IT": {
+      "country_code": "IT",
+      "country_name": "Italy",
+      "iso_alpha3": "ITA",
+      "iso_numeric": "380"
+    },
+    "IV": {
+      "country_code": "CI",
+      "country_name": "Ivory Coast",
+      "iso_alpha3": "CIV",
+      "iso_numeric": "384"
+    },
+    "IZ": {
+      "country_code": "IQ",
+      "country_name": "Iraq",
+      "iso_alpha3": "IRQ",
+      "iso_numeric": "368"
+    },
+    "JA": {
+      "country_code": "JP",
+      "country_name": "Japan",
+      "iso_alpha3": "JPN",
+      "iso_numeric": "392"
+    },
+    "JE": {
+      "country_code": "JE",
+      "country_name": "Jersey",
+      "iso_alpha3": "JEY",
+      "iso_numeric": "832"
+    },
+    "JM": {
+      "country_code": "JM",
+      "country_name": "Jamaica",
+      "iso_alpha3": "JAM",
+      "iso_numeric": "388"
+    },
+    "JO": {
+      "country_code": "JO",
+      "country_name": "Jordan",
+      "iso_alpha3": "JOR",
+      "iso_numeric": "400"
+    },
+    "KE": {
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "iso_alpha3": "KEN",
+      "iso_numeric": "404"
+    },
+    "KG": {
+      "country_code": "KG",
+      "country_name": "Kyrgyzstan",
+      "iso_alpha3": "KGZ",
+      "iso_numeric": "417"
+    },
+    "KN": {
+      "country_code": "KP",
+      "country_name": "North Korea",
+      "iso_alpha3": "PRK",
+      "iso_numeric": "408"
+    },
+    "KR": {
+      "country_code": "KI",
+      "country_name": "Kiribati",
+      "iso_alpha3": "KIR",
+      "iso_numeric": "296"
+    },
+    "KS": {
+      "country_code": "KR",
+      "country_name": "South Korea",
+      "iso_alpha3": "KOR",
+      "iso_numeric": "410"
+    },
+    "KT": {
+      "country_code": "CX",
+      "country_name": "Christmas Island",
+      "iso_alpha3": "CXR",
+      "iso_numeric": "162"
+    },
+    "KU": {
+      "country_code": "KW",
+      "country_name": "Kuwait",
+      "iso_alpha3": "KWT",
+      "iso_numeric": "414"
+    },
+    "KZ": {
+      "country_code": "KZ",
+      "country_name": "Kazakhstan",
+      "iso_alpha3": "KAZ",
+      "iso_numeric": "398"
+    },
+    "LA": {
+      "country_code": "LA",
+      "country_name": "Laos",
+      "iso_alpha3": "LAO",
+      "iso_numeric": "418"
+    },
+    "LE": {
+      "country_code": "LB",
+      "country_name": "Lebanon",
+      "iso_alpha3": "LBN",
+      "iso_numeric": "422"
+    },
+    "LG": {
+      "country_code": "LV",
+      "country_name": "Latvia",
+      "iso_alpha3": "LVA",
+      "iso_numeric": "428"
+    },
+    "LH": {
+      "country_code": "LT",
+      "country_name": "Lithuania",
+      "iso_alpha3": "LTU",
+      "iso_numeric": "440"
+    },
+    "LI": {
+      "country_code": "LR",
+      "country_name": "Liberia",
+      "iso_alpha3": "LBR",
+      "iso_numeric": "430"
+    },
+    "LO": {
+      "country_code": "SK",
+      "country_name": "Slovakia",
+      "iso_alpha3": "SVK",
+      "iso_numeric": "703"
+    },
+    "LS": {
+      "country_code": "LI",
+      "country_name": "Liechtenstein",
+      "iso_alpha3": "LIE",
+      "iso_numeric": "438"
+    },
+    "LT": {
+      "country_code": "LS",
+      "country_name": "Lesotho",
+      "iso_alpha3": "LSO",
+      "iso_numeric": "426"
+    },
+    "LU": {
+      "country_code": "LU",
+      "country_name": "Luxembourg",
+      "iso_alpha3": "LUX",
+      "iso_numeric": "442"
+    },
+    "LY": {
+      "country_code": "LY",
+      "country_name": "Libya",
+      "iso_alpha3": "LBY",
+      "iso_numeric": "434"
+    },
+    "MA": {
+      "country_code": "MG",
+      "country_name": "Madagascar",
+      "iso_alpha3": "MDG",
+      "iso_numeric": "450"
+    },
+    "MB": {
+      "country_code": "MQ",
+      "country_name": "Martinique",
+      "iso_alpha3": "MTQ",
+      "iso_numeric": "474"
+    },
+    "MC": {
+      "country_code": "MO",
+      "country_name": "Macao",
+      "iso_alpha3": "MAC",
+      "iso_numeric": "446"
+    },
+    "MD": {
+      "country_code": "MD",
+      "country_name": "Moldova",
+      "iso_alpha3": "MDA",
+      "iso_numeric": "498"
+    },
+    "MF": {
+      "country_code": "YT",
+      "country_name": "Mayotte",
+      "iso_alpha3": "MYT",
+      "iso_numeric": "175"
+    },
+    "MG": {
+      "country_code": "MN",
+      "country_name": "Mongolia",
+      "iso_alpha3": "MNG",
+      "iso_numeric": "496"
+    },
+    "MH": {
+      "country_code": "MS",
+      "country_name": "Montserrat",
+      "iso_alpha3": "MSR",
+      "iso_numeric": "500"
+    },
+    "MI": {
+      "country_code": "MW",
+      "country_name": "Malawi",
+      "iso_alpha3": "MWI",
+      "iso_numeric": "454"
+    },
+    "MJ": {
+      "country_code": "ME",
+      "country_name": "Montenegro",
+      "iso_alpha3": "MNE",
+      "iso_numeric": "499"
+    },
+    "MK": {
+      "country_code": "MK",
+      "country_name": "North Macedonia",
+      "iso_alpha3": "MKD",
+      "iso_numeric": "807"
+    },
+    "ML": {
+      "country_code": "ML",
+      "country_name": "Mali",
+      "iso_alpha3": "MLI",
+      "iso_numeric": "466"
+    },
+    "MN": {
+      "country_code": "MC",
+      "country_name": "Monaco",
+      "iso_alpha3": "MCO",
+      "iso_numeric": "492"
+    },
+    "MO": {
+      "country_code": "MA",
+      "country_name": "Morocco",
+      "iso_alpha3": "MAR",
+      "iso_numeric": "504"
+    },
+    "MP": {
+      "country_code": "MU",
+      "country_name": "Mauritius",
+      "iso_alpha3": "MUS",
+      "iso_numeric": "480"
+    },
+    "MR": {
+      "country_code": "MR",
+      "country_name": "Mauritania",
+      "iso_alpha3": "MRT",
+      "iso_numeric": "478"
+    },
+    "MT": {
+      "country_code": "MT",
+      "country_name": "Malta",
+      "iso_alpha3": "MLT",
+      "iso_numeric": "470"
+    },
+    "MU": {
+      "country_code": "OM",
+      "country_name": "Oman",
+      "iso_alpha3": "OMN",
+      "iso_numeric": "512"
+    },
+    "MV": {
+      "country_code": "MV",
+      "country_name": "Maldives",
+      "iso_alpha3": "MDV",
+      "iso_numeric": "462"
+    },
+    "MX": {
+      "country_code": "MX",
+      "country_name": "Mexico",
+      "iso_alpha3": "MEX",
+      "iso_numeric": "484"
+    },
+    "MY": {
+      "country_code": "MY",
+      "country_name": "Malaysia",
+      "iso_alpha3": "MYS",
+      "iso_numeric": "458"
+    },
+    "MZ": {
+      "country_code": "MZ",
+      "country_name": "Mozambique",
+      "iso_alpha3": "MOZ",
+      "iso_numeric": "508"
+    },
+    "NC": {
+      "country_code": "NC",
+      "country_name": "New Caledonia",
+      "iso_alpha3": "NCL",
+      "iso_numeric": "540"
+    },
+    "NE": {
+      "country_code": "NU",
+      "country_name": "Niue",
+      "iso_alpha3": "NIU",
+      "iso_numeric": "570"
+    },
+    "NF": {
+      "country_code": "NF",
+      "country_name": "Norfolk Island",
+      "iso_alpha3": "NFK",
+      "iso_numeric": "574"
+    },
+    "NG": {
+      "country_code": "NE",
+      "country_name": "Niger",
+      "iso_alpha3": "NER",
+      "iso_numeric": "562"
+    },
+    "NH": {
+      "country_code": "VU",
+      "country_name": "Vanuatu",
+      "iso_alpha3": "VUT",
+      "iso_numeric": "548"
+    },
+    "NI": {
+      "country_code": "NG",
+      "country_name": "Nigeria",
+      "iso_alpha3": "NGA",
+      "iso_numeric": "566"
+    },
+    "NL": {
+      "country_code": "NL",
+      "country_name": "The Netherlands",
+      "iso_alpha3": "NLD",
+      "iso_numeric": "528"
+    },
+    "NN": {
+      "country_code": "SX",
+      "country_name": "Sint Maarten",
+      "iso_alpha3": "SXM",
+      "iso_numeric": "534"
+    },
+    "NO": {
+      "country_code": "NO",
+      "country_name": "Norway",
+      "iso_alpha3": "NOR",
+      "iso_numeric": "578"
+    },
+    "NP": {
+      "country_code": "NP",
+      "country_name": "Nepal",
+      "iso_alpha3": "NPL",
+      "iso_numeric": "524"
+    },
+    "NR": {
+      "country_code": "NR",
+      "country_name": "Nauru",
+      "iso_alpha3": "NRU",
+      "iso_numeric": "520"
+    },
+    "NS": {
+      "country_code": "SR",
+      "country_name": "Suriname",
+      "iso_alpha3": "SUR",
+      "iso_numeric": "740"
+    },
+    "NU": {
+      "country_code": "NI",
+      "country_name": "Nicaragua",
+      "iso_alpha3": "NIC",
+      "iso_numeric": "558"
+    },
+    "NZ": {
+      "country_code": "NZ",
+      "country_name": "New Zealand",
+      "iso_alpha3": "NZL",
+      "iso_numeric": "554"
+    },
+    "OD": {
+      "country_code": "SS",
+      "country_name": "South Sudan",
+      "iso_alpha3": "SSD",
+      "iso_numeric": "728"
+    },
+    "PA": {
+      "country_code": "PY",
+      "country_name": "Paraguay",
+      "iso_alpha3": "PRY",
+      "iso_numeric": "600"
+    },
+    "PC": {
+      "country_code": "PN",
+      "country_name": "Pitcairn",
+      "iso_alpha3": "PCN",
+      "iso_numeric": "612"
+    },
+    "PE": {
+      "country_code": "PE",
+      "country_name": "Peru",
+      "iso_alpha3": "PER",
+      "iso_numeric": "604"
+    },
+    "PK": {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "iso_alpha3": "PAK",
+      "iso_numeric": "586"
+    },
+    "PL": {
+      "country_code": "PL",
+      "country_name": "Poland",
+      "iso_alpha3": "POL",
+      "iso_numeric": "616"
+    },
+    "PM": {
+      "country_code": "PA",
+      "country_name": "Panama",
+      "iso_alpha3": "PAN",
+      "iso_numeric": "591"
+    },
+    "PO": {
+      "country_code": "PT",
+      "country_name": "Portugal",
+      "iso_alpha3": "PRT",
+      "iso_numeric": "620"
+    },
+    "PP": {
+      "country_code": "PG",
+      "country_name": "Papua New Guinea",
+      "iso_alpha3": "PNG",
+      "iso_numeric": "598"
+    },
+    "PS": {
+      "country_code": "PW",
+      "country_name": "Palau",
+      "iso_alpha3": "PLW",
+      "iso_numeric": "585"
+    },
+    "PU": {
+      "country_code": "GW",
+      "country_name": "Guinea-Bissau",
+      "iso_alpha3": "GNB",
+      "iso_numeric": "624"
+    },
+    "QA": {
+      "country_code": "QA",
+      "country_name": "Qatar",
+      "iso_alpha3": "QAT",
+      "iso_numeric": "634"
+    },
+    "RE": {
+      "country_code": "RE",
+      "country_name": "Reunion",
+      "iso_alpha3": "REU",
+      "iso_numeric": "638"
+    },
+    "RI": {
+      "country_code": "RS",
+      "country_name": "Serbia",
+      "iso_alpha3": "SRB",
+      "iso_numeric": "688"
+    },
+    "RM": {
+      "country_code": "MH",
+      "country_name": "Marshall Islands",
+      "iso_alpha3": "MHL",
+      "iso_numeric": "584"
+    },
+    "RN": {
+      "country_code": "MF",
+      "country_name": "Saint Martin",
+      "iso_alpha3": "MAF",
+      "iso_numeric": "663"
+    },
+    "RO": {
+      "country_code": "RO",
+      "country_name": "Romania",
+      "iso_alpha3": "ROU",
+      "iso_numeric": "642"
+    },
+    "RP": {
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "iso_alpha3": "PHL",
+      "iso_numeric": "608"
+    },
+    "RQ": {
+      "country_code": "PR",
+      "country_name": "Puerto Rico",
+      "iso_alpha3": "PRI",
+      "iso_numeric": "630"
+    },
+    "RS": {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "iso_alpha3": "RUS",
+      "iso_numeric": "643"
+    },
+    "RW": {
+      "country_code": "RW",
+      "country_name": "Rwanda",
+      "iso_alpha3": "RWA",
+      "iso_numeric": "646"
+    },
+    "SA": {
+      "country_code": "SA",
+      "country_name": "Saudi Arabia",
+      "iso_alpha3": "SAU",
+      "iso_numeric": "682"
+    },
+    "SB": {
+      "country_code": "PM",
+      "country_name": "Saint Pierre and Miquelon",
+      "iso_alpha3": "SPM",
+      "iso_numeric": "666"
+    },
+    "SC": {
+      "country_code": "KN",
+      "country_name": "Saint Kitts and Nevis",
+      "iso_alpha3": "KNA",
+      "iso_numeric": "659"
+    },
+    "SE": {
+      "country_code": "SC",
+      "country_name": "Seychelles",
+      "iso_alpha3": "SYC",
+      "iso_numeric": "690"
+    },
+    "SF": {
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "iso_alpha3": "ZAF",
+      "iso_numeric": "710"
+    },
+    "SG": {
+      "country_code": "SN",
+      "country_name": "Senegal",
+      "iso_alpha3": "SEN",
+      "iso_numeric": "686"
+    },
+    "SH": {
+      "country_code": "SH",
+      "country_name": "Saint Helena",
+      "iso_alpha3": "SHN",
+      "iso_numeric": "654"
+    },
+    "SI": {
+      "country_code": "SI",
+      "country_name": "Slovenia",
+      "iso_alpha3": "SVN",
+      "iso_numeric": "705"
+    },
+    "SL": {
+      "country_code": "SL",
+      "country_name": "Sierra Leone",
+      "iso_alpha3": "SLE",
+      "iso_numeric": "694"
+    },
+    "SM": {
+      "country_code": "SM",
+      "country_name": "San Marino",
+      "iso_alpha3": "SMR",
+      "iso_numeric": "674"
+    },
+    "SN": {
+      "country_code": "SG",
+      "country_name": "Singapore",
+      "iso_alpha3": "SGP",
+      "iso_numeric": "702"
+    },
+    "SO": {
+      "country_code": "SO",
+      "country_name": "Somalia",
+      "iso_alpha3": "SOM",
+      "iso_numeric": "706"
+    },
+    "SP": {
+      "country_code": "ES",
+      "country_name": "Spain",
+      "iso_alpha3": "ESP",
+      "iso_numeric": "724"
+    },
+    "ST": {
+      "country_code": "LC",
+      "country_name": "Saint Lucia",
+      "iso_alpha3": "LCA",
+      "iso_numeric": "662"
+    },
+    "SU": {
+      "country_code": "SD",
+      "country_name": "Sudan",
+      "iso_alpha3": "SDN",
+      "iso_numeric": "729"
+    },
+    "SV": {
+      "country_code": "SJ",
+      "country_name": "Svalbard and Jan Mayen",
+      "iso_alpha3": "SJM",
+      "iso_numeric": "744"
+    },
+    "SW": {
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "iso_alpha3": "SWE",
+      "iso_numeric": "752"
+    },
+    "SX": {
+      "country_code": "GS",
+      "country_name": "South Georgia and the South Sandwich Islands",
+      "iso_alpha3": "SGS",
+      "iso_numeric": "239"
+    },
+    "SY": {
+      "country_code": "SY",
+      "country_name": "Syria",
+      "iso_alpha3": "SYR",
+      "iso_numeric": "760"
+    },
+    "SZ": {
+      "country_code": "CH",
+      "country_name": "Switzerland",
+      "iso_alpha3": "CHE",
+      "iso_numeric": "756"
+    },
+    "TB": {
+      "country_code": "BL",
+      "country_name": "Saint Barthelemy",
+      "iso_alpha3": "BLM",
+      "iso_numeric": "652"
+    },
+    "TD": {
+      "country_code": "TT",
+      "country_name": "Trinidad and Tobago",
+      "iso_alpha3": "TTO",
+      "iso_numeric": "780"
+    },
+    "TH": {
+      "country_code": "TH",
+      "country_name": "Thailand",
+      "iso_alpha3": "THA",
+      "iso_numeric": "764"
+    },
+    "TI": {
+      "country_code": "TJ",
+      "country_name": "Tajikistan",
+      "iso_alpha3": "TJK",
+      "iso_numeric": "762"
+    },
+    "TK": {
+      "country_code": "TC",
+      "country_name": "Turks and Caicos Islands",
+      "iso_alpha3": "TCA",
+      "iso_numeric": "796"
+    },
+    "TL": {
+      "country_code": "TK",
+      "country_name": "Tokelau",
+      "iso_alpha3": "TKL",
+      "iso_numeric": "772"
+    },
+    "TN": {
+      "country_code": "TO",
+      "country_name": "Tonga",
+      "iso_alpha3": "TON",
+      "iso_numeric": "776"
+    },
+    "TO": {
+      "country_code": "TG",
+      "country_name": "Togo",
+      "iso_alpha3": "TGO",
+      "iso_numeric": "768"
+    },
+    "TP": {
+      "country_code": "ST",
+      "country_name": "Sao Tome and Principe",
+      "iso_alpha3": "STP",
+      "iso_numeric": "678"
+    },
+    "TS": {
+      "country_code": "TN",
+      "country_name": "Tunisia",
+      "iso_alpha3": "TUN",
+      "iso_numeric": "788"
+    },
+    "TT": {
+      "country_code": "TL",
+      "country_name": "Timor Leste",
+      "iso_alpha3": "TLS",
+      "iso_numeric": "626"
+    },
+    "TU": {
+      "country_code": "TR",
+      "country_name": "Turkey",
+      "iso_alpha3": "TUR",
+      "iso_numeric": "792"
+    },
+    "TV": {
+      "country_code": "TV",
+      "country_name": "Tuvalu",
+      "iso_alpha3": "TUV",
+      "iso_numeric": "798"
+    },
+    "TW": {
+      "country_code": "TW",
+      "country_name": "Taiwan",
+      "iso_alpha3": "TWN",
+      "iso_numeric": "158"
+    },
+    "TX": {
+      "country_code": "TM",
+      "country_name": "Turkmenistan",
+      "iso_alpha3": "TKM",
+      "iso_numeric": "795"
+    },
+    "TZ": {
+      "country_code": "TZ",
+      "country_name": "Tanzania",
+      "iso_alpha3": "TZA",
+      "iso_numeric": "834"
+    },
+    "UC": {
+      "country_code": "CW",
+      "country_name": "Curacao",
+      "iso_alpha3": "CUW",
+      "iso_numeric": "531"
+    },
+    "UG": {
+      "country_code": "UG",
+      "country_name": "Uganda",
+      "iso_alpha3": "UGA",
+      "iso_numeric": "800"
+    },
+    "UK": {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "iso_alpha3": "GBR",
+      "iso_numeric": "826"
+    },
+    "UP": {
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "iso_alpha3": "UKR",
+      "iso_numeric": "804"
+    },
+    "US": {
+      "country_code": "US",
+      "country_name": "United States",
+      "iso_alpha3": "USA",
+      "iso_numeric": "840"
+    },
+    "UV": {
+      "country_code": "BF",
+      "country_name": "Burkina Faso",
+      "iso_alpha3": "BFA",
+      "iso_numeric": "854"
+    },
+    "UY": {
+      "country_code": "UY",
+      "country_name": "Uruguay",
+      "iso_alpha3": "URY",
+      "iso_numeric": "858"
+    },
+    "UZ": {
+      "country_code": "UZ",
+      "country_name": "Uzbekistan",
+      "iso_alpha3": "UZB",
+      "iso_numeric": "860"
+    },
+    "VC": {
+      "country_code": "VC",
+      "country_name": "Saint Vincent and the Grenadines",
+      "iso_alpha3": "VCT",
+      "iso_numeric": "670"
+    },
+    "VE": {
+      "country_code": "VE",
+      "country_name": "Venezuela",
+      "iso_alpha3": "VEN",
+      "iso_numeric": "862"
+    },
+    "VI": {
+      "country_code": "VG",
+      "country_name": "British Virgin Islands",
+      "iso_alpha3": "VGB",
+      "iso_numeric": "092"
+    },
+    "VM": {
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "iso_alpha3": "VNM",
+      "iso_numeric": "704"
+    },
+    "VQ": {
+      "country_code": "VI",
+      "country_name": "U.S. Virgin Islands",
+      "iso_alpha3": "VIR",
+      "iso_numeric": "850"
+    },
+    "VT": {
+      "country_code": "VA",
+      "country_name": "Vatican",
+      "iso_alpha3": "VAT",
+      "iso_numeric": "336"
+    },
+    "WA": {
+      "country_code": "NA",
+      "country_name": "Namibia",
+      "iso_alpha3": "NAM",
+      "iso_numeric": "516"
+    },
+    "WE": {
+      "country_code": "PS",
+      "country_name": "Palestinian Territory",
+      "iso_alpha3": "PSE",
+      "iso_numeric": "275"
+    },
+    "WF": {
+      "country_code": "WF",
+      "country_name": "Wallis and Futuna",
+      "iso_alpha3": "WLF",
+      "iso_numeric": "876"
+    },
+    "WI": {
+      "country_code": "EH",
+      "country_name": "Western Sahara",
+      "iso_alpha3": "ESH",
+      "iso_numeric": "732"
+    },
+    "WS": {
+      "country_code": "WS",
+      "country_name": "Samoa",
+      "iso_alpha3": "WSM",
+      "iso_numeric": "882"
+    },
+    "WZ": {
+      "country_code": "SZ",
+      "country_name": "Eswatini",
+      "iso_alpha3": "SWZ",
+      "iso_numeric": "748"
+    },
+    "YM": {
+      "country_code": "YE",
+      "country_name": "Yemen",
+      "iso_alpha3": "YEM",
+      "iso_numeric": "887"
+    },
+    "ZA": {
+      "country_code": "ZM",
+      "country_name": "Zambia",
+      "iso_alpha3": "ZMB",
+      "iso_numeric": "894"
+    },
+    "ZI": {
+      "country_code": "ZW",
+      "country_name": "Zimbabwe",
+      "iso_alpha3": "ZWE",
+      "iso_numeric": "716"
+    }
+  },
+  "excluded": {
+    "KV": {
+      "source_candidate": "XK",
+      "country_name": "Kosovo",
+      "reason": "nonstandard_ISO_code_requires_owner_review"
+    },
+    "NT": {
+      "source_candidate": "AN",
+      "country_name": "Netherlands Antilles",
+      "reason": "retired_ISO_code"
+    },
+    "YI": {
+      "source_candidate": "CS",
+      "country_name": "Serbia and Montenegro",
+      "reason": "retired_ISO_code"
+    }
+  },
+  "no_direct_fips": [
+    {
+      "country_code": "AX",
+      "country_name": "Aland Islands",
+      "reason": "no_direct_FIPS_code_in_source"
+    },
+    {
+      "country_code": "BQ",
+      "country_name": "Bonaire, Saint Eustatius and Saba",
+      "reason": "no_direct_FIPS_code_in_source"
+    },
+    {
+      "country_code": "UM",
+      "country_name": "United States Minor Outlying Islands",
+      "reason": "no_direct_FIPS_code_in_source"
+    }
+  ],
+  "input_rows": 252,
+  "mapping_rows": 246,
+  "excluded_rows": 3,
+  "policy": {
+    "overrides": [],
+    "equivalent_fips_aliases": "not_applied",
+    "iso_identity_fallback": false,
+    "historical_validity": "current snapshot; not a date-effective historical crosswalk",
+    "exceptional_or_disputed_remapping": "none; explicit exceptions require Person 3 review"
+  }
+}

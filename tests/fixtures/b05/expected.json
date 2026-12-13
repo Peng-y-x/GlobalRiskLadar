@@ -1,0 +1,95 @@
+{
+  "snapshot_id": "c8ae18269bd35545828dc24ba4d6776b14f6e0fbea9751a51a3b6b8926a8c5bc",
+  "counts": {
+    "input_rows": 9,
+    "after_cutoff_rows": 0,
+    "eligible_rows": 9,
+    "source_replay_rows": 0,
+    "source_versions": 9,
+    "distinct_eligible_documents": 8,
+    "selected_articles": 8,
+    "article_region_associations": 14,
+    "region_day_rows": 4,
+    "selected_articles_without_regions": 1,
+    "raw_nested_tokens": {
+      "Themes": 16,
+      "V2Themes": 15,
+      "Locations": 0,
+      "V2Locations": 13
+    },
+    "preferred_location_tokens": 13,
+    "selected_raw_nested_tokens": {
+      "Themes": 14,
+      "V2Themes": 13,
+      "Locations": 0,
+      "V2Locations": 12
+    },
+    "selected_preferred_location_tokens": 12,
+    "association_rows_per_selected_article": 1.75,
+    "association_rows_per_preferred_location_token": 1.1666666666666667,
+    "preferred_location_coverage": {
+      "broad_country_only": 1,
+      "country_mapped": 11,
+      "country_unresolved": 1,
+      "local_cell": 11,
+      "preferred_parsed_tokens": 12
+    },
+    "overlapping_nested_diagnostics": {
+      "V2Locations:broad_centroid_no_cell": 1,
+      "V2Locations:location_field_width": 1,
+      "V2Locations:unmapped_country_code": 1,
+      "V2Themes:enhanced_theme_field_width": 1,
+      "V2Tone:tone_vector_width": 1
+    }
+  },
+  "region_coverage": [
+    {
+      "region_kind": "cell",
+      "region_id": "84194adffffffff",
+      "region_key": "cell:84194adffffffff",
+      "feature_day": "2026-11-28",
+      "region_article_count": 5,
+      "theme_evaluable_count": 4,
+      "numerator": 4,
+      "denominator": 4,
+      "theme_fraction": 1.0,
+      "status": "eligible"
+    },
+    {
+      "region_kind": "cell",
+      "region_id": "841fb47ffffffff",
+      "region_key": "cell:841fb47ffffffff",
+      "feature_day": "2026-11-28",
+      "region_article_count": 2,
+      "theme_evaluable_count": 2,
+      "numerator": 2,
+      "denominator": 2,
+      "theme_fraction": 1.0,
+      "status": "eligible"
+    },
+    {
+      "region_kind": "country",
+      "region_id": "FR",
+      "region_key": "country:FR",
+      "feature_day": "2026-11-28",
+      "region_article_count": 2,
+      "theme_evaluable_count": 2,
+      "numerator": 2,
+      "denominator": 2,
+      "theme_fraction": 1.0,
+      "status": "eligible"
+    },
+    {
+      "region_kind": "country",
+      "region_id": "GB",
+      "region_key": "country:GB",
+      "feature_day": "2026-11-28",
+      "region_article_count": 5,
+      "theme_evaluable_count": 4,
+      "numerator": 3,
+      "denominator": 4,
+      "theme_fraction": 0.75,
+      "status": "eligible"
+    }
+  ]
+}

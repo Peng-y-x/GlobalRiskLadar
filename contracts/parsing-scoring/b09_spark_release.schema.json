@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B09 private Spark release (draft)",
+  "x-status": "draft_not_frozen",
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "B09_SPARK_PARITY_OK",
+        "B09_PRIVATE_DRAFT_READY"
+      ]
+    },
+    "application_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "spark_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "python_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "output_uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_lineage": {
+      "type": "object"
+    },
+    "publication_scope": {
+      "const": "private_reference"
+    },
+    "methodology_status": {
+      "const": "draft_not_frozen"
+    },
+    "alerts_enabled": {
+      "const": false
+    },
+    "data_complete": {
+      "const": false
+    },
+    "checks": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "timings": {
+      "type": "object"
+    },
+    "runtime_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case": {
+            "enum": [
+              "real",
+              "fixture",
+              "handbook",
+              "shared-document",
+              "golden"
+            ]
+          },
+          "dataset": {
+            "enum": [
+              "region_features",
+              "baselines",
+              "risk_scores",
+              "variant_comparison",
+              "gkg_coverage"
+            ]
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "const": "parquet"
+          },
+          "delta_version": {
+            "type": "null"
+          },
+          "rows": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "data_mode": {
+            "enum": [
+              "real",
+              "fixture",
+              "replay"
+            ]
+          },
+          "schema": {
+            "type": "object"
+          },
+          "partition_by": {
+            "const": [
+              "feature_day"
+            ]
+          },
+          "readback": {
+            "const": "passed"
+          }
+        },
+        "required": [
+          "case",
+          "dataset",
+          "uri",
+          "format",
+          "delta_version",
+          "rows",
+          "data_mode",
+          "schema",
+          "partition_by",
+          "readback"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 3
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "bytes",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "consumer_read_check": {
+      "const": "passed"
+    },
+    "consumer_readback": {
+      "type": "object"
+    },
+    "published_at_utc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "implementation": {
+      "type": "object"
+    },
+    "source_archive_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "status",
+    "application_id",
+    "spark_version",
+    "python_version",
+    "release_id",
+    "run_id",
+    "output_uri",
+    "input_lineage",
+    "publication_scope",
+    "methodology_status",
+    "alerts_enabled",
+    "data_complete",
+    "checks",
+    "timings",
+    "runtime_seconds",
+    "outputs",
+    "files",
+    "limitations",
+    "implementation",
+    "source_archive_sha256"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "B09_PRIVATE_DRAFT_READY"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "consumer_read_check",
+          "consumer_readback",
+          "published_at_utc"
+        ]
+      }
+    }
+  ]
+}

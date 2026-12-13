@@ -1,0 +1,19 @@
+{
+  "account": "hk4469_nyu_edu",
+  "python": "3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:09:32) [GCC 14.3.0]",
+  "checked_at_utc": "2026-12-08T16:38:27.300385+00:00",
+  "work": "/home/hk4469_nyu_edu/grr-b10-readback.SMs1owwl",
+  "readback_exit": 0,
+  "tests_exit": 0,
+  "tests_passed": 28,
+  "spark_or_kafka_job": false,
+  "scope": "bounded local-file adapter readback and unit tests on NYU",
+  "packages": {
+    "h3": "4.5.1",
+    "jsonschema": "4.19.1",
+    "attrs": "26.1.0",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1"
+  },
+  "upload_sha256": "3984bc07001ea8847436359970749f1afa478867821312792b4e3910bd8763bc"
+}

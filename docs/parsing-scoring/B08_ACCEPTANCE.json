@@ -1,0 +1,332 @@
+{
+  "scope": "B08 private risk/threshold reference; implementation verified, methodology/consumer acceptance pending",
+  "checked_date": "2026-12-08",
+  "branch": "parsing-scoring",
+  "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "code_state": "uncommitted_worktree",
+  "existing_tests": 149,
+  "new_b08_tests": 23,
+  "total_tests_passed": 172,
+  "test_log": "artifacts/b08/checks-20261208/tests.log",
+  "real_packet": "artifacts/b08/pilot-20261208",
+  "fixture_packet": "artifacts/b08/fixture-20261208",
+  "real_manifest_sha256": "f702f6d84852cf043369ac49f8b073e7470af540234596d5edb35518059e4fb5",
+  "fixture_manifest_sha256": "43ef6380f659eda8c25a29816b0de1d494178830722a83d3467d0bd009b6fc18",
+  "real_readback": {
+    "alerts_enabled": false,
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "input_rows": 265,
+      "numeric_scores": 0,
+      "numeric_thresholds": 0,
+      "reference_crossings": 0,
+      "replay_rows": 0,
+      "score_rows": 106,
+      "score_rows_by_variant": {
+        "core": 53,
+        "gkg": 53
+      },
+      "source_baseline_versions": 265,
+      "source_feature_versions": 53
+    },
+    "json_schema_validated": true,
+    "snapshot_id": "46fdd18a15508867d2f1031325222ed2f6edf3407fe5228ca37e3903ad0477c9",
+    "status": "B08_READBACK_OK"
+  },
+  "fixture_readback": {
+    "alerts_enabled": false,
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "input_rows": 3220,
+      "numeric_scores": 6,
+      "numeric_thresholds": 4,
+      "reference_crossings": 2,
+      "replay_rows": 0,
+      "score_rows": 8,
+      "score_rows_by_variant": {
+        "core": 4,
+        "gkg": 4
+      },
+      "source_baseline_versions": 3220,
+      "source_feature_versions": 644
+    },
+    "json_schema_validated": true,
+    "snapshot_id": "6868747b3f3d282090b5976b2e867922a82cb85ec1308b7400d04a1242d49563",
+    "status": "B08_READBACK_OK"
+  },
+  "independent_decimal_audit": {
+    "absolute_tolerance": 1e-09,
+    "data_mode": "fixture",
+    "decimal_precision": 60,
+    "driver_contributions_checked": true,
+    "exact_threshold_counts_and_ranks": true,
+    "maximum_numeric_absolute_error": 1.4210854715202004e-14,
+    "nulls_and_crossings_match": true,
+    "relative_tolerance": 1e-09,
+    "scope": "single-version standardized-component fixtures; version/knowledge rules covered by unit tests",
+    "score_rows": 8,
+    "status": "B08_INDEPENDENT_DECIMAL_AUDIT_OK"
+  },
+  "archived_real_readback": {
+    "alerts_enabled": false,
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "input_rows": 265,
+      "numeric_scores": 0,
+      "numeric_thresholds": 0,
+      "reference_crossings": 0,
+      "replay_rows": 0,
+      "score_rows": 106,
+      "score_rows_by_variant": {
+        "core": 53,
+        "gkg": 53
+      },
+      "source_baseline_versions": 265,
+      "source_feature_versions": 53
+    },
+    "json_schema_validated": true,
+    "snapshot_id": "46fdd18a15508867d2f1031325222ed2f6edf3407fe5228ca37e3903ad0477c9",
+    "status": "B08_READBACK_OK"
+  },
+  "archived_fixture_readback": {
+    "alerts_enabled": false,
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "input_rows": 3220,
+      "numeric_scores": 6,
+      "numeric_thresholds": 4,
+      "reference_crossings": 2,
+      "replay_rows": 0,
+      "score_rows": 8,
+      "score_rows_by_variant": {
+        "core": 4,
+        "gkg": 4
+      },
+      "source_baseline_versions": 3220,
+      "source_feature_versions": 644
+    },
+    "json_schema_validated": true,
+    "snapshot_id": "6868747b3f3d282090b5976b2e867922a82cb85ec1308b7400d04a1242d49563",
+    "status": "B08_READBACK_OK"
+  },
+  "previous_b07_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "after_query_day_rows": 0,
+      "baseline_rows": 265,
+      "eligible_source_versions": 53,
+      "input_rows": 53,
+      "replay_rows": 0,
+      "selected_target_features": 53,
+      "standardized_rows_by_component": {
+        "G": 0,
+        "P": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0
+      },
+      "warmup_regions": 53
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "e20eaaedbb23e738ab15e68bdefbf1d961dea33a0554fae5ea9d14f218e39af1",
+    "status": "B07_READBACK_OK"
+  },
+  "examples": {
+    "path": "docs/parsing-scoring/examples/b08_score_rows.json",
+    "rows": 8,
+    "schema_validated": true,
+    "sha256": "6bbaa7b4566132eeb2902075e31f920464d6dbfafc25e82fe791fba87cff8f27"
+  },
+  "reader_archive": {
+    "path": "artifacts/b08/checks-20261208/b08-code.zip",
+    "sha256": "0ae7f62b7c77d71e86e5005157aaac633b2ad3534ed9a33c1f11de110a4923fc"
+  },
+  "preserved_prior_manifests_sha256": {
+    "artifacts/silver/grr-silver-20261128T2300Z-private-v1/release.json": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+    "artifacts/b05/pilot-20261207-final/run_manifest.json": "c2cf0efffb58e36d64f9280fd4cb55eb2f6c2ad91635120aba8dd859685295c8",
+    "artifacts/b06/pilot-20261207-final/run_manifest.json": "5df0a43a7b29b9865e25177475efa11f54f515230dd6dac7b713e12242bf8aed",
+    "artifacts/b07/pilot-20261207/run_manifest.json": "8413bc6787d6d718ee33e5ca933f7d5386b0321167595c2af5a544c0a56a98b4",
+    "artifacts/b07/fixture-20261207/run_manifest.json": "ee0fb380858eddb53af1ad31d65e98763406a581211f34805168f8fd2695b00c"
+  },
+  "installed_files_sha256": {
+    "src/grr/transform/risk.py": "3ebc56820928d3204f2f78c8b513e8b122f7e55bbcd505fdd97e1785e4442351",
+    "scripts/build_risk_scores.py": "694bb954c6dc2ee4665b3ba951c3b452163bd9d38c90b883c103df1546c0b515",
+    "scripts/audit_risk_fixture.py": "f5e6ab1d329e092fe99d19a1125b43d92c0cef5b19e6dfe75710c032be6852e5",
+    "configs/model/risk.v1.proposed.json": "ae9451da894cc0dac55bde748669f940974b5f60f047c8fae8e0b8a75ae2eaf9",
+    "configs/model/risk.v1.proposed.sha256": "5cf6498d29b6d70d3bb412a09f424c8fba32f5181aee5eb7e3e241f591feccba",
+    "contracts/parsing-scoring/b08_risk_snapshot.schema.json": "e5e96ae00a479245619122677d15f772f6ca45b8ea822d074c37462a3cdb50f0",
+    "tests/test_risk.py": "6a13be9fcfb64ff71ef885b105dc47d92b6bc674fe98ab31ebc8c78c4d30fcfa",
+    "docs/parsing-scoring/B08_RISK.md": "231e092bbbd83c3a48bf3854e69613a320d753edbf0feb268846275851600652",
+    "docs/parsing-scoring/examples/b08_score_rows.json": "6bbaa7b4566132eeb2902075e31f920464d6dbfafc25e82fe791fba87cff8f27",
+    "docs/parsing-scoring/CHECKLIST.md": "6833811bb813e53356d4dc0c834435f14c677257b51b7fedc63c658034005862",
+    "contracts/parsing-scoring/README.md": "7fbff3f23bf06364a5ae29f2138ddda843c970a2bb8ade8468106f4ab6e8d20f",
+    "START_HERE.md": "8ee3605d9b8908989076bfaa52d4aab7d26e67dadd32895f5da1be4bcd8045bc",
+    "tests/fixtures/b08/expected.json": "1dfaf49f87adb1995dbc611c505dd3289c26ba85e9cefe70036c0377192efb9e",
+    "tests/fixtures/b08/history.jsonl": "cf29c371599aee885b9ffc0bb00fe1ace2b78e8a6778721bccfda135620daa7c",
+    "tests/fixtures/b08/README.md": "8489302d0de8a193bcdf2e32f04f8783b7217c580b0c23991268cbf6ec1dbf42"
+  },
+  "code_config_schema_sha256": {
+    "configs/geo/fips-to-iso.v1.proposed.json": "0e0ddb45db55863b76abdac651f0c059acd894748046fe882fef757e5bd2a843",
+    "configs/geo/geography.v1.proposed.json": "ade5dfafa6477b305f1c064352155c84933d04202578307fdfdbfc99b6bd5fc6",
+    "configs/geo/geography.v1.proposed.sha256": "a61b6b22eabdcae4061747e619efbf4086963db7586939341a4010cc3f513505",
+    "configs/geo/sources/geonames-countryInfo-20261207.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "configs/model/baselines.v1.proposed.json": "b45b327e8a8e8ac2ef4ed66a32f4d857225e58e1ac62dcc424741deb46377e3b",
+    "configs/model/baselines.v1.proposed.sha256": "c1ce04a32cabf34d9c33796c4e80e0836ea94b3d3e133639efc2ee4d5cd7093c",
+    "configs/model/daily_features.v1.proposed.json": "e8171480458204c4f71d40680ca25c55f4c9617b8f1f142191b9e076e2025ed4",
+    "configs/model/daily_features.v1.proposed.sha256": "472efda21063f3167f8b21f35dd22b6506c2f74565468e2178adc65446095a53",
+    "configs/model/deduplication.v1.proposed.json": "bd1b03e845dbdfe096d9fb36237245b4754db5b234e41484b68f0abb02d415ca",
+    "configs/model/deduplication.v1.proposed.sha256": "20f43991439ae67b3a8b7e5d16bb63f04f526c581010b52856b956b0b6c76cda",
+    "configs/model/history/methodology.v1.proposed.stage2.json": "7a396005278cfcde0d7aec1c36f568ff8373620b9635eae08a8355253715ffb5",
+    "configs/model/history/methodology.v1.proposed.stage2.sha256": "091ec3cf12fba30dfc1a153d9f503ca056f9a98880217aa850a73302532f36fe",
+    "configs/model/methodology.v1.proposed.json": "ba7484a6294efdd8934b796eb9aad163599b9496a160f4b54742e47e6c81cfd0",
+    "configs/model/methodology.v1.proposed.sha256": "82ae955c58d87fdfad82584cb10941b1b629777a51ddd08212ee9060d16288c3",
+    "configs/model/risk.v1.proposed.json": "ae9451da894cc0dac55bde748669f940974b5f60f047c8fae8e0b8a75ae2eaf9",
+    "configs/model/risk.v1.proposed.sha256": "5cf6498d29b6d70d3bb412a09f424c8fba32f5181aee5eb7e3e241f591feccba",
+    "contracts/parsing-scoring/b08_risk_snapshot.schema.json": "e5e96ae00a479245619122677d15f772f6ca45b8ea822d074c37462a3cdb50f0",
+    "scripts/build_risk_scores.py": "694bb954c6dc2ee4665b3ba951c3b452163bd9d38c90b883c103df1546c0b515",
+    "src/grr/__init__.py": "57ae5d81d6db3bcfb0853541c3e198002e5942b533097543a9eb8fc11c1f3eb1",
+    "src/grr/transform/__init__.py": "5140650329780593323f2f7cdd86a50d63a1d944b431dbebd7927ab28251ade3",
+    "src/grr/transform/as_of.py": "9405babc30ffe0b4c71123917a9b527c0db494f33119740ee25461cad1aafacb",
+    "src/grr/transform/baselines.py": "e560ba914955851afb71ac1433041f8345a36c9eeefc347ebbf3a48081aa429c",
+    "src/grr/transform/daily_features.py": "ea4c5ac661567f5c4e7a28a44f45d6c1f6929e2700bb51cbb80f170cf0cbdf8a",
+    "src/grr/transform/geography.py": "6dd5c2d9a4408040d87f4af7b5868442946b672c696760854cd5d4c183630bf4",
+    "src/grr/transform/gkg_regions.py": "754b0371513a6f42115dfb6dde27ca4d713e486ba1f5207782d2a0501d70a1d2",
+    "src/grr/transform/layouts.py": "7ed73faf661c55086eb6f082030d589a3f1f78708cda6df8303ca24ba9c41ad9",
+    "src/grr/transform/parse_release.py": "11c013b91941138b9d0c7f4e70c7f36c6c1138531ed4f326e512049cb4620372",
+    "src/grr/transform/parser.py": "b79e5ceeafc57763f19fb18871aa27d17e3e2412870e87cf59c0a626ba12316f",
+    "src/grr/transform/risk.py": "3ebc56820928d3204f2f78c8b513e8b122f7e55bbcd505fdd97e1785e4442351",
+    "src/grr/transform/silver_prepare.py": "ccf682fdeb15d3987e6d6ba6a408b4b01aac7117e06aa3ed86851d751ea5dc9d",
+    "src/grr/transform/silver_schema.py": "9dd3fcb3db9b05456fe22bac2bb0191893ca3717658dc9f9d7c141515c22b96e",
+    "src/grr/transform/silver_store.py": "3c6072b0ec40fb8667007b28fe191644a462f0378425649891413a8ab930ad49"
+  },
+  "commands": [
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/build_risk_scores.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b08\\pilot-20261208"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/build_risk_scores.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b08\\fixture-20261208"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "scripts/audit_risk_fixture.py",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b08\\fixture-20261208"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_bmfkff6",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_bmfkff6\\scripts\\build_risk_scores.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b08\\pilot-20261208"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_bmfkff6",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_bmfkff6\\scripts\\build_risk_scores.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b08\\fixture-20261208"
+      ]
+    },
+    {
+      "cwd": "C:\\Users\\HP\\AppData\\Local\\Temp\\tmpzrm5gzho",
+      "argv": [
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\HP\\AppData\\Local\\Temp\\tmpzrm5gzho\\scripts\\build_baselines.py",
+        "--verify",
+        "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b07\\pilot-20261207"
+      ]
+    }
+  ],
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "real_quality_reason_counts": {
+    "component:G:current_ineligible_or_missing": 53,
+    "component:G:gkg_disabled_pending_theme_freeze": 53,
+    "component:G:incomplete_day_coverage": 53,
+    "component:G:insufficient_history": 53,
+    "component:P:current_ineligible_or_missing": 106,
+    "component:P:insufficient_history": 106,
+    "component:P:persistence_requires_seven_valid_volume_days": 106,
+    "component:S:current_ineligible_or_missing": 106,
+    "component:S:incomplete_day_coverage": 106,
+    "component:S:insufficient_component_documents": 94,
+    "component:S:insufficient_component_events": 78,
+    "component:S:insufficient_history": 106,
+    "component:T:current_ineligible_or_missing": 106,
+    "component:T:incomplete_day_coverage": 106,
+    "component:T:insufficient_component_documents": 94,
+    "component:T:insufficient_component_events": 78,
+    "component:T:insufficient_history": 106,
+    "component:V:current_ineligible_or_missing": 106,
+    "component:V:incomplete_day_coverage": 106,
+    "component:V:insufficient_component_documents": 94,
+    "component:V:insufficient_component_events": 78,
+    "component:V:insufficient_history": 106,
+    "gkg_disabled_pending_theme_freeze": 53,
+    "insufficient_threshold_history": 106,
+    "methodology_not_frozen": 106,
+    "missing_required_component:G": 53,
+    "missing_required_component:P": 106,
+    "missing_required_component:S": 106,
+    "missing_required_component:T": 106,
+    "missing_required_component:V": 106
+  },
+  "methodology_status": "draft_not_frozen",
+  "alerts_enabled": false,
+  "pending": [
+    "P02 scoring/support/knowledge/threshold method freeze",
+    "GKG actual theme freeze and separate calibration eligibility",
+    "Verified complete historical daily input and enough eligible score dates",
+    "Person 3/4 contract and fixture consumer acceptance",
+    "B09 native Spark/reference parity and versioned publication",
+    "User approval for B09 and Git commit/push/PR"
+  ],
+  "publication": {
+    "commit": false,
+    "push": false,
+    "pull_request": false,
+    "b08_spark_run": false,
+    "teammate_message_sent": false
+  },
+  "limitations": [
+    "Real source coverage is only 15 minutes; all 106 real rows have null scores/thresholds/crossings",
+    "Golden baseline/component histories are directly synthesized fixtures, not measured GDELT or B07 history",
+    "Source as_of_cutoff remains a conservative knowledge bound, not measured first-seen or publication time",
+    "All draft reference crossings have alerts_enabled=false; no operational or asset alert threshold is implemented",
+    "New reference schema is additive; prior risk_scores.schema.json remains an unused publication proposal",
+    "Decimal audit covers single-version fixtures; knowledge/version behavior is separately tested"
+  ]
+}

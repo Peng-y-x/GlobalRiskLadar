@@ -1,0 +1,422 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private Silver manifest (draft)",
+  "description": "A new private draft contract; does not replace the upstream Bronze or original proposed release schema.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.private_silver.v1.proposed"
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "publication_scope": {
+      "const": "private_draft"
+    },
+    "status": {
+      "enum": [
+        "staged",
+        "private_draft_ready"
+      ]
+    },
+    "consumer_read_check": {
+      "enum": [
+        "pending",
+        "passed"
+      ]
+    },
+    "methodology_status": {
+      "const": "draft"
+    },
+    "geography_review_status": {
+      "const": "pending"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "base_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "code_state": {
+      "const": "uncommitted_worktree"
+    },
+    "code_snapshot_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "dedup_config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "geo_config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "input_release": {
+      "type": "object",
+      "properties": {
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "delta_version": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "input_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "input_parser_report_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "b02_snapshot_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "b03_snapshot_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "release_id",
+        "delta_version",
+        "input_manifest_sha256",
+        "input_parser_report_sha256",
+        "b02_snapshot_id",
+        "b03_snapshot_id"
+      ],
+      "additionalProperties": false
+    },
+    "as_of_context": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "grr.as_of.v1.b02.proposed"
+        },
+        "policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "config_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay",
+            null
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "policy_sha256",
+        "start",
+        "end",
+        "cutoff",
+        "config_sha256",
+        "data_mode"
+      ],
+      "additionalProperties": false
+    },
+    "coverage_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "coverage_end_exclusive": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "data_complete": {
+      "const": false
+    },
+    "known_gaps": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "input_rows": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "accepted_rows": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "rejected_rows": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "dataset": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schema_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "const": "parquet"
+          },
+          "delta_version": {
+            "type": "null"
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schema_uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "spark_schema_uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "primary_key": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "rows": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "content_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "partition_by": {
+            "const": [
+              "available_day"
+            ]
+          },
+          "minimum_available_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "(Z|\\+00:00)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maximum_available_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "(Z|\\+00:00)$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "partition_days": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "parquet_files": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "parquet_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "file_count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "dataset",
+          "schema_version",
+          "format",
+          "delta_version",
+          "uri",
+          "schema_uri",
+          "spark_schema_uri",
+          "primary_key",
+          "rows",
+          "content_sha256",
+          "partition_by",
+          "minimum_available_at",
+          "maximum_available_at",
+          "partition_days",
+          "parquet_files",
+          "parquet_bytes",
+          "file_count"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "quality_report_uri": {
+      "const": "quality_report.json"
+    },
+    "arrow_version": {
+      "const": "26.0.1"
+    },
+    "vintage": {
+      "const": "as_published"
+    },
+    "supersedes_release_id": {
+      "type": "null"
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "bytes",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "run_id",
+    "data_mode",
+    "publication_scope",
+    "status",
+    "consumer_read_check",
+    "methodology_status",
+    "geography_review_status",
+    "created_at",
+    "base_commit",
+    "code_state",
+    "code_snapshot_sha256",
+    "config_sha256",
+    "dedup_config_sha256",
+    "geo_config_sha256",
+    "input_release",
+    "as_of_context",
+    "coverage_start",
+    "coverage_end_exclusive",
+    "data_complete",
+    "known_gaps",
+    "input_rows",
+    "accepted_rows",
+    "rejected_rows",
+    "outputs",
+    "quality_report_uri",
+    "arrow_version",
+    "vintage",
+    "supersedes_release_id",
+    "files"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "private_draft_ready"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "consumer_read_check": {
+            "const": "passed"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B03 Event geography (draft)",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.event_geography.v1.proposed"
+    },
+    "geo_record_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "observation_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$"
+    },
+    "event_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "payload_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "input_release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_delta_version": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "parser_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "data_mode": {
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "available_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "source_country_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "country_code": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "country_status": {
+      "enum": [
+        "mapped",
+        "missing_country",
+        "invalid_country_code",
+        "unmapped_country_code",
+        "retired_ISO_code",
+        "nonstandard_ISO_code_requires_owner_review"
+      ]
+    },
+    "country_eligible": {
+      "type": "boolean"
+    },
+    "country_crosswalk_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action_geo_type": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "precision_status": {
+      "enum": [
+        "local",
+        "broad",
+        "missing_location",
+        "invalid_action_geo_type"
+      ]
+    },
+    "source_feature_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "feature_id_status": {
+      "enum": [
+        "present",
+        "missing"
+      ]
+    },
+    "input_latitude": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "input_longitude": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "latitude": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "longitude": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "coordinate_status": {
+      "enum": [
+        "valid_coordinates",
+        "invalid_coordinates",
+        "missing_coordinates"
+      ]
+    },
+    "h3_cell": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{15}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "h3_resolution": {
+      "const": 4
+    },
+    "h3_python_version": {
+      "const": "4.5.1"
+    },
+    "h3_c_version": {
+      "const": "4.5.0"
+    },
+    "geo_version": {
+      "const": "grr.geo.v1.b03.proposed"
+    },
+    "geo_config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "geo_status": {
+      "enum": [
+        "missing_location",
+        "unknown_country",
+        "cell_eligible",
+        "invalid_coordinates",
+        "country_only"
+      ]
+    },
+    "geo_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "point_geojson": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "Point"
+            },
+            "coordinates": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": [
+            "type",
+            "coordinates"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "geo_record_id",
+    "observation_id",
+    "event_id",
+    "event_key",
+    "record_id",
+    "payload_sha256",
+    "input_release_id",
+    "input_delta_version",
+    "parser_version",
+    "config_sha256",
+    "data_mode",
+    "available_at",
+    "source_country_code",
+    "country_code",
+    "country_status",
+    "country_eligible",
+    "country_crosswalk_version",
+    "action_geo_type",
+    "precision_status",
+    "source_feature_id",
+    "feature_id_status",
+    "input_latitude",
+    "input_longitude",
+    "latitude",
+    "longitude",
+    "coordinate_status",
+    "h3_cell",
+    "h3_resolution",
+    "h3_python_version",
+    "h3_c_version",
+    "geo_version",
+    "geo_config_sha256",
+    "geo_status",
+    "geo_reasons",
+    "point_geojson"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "h3_cell": {
+            "type": "string"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "precision_status": {
+            "const": "local"
+          },
+          "coordinate_status": {
+            "const": "valid_coordinates"
+          },
+          "point_geojson": {
+            "type": "object"
+          },
+          "action_geo_type": {
+            "enum": [
+              3,
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "country_eligible": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "country_status": {
+            "const": "mapped"
+          },
+          "country_code": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

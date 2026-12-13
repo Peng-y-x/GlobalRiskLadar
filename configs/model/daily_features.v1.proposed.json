@@ -1,0 +1,27 @@
+{
+  "version": "grr.daily_features.v1.b06.proposed",
+  "status": "draft_not_frozen",
+  "rules": {
+    "volume": "count_distinct_QuadClass_3_or_4_events / count_all_distinct_events",
+    "severity": "sum(distinct_event_documents * -valid_Goldstein) / sum(distinct_event_documents_for_valid_Goldstein)",
+    "tone": "-sum(valid_latest_region_day_document_tone) / count(valid_latest_region_day_document_tone)",
+    "day": "selected_event_UTC_availability_day; matched_mentions_same_day_and_cutoff",
+    "selection": "B02_latest_eligible_before_window_filter",
+    "tone_dedup": "resolve_within_region_and_day_after_event_membership",
+    "null_tone": "omit_latest_null_without_fallback; valid_zero_retained",
+    "zero_denominator": "null_with_component_reason",
+    "missing_days": "no_implicit_region_or_day_fill; explicit_requested_empty_regions_are_null",
+    "partial_day": "retain_diagnostic_raw_features; never_claim_complete_daily_observation",
+    "support": "counts_only_in_B06; minimum_support_and_baselines_are_B07",
+    "gkg": "separate_B05; not_a_core_B06_statistic"
+  },
+  "geo_config_sha256": "a91d8b01b4ab0d8e6cb2ca434081cda0aee1d37169cac99e2cce283ae327fbe2",
+  "input_methodology_sha256": "52b5ad913c03f5996133b649ff1c71a22ebc1dc736acb2a0ac5eb6bd1f58920b",
+  "float_absolute_tolerance": 1e-09,
+  "float_relative_tolerance": 1e-09,
+  "review": {
+    "P02": "pending_owner_freeze",
+    "Person3": "pending_geography_and_methodology_review",
+    "Person4": "pending_DuckDB_W2_parity"
+  }
+}

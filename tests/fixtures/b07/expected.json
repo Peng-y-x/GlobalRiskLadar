@@ -1,0 +1,14 @@
+{
+  "data_mode": "fixture",
+  "query_start": "2026-11-19T00:00:00Z",
+  "query_end": "2026-11-29T00:00:00Z",
+  "cutoff": "2026-11-29T00:15:00Z",
+  "input_rows": 400,
+  "target_features": 20,
+  "baseline_rows": 100,
+  "standardized_rows_per_component": 20,
+  "first_observed_day": "2026-05-13",
+  "first_standardized_V": "2026-07-12",
+  "first_supported_P": "2026-07-18",
+  "first_standardized_P": "2026-09-16"
+}

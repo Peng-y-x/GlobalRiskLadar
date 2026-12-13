@@ -1,0 +1,165 @@
+{
+  "scope": "B02 bounded local reference on verified Delta-derived B01 outputs; not Silver publication",
+  "checked_date": "2026-12-07",
+  "python_version": "3.12.0",
+  "branch": "parsing-scoring",
+  "policy_version": "grr.as_of.v1.b02.proposed",
+  "policy_sha256": "f6a1add3ac652322965fac179e2066b26861760c5bdb58a16ed682b964f6b901",
+  "methodology_status": "draft_not_frozen",
+  "existing_unit_tests": 31,
+  "new_b02_tests": 21,
+  "total_unit_tests_passed": 52,
+  "test_command": "python -m unittest discover -s tests -q",
+  "input_release_id": "gdelt-20261128T2300Z-v1",
+  "input_delta_version": 0,
+  "input_parser_application_id": "application_1788279331828_14645",
+  "b02_execution_environment": "local Windows Python; no new Dataproc job",
+  "input_b01_quality_report_sha256": "fa6006d17619e76023b41a058bab84ef285f6c803ecad2ae177b882c40a1c65c",
+  "real_run": {
+    "counts": {
+      "distinct_documents": 61,
+      "event_documents": 257,
+      "events": {
+        "after_cutoff_rows": 0,
+        "eligible_rows": 236,
+        "input_rows": 236,
+        "replay_rows": 0,
+        "unique_source_versions": 236
+      },
+      "matched_mentions": 257,
+      "mentions": {
+        "after_cutoff_rows": 0,
+        "eligible_rows": 906,
+        "input_rows": 906,
+        "replay_rows": 0,
+        "unique_source_versions": 906
+      },
+      "orphan_mentions": 649,
+      "orphan_reasons": {
+        "no_eligible_event_at_cutoff": 649
+      },
+      "selected_events": 236,
+      "window_mentions": 906
+    },
+    "snapshot_id": "f6673c4249918f8dd508dfa8c6e359d61f440cdcfe394c774eb6da1b1c4169b8",
+    "status": "B02_REFERENCE_COMPLETE_NOT_SILVER_PUBLICATION"
+  },
+  "real_readback": {
+    "distinct_documents": 61,
+    "event_documents": 257,
+    "json_schema_validated": true,
+    "matched_mentions": 257,
+    "orphan_mentions": 649,
+    "selected_events": 236,
+    "snapshot_id": "f6673c4249918f8dd508dfa8c6e359d61f440cdcfe394c774eb6da1b1c4169b8",
+    "status": "B02_READBACK_OK",
+    "window_mentions": 906
+  },
+  "fixture_run": {
+    "counts": {
+      "distinct_documents": 2,
+      "event_documents": 3,
+      "events": {
+        "after_cutoff_rows": 0,
+        "eligible_rows": 3,
+        "input_rows": 3,
+        "replay_rows": 0,
+        "unique_source_versions": 3
+      },
+      "matched_mentions": 4,
+      "mentions": {
+        "after_cutoff_rows": 1,
+        "eligible_rows": 5,
+        "input_rows": 6,
+        "replay_rows": 0,
+        "unique_source_versions": 5
+      },
+      "orphan_mentions": 1,
+      "orphan_reasons": {
+        "no_eligible_event_at_cutoff": 1
+      },
+      "selected_events": 2,
+      "window_mentions": 5
+    },
+    "snapshot_id": "1d48ac127301be58214ba369f2cd9bd82a7841fb163eae5c3c529d0b231adc5e",
+    "status": "B02_REFERENCE_COMPLETE_NOT_SILVER_PUBLICATION"
+  },
+  "fixture_readback": {
+    "distinct_documents": 2,
+    "event_documents": 3,
+    "json_schema_validated": true,
+    "matched_mentions": 4,
+    "orphan_mentions": 1,
+    "selected_events": 2,
+    "snapshot_id": "1d48ac127301be58214ba369f2cd9bd82a7841fb163eae5c3c529d0b231adc5e",
+    "status": "B02_READBACK_OK",
+    "window_mentions": 5
+  },
+  "real_source_order_invariance": true,
+  "real_exact_replay_analytical_invariance": true,
+  "independent_pilot_set_count_check": true,
+  "unique_orphan_event_ids": 361,
+  "code_and_schema_sha256": {
+    "src/grr/transform/as_of.py": "9405babc30ffe0b4c71123917a9b527c0db494f33119740ee25461cad1aafacb",
+    "scripts/select_as_of.py": "e2f699d44f8bdb148a82f79bd0189b2d391582b9423591dd0e3416654294554e",
+    "tests/test_as_of.py": "31c16ccb53dd89b13629e44eae93b636b24ca4c72aca2c70d8720c7a81d524bb",
+    "contracts/parsing-scoring/b02_snapshot.schema.json": "a942d72af854dd1245d73c6270d7d62e6978c2bef7110451bd548babecee2a7a"
+  },
+  "commands": [
+    [
+      "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\select_as_of.py",
+      "--events",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\dataproc\\grr-b01-integration.IpSu0f\\output\\events.jsonl",
+      "--mentions",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\dataproc\\grr-b01-integration.IpSu0f\\output\\mentions.jsonl",
+      "--start",
+      "2026-11-28T00:00:00Z",
+      "--end",
+      "2026-11-29T00:00:00Z",
+      "--cutoff",
+      "2026-11-29T00:00:00Z",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b02\\pilot-20261207"
+    ],
+    [
+      "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\select_as_of.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b02\\pilot-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ],
+    [
+      "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\select_as_of.py",
+      "--events",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\tests\\fixtures\\b02\\events.jsonl",
+      "--mentions",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\tests\\fixtures\\b02\\mentions.jsonl",
+      "--start",
+      "2026-11-28T00:00:00Z",
+      "--end",
+      "2026-11-29T00:00:00Z",
+      "--cutoff",
+      "2026-11-28T23:10:00Z",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b02\\fixture-20261207"
+    ],
+    [
+      "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\select_as_of.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b02\\fixture-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ]
+  ],
+  "remaining": [
+    "P02/P04 owner freeze",
+    "B03 country/H3 normalization",
+    "B04 Silver publication",
+    "B05 GKG semantics",
+    "B06 onward features/scoring"
+  ]
+}

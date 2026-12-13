@@ -1,0 +1,94 @@
+{
+  "status": "A09_B01_B10_BOUNDED_INTEGRATION_VERIFIED_LOCAL_AND_NYU",
+  "account": "hk4469_nyu_edu",
+  "source_hdfs": "/tmp/grr-yp2933-hk4469-gPJry5/a09",
+  "versions": {
+    "bronze_records": 1,
+    "deliveries": 0
+  },
+  "source_release_ids": [
+    "20240325-first-5"
+  ],
+  "parser_accepted": 100,
+  "parser_rejected": 0,
+  "bronze_events": 50,
+  "bronze_mentions": 50,
+  "deliveries": 110,
+  "duplicates": 10,
+  "transport_quarantine": 0,
+  "scores": 113,
+  "numeric_scores": 0,
+  "replay_batches": 5,
+  "canonical_batch_exact": true,
+  "committed_retries_exact": true,
+  "nyu_local_parsed_rows_and_scores_exact": true,
+  "nyu_python_exit": 0,
+  "spark_or_kafka_job": false,
+  "source_archive_sha256": "9615912462db0682a7f5a29dd6bb6cd9fbcf75e198fff10c6f7a41d9e1367396",
+  "executed_code_zip_sha256": "c36f0a4f07d504dfce32067bfe1e2e9b0474e5530f0644b293b4a3358c26c35b",
+  "nyu_result_archive_sha256": "9a2b470fd17a3c724b275dc1eec4d8254eca70b8165b5e905c090eb43e158256",
+  "nyu_work": "/home/hk4469_nyu_edu/grr-a09-consumer.2D6myqsj",
+  "full_local_suite": {
+    "passed": 213,
+    "seconds": 39.427,
+    "new_b10_tests": 29
+  },
+  "utf8_regression": {
+    "trigger": "Accented names in actual A09 checkpoint inputs",
+    "cause": "UTF-8 canonical bytes reopened with Windows default encoding",
+    "fix": "Explicit UTF-8 in checkpoint/snapshot and input JSON readers",
+    "observed_before": "Checkpoint content mismatch; UTF-8 digest true versus default-encoding digest false",
+    "preservation": "Original B10 reports saved before follow-up; original immutable release and code archive unchanged"
+  },
+  "installed_readback": {
+    "local-result/batch": {
+      "status": "B10_CHECKPOINT_READBACK_OK",
+      "last_commit_id": "e3273d3b0a8435e0190d28064ebdc565a9033c718a401a8e5700bc5e5f098245",
+      "batches": 1,
+      "features": 113,
+      "scores": 113,
+      "numeric_scores": 0
+    },
+    "local-result/replay": {
+      "status": "B10_CHECKPOINT_READBACK_OK",
+      "last_commit_id": "583f1a8f610207ac71ceb396e28b4778b82214d61ca552b4850c04240376b1f0",
+      "batches": 5,
+      "features": 113,
+      "scores": 113,
+      "numeric_scores": 0
+    },
+    "nyu-results/b10-result/batch": {
+      "status": "B10_CHECKPOINT_READBACK_OK",
+      "last_commit_id": "eab92f1a5d90d816bfacf8de6f9f3cd9830ab517c2db8c5c648e6b89070e5366",
+      "batches": 1,
+      "features": 113,
+      "scores": 113,
+      "numeric_scores": 0
+    },
+    "nyu-results/b10-result/replay": {
+      "status": "B10_CHECKPOINT_READBACK_OK",
+      "last_commit_id": "00d8978a0b89fe5e590c087a8d61dd35a13eed47ec3c651b97ed6fd1e24ea4df",
+      "batches": 5,
+      "features": 113,
+      "scores": 113,
+      "numeric_scores": 0
+    }
+  },
+  "prior_b10_manifest_sha256": "a3737a7319700c60316b9a30588c825b2bc1a5a1f26dc3b96880637cc38b98bb",
+  "code_sha256": {
+    "src/grr/transform/intraday_store.py": "9dd6ff87a9a4c4fc586c3970100c0e81d7b3244d1f4e7b57ae692b31011260dc",
+    "scripts/intraday_batch.py": "18a9b1026465eb6974318327eb6c7169e1e6ba7b7ecd0533f8e8a078706500be",
+    "tests/test_intraday.py": "cb0bd6b9cd6d41d95667bdfd439bf1f702bb4adf5fd494dc4cd2f2af6f622955",
+    "scripts/check_a09_intraday.py": "afddb6518c8291ba4db04d39dc78c8bb9faf00a0f07a727ec443e435af6bc217"
+  },
+  "artifacts": "artifacts/b10/a09-20261208",
+  "limitations": [
+    "Read-only frozen A09 drill; live Kafka/private checkpoint not restarted",
+    "Replay grouped by original provider slots; offsets audited independently; example send timestamps are illustrative",
+    "Only sampled source rows; complete_claim_allowed=false; no eligible daily/same-slot warm-up or calibrated threshold",
+    "No baseline snapshots supplied; baseline_status=missing; all scoring remains provisional",
+    "Distributed live bridge and cross-team acceptance remain pending"
+  ],
+  "alerts_enabled": false,
+  "git_commit_push_pr_performed": false
+}

@@ -1,0 +1,1249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B06 daily reference snapshot (draft)",
+  "x-status": "draft_not_frozen",
+  "$defs": {
+    "feature": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "grr.daily_features.v1.b06.proposed"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "feature_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "feature_day": {
+          "type": "string",
+          "format": "date"
+        },
+        "window_kind": {
+          "const": "daily"
+        },
+        "window_start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "window_end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "as_of_cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "latest_input_available_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "(Z|\\+00:00)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "feature_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "geo_config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "methodology_status": {
+          "const": "draft_not_frozen"
+        },
+        "scoring_enabled": {
+          "const": false
+        },
+        "data_complete": {
+          "type": "boolean"
+        },
+        "coverage_status": {
+          "enum": [
+            "complete_verified_source_interval",
+            "partial_or_unverified"
+          ]
+        },
+        "event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "conflict_event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "invalid_quad_class_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "invalid_goldstein_event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "events_without_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched_mention_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "severity_event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "severity_denominator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tone_document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tone_missing_document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "severity_numerator": {
+          "type": "number"
+        },
+        "tone_sum": {
+          "type": "number"
+        },
+        "volume_raw": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "severity_raw": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -10,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tone_raw": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quality_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "data_mode",
+        "feature_id",
+        "region_kind",
+        "region_id",
+        "region_key",
+        "feature_day",
+        "window_kind",
+        "window_start",
+        "window_end",
+        "as_of_cutoff",
+        "latest_input_available_at",
+        "config_sha256",
+        "feature_policy_sha256",
+        "geo_config_sha256",
+        "methodology_status",
+        "scoring_enabled",
+        "data_complete",
+        "coverage_status",
+        "event_count",
+        "conflict_event_count",
+        "invalid_quad_class_count",
+        "invalid_goldstein_event_count",
+        "events_without_documents",
+        "event_document_count",
+        "document_count",
+        "matched_mention_count",
+        "severity_event_count",
+        "severity_denominator",
+        "tone_document_count",
+        "tone_missing_document_count",
+        "severity_numerator",
+        "tone_sum",
+        "volume_raw",
+        "severity_raw",
+        "tone_raw",
+        "quality_reasons"
+      ],
+      "additionalProperties": false
+    },
+    "event_support": {
+      "type": "object",
+      "properties": {
+        "feature_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "event_occurrence_day": {
+          "type": "string",
+          "format": "date"
+        },
+        "quad_class": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "goldstein": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -10,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "distinct_document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "document_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "feature_id",
+        "event_key",
+        "event_id",
+        "observation_id",
+        "record_id",
+        "available_at",
+        "event_occurrence_day",
+        "quad_class",
+        "goldstein",
+        "distinct_document_count",
+        "document_ids"
+      ],
+      "additionalProperties": false
+    },
+    "document_support": {
+      "type": "object",
+      "properties": {
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        },
+        "feature_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "feature_day": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "region_kind",
+        "region_id",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict",
+        "feature_id",
+        "feature_day"
+      ],
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_version_key": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "replay_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_references": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "release_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_pointer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "release_id",
+              "run_id",
+              "raw_pointer"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "typed_record": {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "feed",
+            "record_id",
+            "file_id",
+            "event_id",
+            "payload_sha256",
+            "config_sha256",
+            "data_mode",
+            "input_release_id",
+            "parser_version",
+            "available_at"
+          ],
+          "properties": {
+            "feed": {
+              "enum": [
+                "events",
+                "mentions"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "observation_id",
+        "source_version_key",
+        "event_key",
+        "event_id",
+        "available_at",
+        "record_id",
+        "replay_count",
+        "source_references",
+        "typed_record"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "first_available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "observation_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "goldstein": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -10,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quad_class": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_occurrence_day": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "event_key",
+        "event_id",
+        "observation_id",
+        "record_id",
+        "available_at",
+        "first_available_at",
+        "observation_ids",
+        "goldstein",
+        "quad_class",
+        "event_occurrence_day"
+      ],
+      "additionalProperties": false
+    },
+    "mention": {
+      "type": "object",
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "mention_time": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "join_status": {
+          "enum": [
+            "matched",
+            "orphan"
+          ]
+        },
+        "join_reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_observation_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "observation_id",
+        "record_id",
+        "event_key",
+        "event_id",
+        "available_at",
+        "mention_time",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "join_status",
+        "join_reason",
+        "event_observation_id"
+      ],
+      "additionalProperties": false
+    },
+    "document": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "event_document": {
+      "type": "object",
+      "properties": {
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "event_key",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "region_document": {
+      "type": "object",
+      "properties": {
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "region_kind",
+        "region_id",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "source_counts": {
+      "type": "object",
+      "properties": {
+        "input_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "after_cutoff_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "replay_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_source_versions": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "input_rows",
+        "after_cutoff_rows",
+        "eligible_rows",
+        "replay_rows",
+        "unique_source_versions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "context": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "grr.daily_features.v1.b06.proposed"
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "feature_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "geo_config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "intervals": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "start": {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "(Z|\\+00:00)$"
+                  },
+                  "end": {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "(Z|\\+00:00)$"
+                  }
+                },
+                "required": [
+                  "start",
+                  "end"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "complete_claim_allowed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "intervals",
+            "evidence",
+            "complete_claim_allowed"
+          ],
+          "additionalProperties": false
+        },
+        "requested_regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "region_kind": {
+                "enum": [
+                  "country",
+                  "cell"
+                ]
+              },
+              "region_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "region_kind",
+              "region_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "methodology_status": {
+          "const": "draft_not_frozen"
+        },
+        "scoring_enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "version",
+        "start",
+        "end",
+        "cutoff",
+        "data_mode",
+        "feature_policy_sha256",
+        "config_sha256",
+        "geo_config_sha256",
+        "coverage",
+        "requested_regions",
+        "methodology_status",
+        "scoring_enabled"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/feature"
+      }
+    },
+    "event_support": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event_support"
+      }
+    },
+    "document_support": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/document_support"
+      }
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "input_events": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "input_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "b02": {
+          "type": "object",
+          "properties": {
+            "events": {
+              "$ref": "#/$defs/source_counts"
+            },
+            "mentions": {
+              "$ref": "#/$defs/source_counts"
+            },
+            "selected_events": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "window_mentions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_mentions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "orphan_mentions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "event_documents": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distinct_documents": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "orphan_reasons": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "required": [
+            "events",
+            "mentions",
+            "selected_events",
+            "window_mentions",
+            "matched_mentions",
+            "orphan_mentions",
+            "event_documents",
+            "distinct_documents",
+            "orphan_reasons"
+          ],
+          "additionalProperties": false
+        },
+        "geography": {
+          "type": "object"
+        },
+        "feature_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "region_event_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "region_document_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "complete_feature_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "feature_rows_by_kind": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "input_events",
+        "input_mentions",
+        "b02",
+        "geography",
+        "feature_rows",
+        "region_event_rows",
+        "region_document_rows",
+        "complete_feature_rows",
+        "feature_rows_by_kind"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "context",
+    "snapshot_id",
+    "features",
+    "event_support",
+    "document_support",
+    "counts"
+  ],
+  "additionalProperties": false
+}

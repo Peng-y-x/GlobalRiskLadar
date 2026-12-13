@@ -1,0 +1,1699 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B05 GKG association snapshot (draft)",
+  "x-status": "draft_not_frozen",
+  "$defs": {
+    "article_region": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "grr.gkg_article_region.v2.proposed"
+        },
+        "association_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "feature_day": {
+          "type": "string",
+          "format": "date"
+        },
+        "as_of_cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "geo_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "geo_config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "theme_dictionary_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "theme_dictionary_status": {
+          "enum": [
+            "fixture_only",
+            "pending_owner_approval"
+          ]
+        },
+        "theme_evaluation_status": {
+          "enum": [
+            "evaluated",
+            "pending_dictionary_approval",
+            "malformed_themes"
+          ]
+        },
+        "approved_theme_match": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "matched_theme_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "location_token_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "uniqueItems": true
+        },
+        "quality_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "association_id",
+        "document_id",
+        "observation_id",
+        "source_record_id",
+        "region_kind",
+        "region_id",
+        "region_key",
+        "available_at",
+        "feature_day",
+        "as_of_cutoff",
+        "geo_version",
+        "geo_config_sha256",
+        "theme_dictionary_sha256",
+        "theme_dictionary_status",
+        "theme_evaluation_status",
+        "approved_theme_match",
+        "matched_theme_ids",
+        "location_token_ids",
+        "quality_reasons"
+      ],
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "feature_day": {
+          "type": "string",
+          "format": "date"
+        },
+        "region_article_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "theme_evaluable_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "numerator": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "denominator": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "theme_fraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "pending_dictionary_approval",
+            "eligible",
+            "no_evaluable_themes"
+          ]
+        }
+      },
+      "required": [
+        "region_kind",
+        "region_id",
+        "region_key",
+        "feature_day",
+        "region_article_count",
+        "theme_evaluable_count",
+        "numerator",
+        "denominator",
+        "theme_fraction",
+        "status"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "context": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "grr.gkg.v1.b05.proposed"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "input_methodology_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "gkg_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "geo_config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "theme_dictionary_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "theme_dictionary_status": {
+          "enum": [
+            "fixture_only",
+            "pending_owner_approval"
+          ]
+        },
+        "source_catalog_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "scoring_enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "version",
+        "data_mode",
+        "input_methodology_sha256",
+        "start",
+        "end",
+        "cutoff",
+        "gkg_policy_sha256",
+        "geo_config_sha256",
+        "theme_dictionary_sha256",
+        "theme_dictionary_status",
+        "source_catalog_sha256",
+        "scoring_enabled"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "article_observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_version_key": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "record_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "document_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_collection": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_document_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "available_at": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "(Z|\\+00:00)$"
+          },
+          "source_record": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "grr.gkg_articles.v1.proposed",
+            "description": "One GKG article observation; nested token validation is a later parser task. Draft; not a frozen producer/consumer agreement.",
+            "x-status": "draft",
+            "x-primary-key": [
+              "record_id",
+              "input_release_id",
+              "parser_version"
+            ],
+            "type": "object",
+            "properties": {
+              "schema_version": {
+                "const": "grr.gkg_articles.v1.proposed"
+              },
+              "release_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "data_mode": {
+                "type": "string",
+                "enum": [
+                  "fixture",
+                  "real",
+                  "replay"
+                ]
+              },
+              "config_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "file_id": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "input_release_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "input_delta_version": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "archive_member": {
+                "type": "string",
+                "minLength": 1
+              },
+              "line_no": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "payload_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "raw_pointer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "bronze_available_utc": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "(Z|\\+00:00)$"
+              },
+              "available_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "(Z|\\+00:00)$"
+              },
+              "parser_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "field_reasons": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "feed": {
+                "const": "gkg"
+              },
+              "gkg_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_fields": {
+                "type": "array",
+                "minItems": 27,
+                "maxItems": 27,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_collection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_document_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "document_id": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "report_time": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "(Z|\\+00:00)$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "tone": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": -100,
+                    "maximum": 100
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "theme_ids": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "location_tokens": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_values": {
+                "type": "object",
+                "properties": {
+                  "GKGRECORDID": {
+                    "type": "string",
+                    "pattern": "^[0-9]{14}-T?[0-9]+$"
+                  },
+                  "DATE": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "format": "date-time",
+                        "pattern": "(Z|\\+00:00)$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "SourceCollectionIdentifier": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6
+                  },
+                  "SourceCommonName": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "DocumentIdentifier": {
+                    "type": "string"
+                  },
+                  "Counts": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Counts": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Themes": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Themes": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Locations": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Locations": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Persons": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Persons": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Organizations": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Organizations": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "V2Tone": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "tone",
+                          "positive",
+                          "negative",
+                          "polarity",
+                          "activity_density",
+                          "self_group_density",
+                          "word_count"
+                        ],
+                        "properties": {
+                          "tone": {
+                            "type": "number",
+                            "minimum": -100,
+                            "maximum": 100
+                          },
+                          "positive": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "negative": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "polarity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "activity_density": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "self_group_density": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "word_count": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9223372036854775807
+                          }
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Dates": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "GCAM": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "SharingImage": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "RelatedImages": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "SocialImageEmbeds": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "SocialVideoEmbeds": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Quotations": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "AllNames": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Amounts": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "TranslationInfo": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "Extras": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "GKGRECORDID",
+                  "DATE",
+                  "SourceCollectionIdentifier",
+                  "SourceCommonName",
+                  "DocumentIdentifier",
+                  "Counts",
+                  "V2Counts",
+                  "Themes",
+                  "V2Themes",
+                  "Locations",
+                  "V2Locations",
+                  "Persons",
+                  "V2Persons",
+                  "Organizations",
+                  "V2Organizations",
+                  "V2Tone",
+                  "Dates",
+                  "GCAM",
+                  "SharingImage",
+                  "RelatedImages",
+                  "SocialImageEmbeds",
+                  "SocialVideoEmbeds",
+                  "Quotations",
+                  "AllNames",
+                  "Amounts",
+                  "TranslationInfo",
+                  "Extras"
+                ],
+                "additionalProperties": false
+              },
+              "canonical_url": {
+                "type": "string",
+                "pattern": "^https://data\\.gdeltproject\\.org/gdeltv2/"
+              },
+              "manifest_md5": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{32}$"
+              },
+              "input_format": {
+                "type": "string",
+                "enum": [
+                  "verified_archive",
+                  "source_fixture",
+                  "bronze_jsonl",
+                  "bronze_delta"
+                ]
+              }
+            },
+            "required": [
+              "schema_version",
+              "release_id",
+              "run_id",
+              "data_mode",
+              "config_sha256",
+              "record_id",
+              "file_id",
+              "input_release_id",
+              "input_delta_version",
+              "archive_member",
+              "line_no",
+              "payload_sha256",
+              "raw_pointer",
+              "bronze_available_utc",
+              "available_at",
+              "parser_version",
+              "field_reasons",
+              "feed",
+              "gkg_record_id",
+              "source_fields",
+              "source_collection",
+              "source_document_id",
+              "document_id",
+              "report_time",
+              "tone",
+              "theme_ids",
+              "location_tokens",
+              "source_values",
+              "canonical_url",
+              "manifest_md5",
+              "input_format"
+            ],
+            "additionalProperties": false
+          },
+          "source_references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "release_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "run_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "raw_pointer": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "release_id",
+                "run_id",
+                "raw_pointer"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "replay_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "parsed": {
+            "type": "object",
+            "properties": {
+              "themes": {
+                "type": "object",
+                "properties": {
+                  "theme_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "uniqueItems": true
+                  },
+                  "theme_mentions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "token_id": {
+                          "type": "string",
+                          "pattern": "^[0-9a-f]{64}$"
+                        },
+                        "field": {
+                          "enum": [
+                            "Themes",
+                            "V2Themes"
+                          ]
+                        },
+                        "token_index": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "raw_token": {
+                          "type": "string"
+                        },
+                        "theme_id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "character_offset": {
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "in_pinned_catalog": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "token_id",
+                        "field",
+                        "token_index",
+                        "raw_token",
+                        "theme_id",
+                        "character_offset",
+                        "in_pinned_catalog"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "diagnostics": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "field": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "token_index": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "raw_token": {
+                          "type": "string"
+                        },
+                        "reason": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "field",
+                        "token_index",
+                        "raw_token",
+                        "reason"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "raw_token_counts": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "unknown_catalog_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "uniqueItems": true
+                  },
+                  "theme_quality": {
+                    "enum": [
+                      "parsed",
+                      "empty",
+                      "malformed"
+                    ]
+                  }
+                },
+                "required": [
+                  "theme_ids",
+                  "theme_mentions",
+                  "diagnostics",
+                  "raw_token_counts",
+                  "unknown_catalog_ids",
+                  "theme_quality"
+                ],
+                "additionalProperties": false
+              },
+              "locations": {
+                "type": "object",
+                "properties": {
+                  "locations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "token_id": {
+                          "type": "string",
+                          "pattern": "^[0-9a-f]{64}$"
+                        },
+                        "field": {
+                          "enum": [
+                            "Locations",
+                            "V2Locations"
+                          ]
+                        },
+                        "token_index": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "raw_token": {
+                          "type": "string"
+                        },
+                        "location_type": {
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 5
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "full_name": {
+                          "type": "string"
+                        },
+                        "source_country_code": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "country_code": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "country_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "adm1_code": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "adm2_code": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "latitude": {
+                          "anyOf": [
+                            {
+                              "type": "number",
+                              "minimum": -90,
+                              "maximum": 90
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "longitude": {
+                          "anyOf": [
+                            {
+                              "type": "number",
+                              "minimum": -180,
+                              "maximum": 180
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "feature_id": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "character_offset": {
+                          "anyOf": [
+                            {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "coordinate_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "h3_cell": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "preferred_source": {
+                          "type": "boolean"
+                        },
+                        "regions": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "region_kind": {
+                                "enum": [
+                                  "country",
+                                  "cell"
+                                ]
+                              },
+                              "region_id": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "region_key": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            },
+                            "required": [
+                              "region_kind",
+                              "region_id",
+                              "region_key"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "quality_reasons": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "uniqueItems": true
+                        }
+                      },
+                      "required": [
+                        "token_id",
+                        "field",
+                        "token_index",
+                        "raw_token",
+                        "location_type",
+                        "full_name",
+                        "source_country_code",
+                        "country_code",
+                        "country_status",
+                        "adm1_code",
+                        "adm2_code",
+                        "latitude",
+                        "longitude",
+                        "feature_id",
+                        "character_offset",
+                        "coordinate_status",
+                        "h3_cell",
+                        "preferred_source",
+                        "regions",
+                        "quality_reasons"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "diagnostics": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "field": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "token_index": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "raw_token": {
+                          "type": "string"
+                        },
+                        "reason": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "field",
+                        "token_index",
+                        "raw_token",
+                        "reason"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "raw_token_counts": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "preferred_field": {
+                    "enum": [
+                      "Locations",
+                      "V2Locations"
+                    ]
+                  },
+                  "preferred_token_count": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "usable_preferred_tokens": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "locations",
+                  "diagnostics",
+                  "raw_token_counts",
+                  "preferred_field",
+                  "preferred_token_count",
+                  "usable_preferred_tokens"
+                ],
+                "additionalProperties": false
+              },
+              "tone_vector": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "tone",
+                      "positive",
+                      "negative",
+                      "polarity",
+                      "activity_density",
+                      "self_group_density",
+                      "word_count"
+                    ],
+                    "properties": {
+                      "tone": {
+                        "type": "number",
+                        "minimum": -100,
+                        "maximum": 100
+                      },
+                      "positive": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "negative": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "polarity": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "activity_density": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "self_group_density": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "word_count": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 9223372036854775807
+                      }
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "tone": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": -100,
+                    "maximum": 100
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "tone_reason": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "themes",
+              "locations",
+              "tone_vector",
+              "tone",
+              "tone_reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "observation_id",
+          "source_version_key",
+          "record_id",
+          "document_id",
+          "source_collection",
+          "source_document_id",
+          "available_at",
+          "source_record",
+          "source_references",
+          "replay_count",
+          "parsed"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "observation_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "record_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_collection": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_document_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "available_at": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "(Z|\\+00:00)$"
+          },
+          "theme_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "theme_quality": {
+            "enum": [
+              "parsed",
+              "empty",
+              "malformed"
+            ]
+          },
+          "theme_evaluation_status": {
+            "enum": [
+              "evaluated",
+              "pending_dictionary_approval",
+              "malformed_themes"
+            ]
+          },
+          "approved_theme_match": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "matched_theme_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "tone": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": -100,
+                "maximum": 100
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "preferred_location_field": {
+            "enum": [
+              "Locations",
+              "V2Locations"
+            ]
+          },
+          "quality_reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "document_id",
+          "observation_id",
+          "record_id",
+          "source_collection",
+          "source_document_id",
+          "available_at",
+          "theme_ids",
+          "theme_quality",
+          "theme_evaluation_status",
+          "approved_theme_match",
+          "matched_theme_ids",
+          "tone",
+          "preferred_location_field",
+          "quality_reasons"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "article_regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/article_region"
+      }
+    },
+    "region_coverage": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/coverage"
+      }
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "input_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "after_cutoff_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_replay_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_versions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distinct_eligible_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_articles": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "article_region_associations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "region_day_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_articles_without_regions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "preferred_location_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_preferred_location_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "raw_nested_tokens": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "selected_raw_nested_tokens": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "overlapping_nested_diagnostics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "preferred_location_coverage": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "association_rows_per_selected_article": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "association_rows_per_preferred_location_token": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "input_rows",
+        "after_cutoff_rows",
+        "eligible_rows",
+        "source_replay_rows",
+        "source_versions",
+        "distinct_eligible_documents",
+        "selected_articles",
+        "article_region_associations",
+        "region_day_rows",
+        "selected_articles_without_regions",
+        "preferred_location_tokens",
+        "selected_preferred_location_tokens",
+        "raw_nested_tokens",
+        "selected_raw_nested_tokens",
+        "overlapping_nested_diagnostics",
+        "preferred_location_coverage",
+        "association_rows_per_selected_article",
+        "association_rows_per_preferred_location_token"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "context",
+    "snapshot_id",
+    "article_observations",
+    "articles",
+    "article_regions",
+    "region_coverage",
+    "counts"
+  ],
+  "additionalProperties": false
+}

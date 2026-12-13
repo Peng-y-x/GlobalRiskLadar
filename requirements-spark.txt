@@ -1,0 +1,2 @@
+# Optional matching local Spark client; Java is separate. NYU already supplies this runtime.
+pyspark==3.5.3

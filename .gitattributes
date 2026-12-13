@@ -1,0 +1,6 @@
+# Preserve hash-pinned sources and parser fixtures byte for byte.
+/configs/** -text
+/tests/fixtures/** -text
+# Keep executable source portable to Linux clusters.
+/scripts/** text eol=lf
+/src/** text eol=lf

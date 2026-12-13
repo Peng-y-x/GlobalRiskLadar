@@ -1,0 +1,267 @@
+{
+  "scope": "B05 local private GKG reference; implementation verified, owner acceptance pending",
+  "checked_date": "2026-12-07",
+  "branch": "parsing-scoring",
+  "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "code_state": "uncommitted_worktree",
+  "existing_tests": 86,
+  "new_b05_tests": 19,
+  "total_tests_passed": 105,
+  "test_log": "artifacts/b05/checks-20261207/tests.log",
+  "real_packet": "artifacts/b05/pilot-20261207-final",
+  "fixture_packet": "artifacts/b05/fixture-20261207",
+  "b04_parent_manifest_sha256": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+  "b05_manifest_sha256": "c2cf0efffb58e36d64f9280fd4cb55eb2f6c2ad91635120aba8dd859685295c8",
+  "snapshot_id": "8a667da8ad6cd3118cc5f82ea9451e38494f3277eed165124f9ef6bb8efa7671",
+  "real_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "article_region_associations": 1227,
+      "association_rows_per_preferred_location_token": 0.3241743725231176,
+      "association_rows_per_selected_article": 2.893867924528302,
+      "distinct_eligible_documents": 424,
+      "eligible_rows": 424,
+      "input_rows": 424,
+      "overlapping_nested_diagnostics": {
+        "Locations:broad_centroid_no_cell": 675,
+        "Locations:unmapped_country_code": 2,
+        "V2Locations:broad_centroid_no_cell": 2392,
+        "V2Locations:unmapped_country_code": 3
+      },
+      "preferred_location_coverage": {
+        "broad_country_only": 2393,
+        "country_mapped": 3782,
+        "country_unresolved": 3,
+        "local_cell": 1392,
+        "preferred_parsed_tokens": 3785
+      },
+      "preferred_location_tokens": 3785,
+      "raw_nested_tokens": {
+        "Locations": 1329,
+        "Themes": 9899,
+        "V2Locations": 3784,
+        "V2Themes": 16163
+      },
+      "region_day_rows": 334,
+      "selected_articles": 424,
+      "selected_articles_without_regions": 98,
+      "selected_preferred_location_tokens": 3785,
+      "selected_raw_nested_tokens": {
+        "Locations": 1329,
+        "Themes": 9899,
+        "V2Locations": 3784,
+        "V2Themes": 16163
+      },
+      "source_replay_rows": 0,
+      "source_versions": 424
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "8a667da8ad6cd3118cc5f82ea9451e38494f3277eed165124f9ef6bb8efa7671",
+    "status": "B05_READBACK_OK",
+    "theme_dictionary_status": "pending_owner_approval"
+  },
+  "independent_raw_audit": {
+    "article_region_associations": 1227,
+    "articles_without_regions": 98,
+    "audit_script_sha256": "2001ca105d634d6f9f2c8ce75139feaac45aa7486bce160d1fb520a8de49cb5b",
+    "cell_associations": 583,
+    "cells": 247,
+    "countries": 87,
+    "country_associations": 644,
+    "duplicate_article_region_pairs": 0,
+    "input_articles": 424,
+    "raw_nested_tokens": {
+      "Locations": 1329,
+      "Themes": 9899,
+      "V2Locations": 3784,
+      "V2Themes": 16163
+    },
+    "region_day_rows": 334,
+    "scope": "unique-document 20261128230000 real pilot only; synthetic tests verify version/replay behavior",
+    "selected_articles": 424,
+    "status": "B05_INDEPENDENT_RAW_AUDIT_OK",
+    "theme_union_checked": true
+  },
+  "fixture_readback": {
+    "counts": {
+      "after_cutoff_rows": 0,
+      "article_region_associations": 14,
+      "association_rows_per_preferred_location_token": 1.1666666666666667,
+      "association_rows_per_selected_article": 1.75,
+      "distinct_eligible_documents": 8,
+      "eligible_rows": 9,
+      "input_rows": 9,
+      "overlapping_nested_diagnostics": {
+        "V2Locations:broad_centroid_no_cell": 1,
+        "V2Locations:location_field_width": 1,
+        "V2Locations:unmapped_country_code": 1,
+        "V2Themes:enhanced_theme_field_width": 1,
+        "V2Tone:tone_vector_width": 1
+      },
+      "preferred_location_coverage": {
+        "broad_country_only": 1,
+        "country_mapped": 11,
+        "country_unresolved": 1,
+        "local_cell": 11,
+        "preferred_parsed_tokens": 12
+      },
+      "preferred_location_tokens": 13,
+      "raw_nested_tokens": {
+        "Locations": 0,
+        "Themes": 16,
+        "V2Locations": 13,
+        "V2Themes": 15
+      },
+      "region_day_rows": 4,
+      "selected_articles": 8,
+      "selected_articles_without_regions": 1,
+      "selected_preferred_location_tokens": 12,
+      "selected_raw_nested_tokens": {
+        "Locations": 0,
+        "Themes": 14,
+        "V2Locations": 12,
+        "V2Themes": 13
+      },
+      "source_replay_rows": 0,
+      "source_versions": 9
+    },
+    "json_schema_validated": true,
+    "scoring_enabled": false,
+    "snapshot_id": "c8ae18269bd35545828dc24ba4d6776b14f6e0fbea9751a51a3b6b8926a8c5bc",
+    "status": "B05_READBACK_OK",
+    "theme_dictionary_status": "fixture_only"
+  },
+  "code_config_schema_sha256": {
+    "configs/geo/fips-to-iso.v1.proposed.json": "0e0ddb45db55863b76abdac651f0c059acd894748046fe882fef757e5bd2a843",
+    "configs/geo/geography.v1.proposed.json": "ade5dfafa6477b305f1c064352155c84933d04202578307fdfdbfc99b6bd5fc6",
+    "configs/geo/geography.v1.proposed.sha256": "a61b6b22eabdcae4061747e619efbf4086963db7586939341a4010cc3f513505",
+    "configs/geo/sources/geonames-countryInfo-20261207.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "configs/gkg/gkg.v1.proposed.json": "027f76bf9371325ade514ce4ef2df5b65ad246d3fbdacb4ca1c13d546860f804",
+    "configs/gkg/gkg.v1.proposed.sha256": "fb4c54a6dd197ac92573c00d2679aafaea3605cc3331b630b23c735993d00259",
+    "configs/gkg/sources/LOOKUP-GKGTHEMES-20261207.TXT": "9cfd25544b1c9ca705dc43633b636bdb092805ab524b45c5739a15f719a999cf",
+    "configs/gkg/sources/theme-source-metadata.json": "33fb5fe530cea95405dd69e6985d3ba635649ec14c1a5b5922bdeec1b9f7c696",
+    "configs/gkg/theme_dictionary.fixture.json": "5c985e1310b7903f6ed83ad4718414fb175bd0b710224b84861a0a7bec863fbb",
+    "configs/gkg/theme_dictionary.v1.proposed.json": "e7d73343a278e96d6560a8a30502a4a1af4a96f76c135657b57eac758567c3b5",
+    "contracts/parsing-scoring/gkg_association_snapshot.schema.json": "626f38c3092b39c19315cc065560a5d371839507c2a0a56e5a6db8fe1a22e4dc",
+    "scripts/parse_gkg_regions.py": "87fae6d7d1503eacfbabd77370ae6ff67041e799da0b6de1cbab80a5b9e7cd1c",
+    "src/grr/__init__.py": "57ae5d81d6db3bcfb0853541c3e198002e5942b533097543a9eb8fc11c1f3eb1",
+    "src/grr/transform/__init__.py": "5140650329780593323f2f7cdd86a50d63a1d944b431dbebd7927ab28251ade3",
+    "src/grr/transform/as_of.py": "9405babc30ffe0b4c71123917a9b527c0db494f33119740ee25461cad1aafacb",
+    "src/grr/transform/geography.py": "6dd5c2d9a4408040d87f4af7b5868442946b672c696760854cd5d4c183630bf4",
+    "src/grr/transform/gkg_regions.py": "754b0371513a6f42115dfb6dde27ca4d713e486ba1f5207782d2a0501d70a1d2",
+    "src/grr/transform/layouts.py": "7ed73faf661c55086eb6f082030d589a3f1f78708cda6df8303ca24ba9c41ad9",
+    "src/grr/transform/parse_release.py": "11c013b91941138b9d0c7f4e70c7f36c6c1138531ed4f326e512049cb4620372",
+    "src/grr/transform/parser.py": "b79e5ceeafc57763f19fb18871aa27d17e3e2412870e87cf59c0a626ba12316f",
+    "src/grr/transform/silver_prepare.py": "ccf682fdeb15d3987e6d6ba6a408b4b01aac7117e06aa3ed86851d751ea5dc9d",
+    "src/grr/transform/silver_schema.py": "9dd3fcb3db9b05456fe22bac2bb0191893ca3717658dc9f9d7c141515c22b96e",
+    "src/grr/transform/silver_store.py": "3c6072b0ec40fb8667007b28fe191644a462f0378425649891413a8ab930ad49"
+  },
+  "installed_files_sha256": {
+    "src/grr/transform/gkg_regions.py": "754b0371513a6f42115dfb6dde27ca4d713e486ba1f5207782d2a0501d70a1d2",
+    "scripts/parse_gkg_regions.py": "87fae6d7d1503eacfbabd77370ae6ff67041e799da0b6de1cbab80a5b9e7cd1c",
+    "scripts/audit_gkg_pilot.py": "2001ca105d634d6f9f2c8ce75139feaac45aa7486bce160d1fb520a8de49cb5b",
+    "tests/test_gkg_regions.py": "79cb044051c446b1a187cfbfc00aec2b139e4e1968f1ec00b3665d2d8f93d6c8",
+    "contracts/parsing-scoring/gkg_association_snapshot.schema.json": "626f38c3092b39c19315cc065560a5d371839507c2a0a56e5a6db8fe1a22e4dc",
+    "docs/parsing-scoring/B05_GKG.md": "03c8ab2fb26310a789457b391d085186587c099d8747aac775e0cac4cc7c6799",
+    "docs/parsing-scoring/CHECKLIST.md": "767224825e7546187b04c278c8600b7f75e69230be81a3ad09131c202acbd56b",
+    "contracts/parsing-scoring/README.md": "37bcb181f996569932e1b66593f88d69783c31eff6a2e96c4fee68310422aa51",
+    "configs/gkg/gkg.v1.proposed.json": "027f76bf9371325ade514ce4ef2df5b65ad246d3fbdacb4ca1c13d546860f804",
+    "configs/gkg/gkg.v1.proposed.sha256": "fb4c54a6dd197ac92573c00d2679aafaea3605cc3331b630b23c735993d00259",
+    "configs/gkg/theme_dictionary.fixture.json": "5c985e1310b7903f6ed83ad4718414fb175bd0b710224b84861a0a7bec863fbb",
+    "configs/gkg/theme_dictionary.v1.proposed.json": "e7d73343a278e96d6560a8a30502a4a1af4a96f76c135657b57eac758567c3b5",
+    "configs/gkg/sources/LOOKUP-GKGTHEMES-20261207.TXT": "9cfd25544b1c9ca705dc43633b636bdb092805ab524b45c5739a15f719a999cf",
+    "configs/gkg/sources/theme-source-metadata.json": "33fb5fe530cea95405dd69e6985d3ba635649ec14c1a5b5922bdeec1b9f7c696",
+    "tests/fixtures/b05/expected.json": "4d7232642d318700701b0ad96fc479d15a5ed690b06a885e78b32aeede79f91e",
+    "tests/fixtures/b05/gkg-semantic-cases.jsonl": "d252f1384295bc052cabecfac2a6cedf9406e43b1d4674779cdb116ba7882b53",
+    "tests/fixtures/b05/README.md": "dbbd4414af4cb12b0027cc632940d13b6818099ce2bc1f41d52faf1777561c0c"
+  },
+  "commands": [
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "scripts/parse_gkg_regions.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b05\\pilot-20261207-final"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "scripts/audit_gkg_pilot.py",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b05\\pilot-20261207-final"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "scripts/parse_gkg_regions.py",
+      "--fixture-jsonl",
+      "tests/fixtures/b05/gkg-semantic-cases.jsonl",
+      "--fixture-dictionary",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b05\\fixture-20261207",
+      "--start",
+      "2026-11-28T23:00:00Z",
+      "--end",
+      "2026-11-28T23:15:00Z",
+      "--cutoff",
+      "2026-11-28T23:14:59Z"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "scripts/parse_gkg_regions.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b05\\fixture-20261207"
+    ]
+  ],
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "source_lineage": {
+    "input_release": {
+      "b02_snapshot_id": "f6673c4249918f8dd508dfa8c6e359d61f440cdcfe394c774eb6da1b1c4169b8",
+      "b03_snapshot_id": "ea2bebf6123ba751ef820e393c6a81f6971a387a42345e3c99bd2ebcce3b6809",
+      "delta_version": 0,
+      "input_manifest_sha256": "6cbbb7dfbdcc49b26dd075cb4e2ad52eca7c6eb2e6e8c09af94490cc61772439",
+      "input_parser_report_sha256": "fa6006d17619e76023b41a058bab84ef285f6c803ecad2ae177b882c40a1c65c",
+      "release_id": "gdelt-20261128T2300Z-v1"
+    },
+    "kind": "private_silver",
+    "manifest_sha256": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+    "release_id": "grr-silver-20261128T2300Z-private-v1",
+    "table": "gkg_articles",
+    "table_content_sha256": "9f5e24e184883c672af42284262ecdaf2b1614a015d57e1ed8f56befa0e926d2"
+  },
+  "provider_window": {
+    "start": "2026-11-28T23:00:00Z",
+    "end_exclusive": "2026-11-28T23:15:00Z",
+    "data_complete": false
+  },
+  "theme_dictionary_status": "pending_owner_approval",
+  "approved_theme_ids": [],
+  "scoring_enabled": false,
+  "pending": [
+    "P02 methodology freeze",
+    "Actual risk-theme IDs/rationale/exclusions approval by scoring and validation owners",
+    "Person 3 H3/precision and matched-window coverage acceptance",
+    "Durable shared access/peer-account readback",
+    "Formal B05 distributed/Silver publication, if needed for B09",
+    "User approval for B06 and subsequent stages"
+  ],
+  "publication": {
+    "git_commit": false,
+    "git_push": false,
+    "pull_request": false,
+    "b05_spark_run": false,
+    "teammate_message_sent": false
+  },
+  "limitations": [
+    "Only one 15-minute real release; no complete daily coverage or historical calibration",
+    "Theme catalog snapshot does not prove historical taxonomy availability",
+    "Legacy gkg_article_regions.schema.json retained as an unused incompatible draft; additive v2 reference schema needs consumer review",
+    "B04 immutable release was not rewritten; B05 packet verification requires its recorded project code/config state"
+  ]
+}

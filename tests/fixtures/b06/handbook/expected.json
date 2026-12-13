@@ -1,0 +1,13 @@
+{
+  "volume_raw": 0.5,
+  "severity_raw": 2,
+  "tone_raw": 2,
+  "event_count": 2,
+  "conflict_event_count": 1,
+  "event_document_count": 3,
+  "document_count": 3,
+  "severity_numerator": 6,
+  "severity_denominator": 3,
+  "tone_sum": -6,
+  "tone_document_count": 3
+}

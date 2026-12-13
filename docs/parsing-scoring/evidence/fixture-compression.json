@@ -1,0 +1,8 @@
+{
+  "original_bytes": 27573892,
+  "compressed_bytes": 11725238,
+  "uncompressed_sha256": "cf29c371599aee885b9ffc0bb00fe1ace2b78e8a6778721bccfda135620daa7c",
+  "compressed_sha256": "f20bec6e09b88bb0b26becf83a90b2158dffd56aaaa8e83912b00b3721b3121e",
+  "byte_identical_after_decompression": true,
+  "rows": 3220
+}

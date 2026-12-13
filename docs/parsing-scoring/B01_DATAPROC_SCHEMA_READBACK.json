@@ -1,0 +1,31 @@
+{
+  "status": "READBACK_OK",
+  "rows": 1566,
+  "counts": {
+    "events": {
+      "input_rows": 236,
+      "accepted_rows": 236,
+      "rejected_rows": 0
+    },
+    "mentions": {
+      "input_rows": 906,
+      "accepted_rows": 906,
+      "rejected_rows": 0
+    },
+    "gkg": {
+      "input_rows": 424,
+      "accepted_rows": 424,
+      "rejected_rows": 0
+    }
+  },
+  "input_release_id": "gdelt-20261128T2300Z-v1",
+  "delta_version": 0,
+  "application_id": "application_1788279331828_14645",
+  "json_schema_validated": true,
+  "output_files_sha256": {
+    "events": "a4687b9307d717eea97c96249551fb777fccc234fa30be4fb1d2aed02a37bf7c",
+    "mentions": "653997c9163080b5ee0a9f95e18546182e0b769423c599f376879c96aef6a5bf",
+    "gkg_articles": "e9a75f00f1e9bd893bc0ef8476c3bbeb77ac48881e1e806d8776c776075fe3ab",
+    "quarantine": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

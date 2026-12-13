@@ -1,0 +1,10 @@
+{
+  "intervals": [
+    {
+      "start": "2026-11-28T00:00:00Z",
+      "end": "2026-11-29T00:00:00Z"
+    }
+  ],
+  "evidence": "synthetic complete-day fixture only",
+  "complete_claim_allowed": true
+}

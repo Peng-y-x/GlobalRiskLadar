@@ -1,0 +1,48 @@
+{
+  "version": "grr.gkg.theme_dictionary.v1.proposed",
+  "status": "pending_owner_approval",
+  "source_catalog_sha256": "9cfd25544b1c9ca705dc43633b636bdb092805ab524b45c5739a15f719a999cf",
+  "source_catalog_url": "https://data.gdeltproject.org/api/v2/guides/LOOKUP-GKGTHEMES.TXT",
+  "source_catalog_unique_ids": 59315,
+  "source_counts_usage": "lookup membership only; never weights or risk labels",
+  "approved_theme_ids": [],
+  "candidates": [
+    {
+      "id": "ARMEDCONFLICT",
+      "rationale": "Candidate direct armed-conflict context; requires scoring/validation owner review."
+    },
+    {
+      "id": "TERROR",
+      "rationale": "Candidate terrorism context; review specificity and false-positive scope."
+    },
+    {
+      "id": "PROTEST",
+      "rationale": "Candidate civil unrest context; ordinary peaceful protest must not automatically imply disruption."
+    },
+    {
+      "id": "MANMADE_DISASTER_IMPLIED",
+      "rationale": "Candidate industrial/transport hazard context; implied tags need precision review."
+    },
+    {
+      "id": "NATURAL_DISASTER",
+      "rationale": "Candidate physical-hazard context; relevance and exposure remain separate."
+    }
+  ],
+  "exclusions_for_review": [
+    {
+      "id": "MARITIME",
+      "reason": "Topic context alone is not a disruption signal."
+    },
+    {
+      "id": "CRISISLEX_CRISISLEXREC",
+      "reason": "Broad crisis-related tag; no automatic risk equivalence."
+    }
+  ],
+  "selection_rationale": "Pre-outcome review candidates only; no primary GKG signal is enabled by these suggestions.",
+  "signoff": {
+    "scoring_owner": null,
+    "validation_owner": null,
+    "approved_at_utc": null
+  },
+  "change_rule": "Freeze exact IDs, rationale, exclusions, source hash and P02 agreement before real scoring/outcome comparisons."
+}

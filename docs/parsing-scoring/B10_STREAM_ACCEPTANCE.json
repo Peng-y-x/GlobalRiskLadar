@@ -1,0 +1,183 @@
+{
+  "status": "B10_ISOLATED_KAFKA_CDF_NATIVE_STREAM_VERIFIED",
+  "checked_date": "2026-12-08",
+  "account": "hk4469_nyu_edu",
+  "branch": "parsing-scoring",
+  "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "git_commit_push_or_pr_performed": false,
+  "alerts_enabled": false,
+  "scope": "isolated loopback broker on Dataproc master; actual Spark local[2] processes",
+  "hdfs_root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-private-stream.36EEx2Sc",
+  "nyu_work": "/home/hk4469_nyu_edu/grr-private-stream.36EEx2Sc",
+  "executed_code_archive": "artifacts/completion-20261208/grr-private-stream-20261208-r2.zip",
+  "executed_code_archive_sha256": "89a70197cfa781aa2bf4b4f5e2f2b359cd1806d64e1347b3d2a52165e6e19882",
+  "downloaded_results_sha256": "b00f8c1e3bff61f63abe3180f526ae56793a41a9d596b7d09c603e717bf9006a",
+  "archive": "artifacts/completion-20261208/grr-private-stream-results-20261208.tar.gz",
+  "stages": [
+    {
+      "label": "01-kafka-to-bronze",
+      "exit_code": 0,
+      "seconds": 166.4728053547442,
+      "log": "01-kafka-to-bronze.log",
+      "sha256": "f716cb75960a595bee0190f637e779cb288df70c62d4784beda8f930225cd6c6"
+    },
+    {
+      "label": "02-score-crash",
+      "exit_code": 1,
+      "seconds": 83.87851700372994,
+      "log": "02-score-crash.log",
+      "sha256": "9d0501a28c2c401e3ef906ed40255aed83178b1457081138676eca26b0d92983"
+    },
+    {
+      "label": "03-score-restart",
+      "exit_code": 0,
+      "seconds": 208.9816814996302,
+      "log": "03-score-restart.log",
+      "sha256": "20f8951b6aaf65687846e7a3ab2d9a8b91082f97b31979cf9dbeac92b81143ae"
+    },
+    {
+      "label": "04-kafka-resend-restart",
+      "exit_code": 0,
+      "seconds": 169.99369840882719,
+      "log": "04-kafka-resend-restart.log",
+      "sha256": "26160103cc0e5aa39022cb1a0b926a416beb45c3703fea803e097193abcd7ffa"
+    },
+    {
+      "label": "05-score-noop-restart",
+      "exit_code": 0,
+      "seconds": 145.31847570091486,
+      "log": "05-score-noop-restart.log",
+      "sha256": "f82a593959dc18a9d41f230dc7408eee2320dfc4785b91f11964f9d8f8f789a2"
+    },
+    {
+      "label": "06-independent-consumer",
+      "exit_code": 0,
+      "seconds": 167.95483087934554,
+      "log": "06-independent-consumer.log",
+      "sha256": "b2ffa94264c88f1ae47aa4109384328df576f8688c7e1639e0efd4344646965a"
+    }
+  ],
+  "stage_seconds_total": 942.6000088471919,
+  "consumer": {
+    "status": "B10_KAFKA_CDF_NATIVE_STREAM_VERIFIED",
+    "application_id": "local-1796760849681",
+    "completed_batches": 1,
+    "committed_score_rows": 113,
+    "reference_rows": 113,
+    "accepted_typed_rows": 100,
+    "bronze_rows": 100,
+    "kafka_deliveries": 120,
+    "duplicate_deliveries": 20,
+    "quarantine": 0,
+    "exact_reference_status_and_support": true,
+    "native_fixture_cases": 6,
+    "native_zero_driver_score": 50.0,
+    "snapshot_cases": [
+      "fresh",
+      "stale",
+      "missing",
+      "future_unavailable",
+      "zero_variance_new_value",
+      "independent_numeric_sigmoid"
+    ],
+    "pinned_receipts": [
+      {
+        "alerts_enabled": false,
+        "application_id": "local-1796760326165",
+        "audit_version": 0,
+        "clock_cutoff": "2026-12-08T20:04:24.541573Z",
+        "contract_sha256": "d5cfa44c852ccf650f1eb1c6f736ccf9a998d92b39ec075434d37656fcd7d448",
+        "endpoints": [
+          "2024-03-25T00:15:00Z",
+          "2024-03-25T00:30:00Z",
+          "2024-03-25T00:45:00Z",
+          "2024-03-25T01:00:00Z",
+          "2024-03-25T01:15:00Z"
+        ],
+        "epoch": 0,
+        "format": "delta",
+        "provisional": true,
+        "query_id": "grr-b10-grr-private-stream-36eex2sc",
+        "score_rows": 113,
+        "scores_version": 0,
+        "snapshot_version": null,
+        "source_input_rows": 100,
+        "source_state_version": 1,
+        "source_uri": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-private-stream.36EEx2Sc/bronze/bronze_records",
+        "status": "STREAM_BATCH_COMMITTED"
+      }
+    ],
+    "format": "delta",
+    "alerts_enabled": false,
+    "scope": "private loopback Kafka; actual Spark Structured Streaming; source-clock replay",
+    "limitations": [
+      "Shared team broker deployment and peer accounts not tested",
+      "Real warm-up and same-slot calibration absent; formal alerts disabled"
+    ]
+  },
+  "raw_feature_parity": {
+    "status": "B10_COMMITTED_RAW_FEATURE_PARITY_VERIFIED",
+    "application_id": "local-1796761099270",
+    "score_rows": 113,
+    "raw_comparisons": 339,
+    "max_absolute_error": {
+      "V": 0.0,
+      "S": 4.440892098500626e-16,
+      "T": 0.0
+    },
+    "absolute_and_relative_tolerance": 1e-09,
+    "score_export": "raw-parity.scores.json",
+    "score_export_sha256": "936c1b9cd3bc61c0d604bb4b47ee1243ab0b6a25a54562eb8df5b4c5605d1a46",
+    "query_code_archive_sha256": "89a70197cfa781aa2bf4b4f5e2f2b359cd1806d64e1347b3d2a52165e6e19882",
+    "verifier_sha256": "b36987fbbece235e42d882c381882de6dbf1bcbf18f7f5da820a72c0d1131c22"
+  },
+  "local_copy": {
+    "status": "B10_LOCAL_DELTA_EXPORT_READBACK_OK",
+    "counts": {
+      "risk_scores": 113,
+      "typed_observations": 100,
+      "parse_audit": 100,
+      "bronze_records": 100,
+      "deliveries": 120
+    },
+    "versions": {
+      "risk_scores": 0,
+      "typed_observations": 1,
+      "parse_audit": 0,
+      "bronze_records": 1,
+      "deliveries": 1
+    },
+    "report": "artifacts/b10/stream-20261208/local-readback.json"
+  },
+  "broker_stopped": true,
+  "broker_exit": 143,
+  "broker_exit_explanation": "SIGTERM 143 expected from controller cleanup of its own broker",
+  "tests": {
+    "total_local_passed": 235,
+    "seconds": 62.454,
+    "exit_code": 0,
+    "log": "artifacts/completion-20261208/full-suite-20261208.log"
+  },
+  "first_attempt": {
+    "status": "FAILED",
+    "code_archive_sha256": "24b18a253b23dcd12134168821e87e09ac0d357599b74b91687772e3a0989417",
+    "error": "Downstream JVM killed with exit -9 before intended fault marker; NYU user-slice memory limit 3 GiB",
+    "fix": "Reduce isolated Spark heap from 2g to 1g; materialize distributed work checkpoints before scoring and endpoint union",
+    "broker_stopped": true,
+    "logs": "artifacts/b10/stream-20261208/failed-attempt-1",
+    "cause": "Not conclusively diagnosed; session memory pressure suspected. The measured 3-GiB limit informed the successful mitigation."
+  },
+  "raw_launch_correction": {
+    "first_exit": 1,
+    "error": "Cluster deploy mode is not compatible with master local",
+    "fix": "Explicit --deploy-mode client",
+    "final_exit": 0,
+    "failed_log": "artifacts/b10/stream-20261208/raw-parity.log",
+    "successful_log": "artifacts/b10/stream-20261208/raw-parity-r2.log"
+  },
+  "limitations": [
+    "Private loopback Kafka and Spark local[2] source-clock replay, not shared broker/YARN/continuous operational deployment",
+    "No real warm-up, approved same-slot thresholds or formal alerts",
+    "Peer-account and scientific/consumer acceptance pending"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B03 selected Event-region assignment (draft)",
+  "type": "object",
+  "properties": {
+    "event_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observation_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "geo_record_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region_kind": {
+      "enum": [
+        "country",
+        "cell"
+      ]
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region_key": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "event_key",
+    "event_id",
+    "observation_id",
+    "geo_record_id",
+    "region_kind",
+    "region_id",
+    "region_key"
+  ],
+  "additionalProperties": false
+}

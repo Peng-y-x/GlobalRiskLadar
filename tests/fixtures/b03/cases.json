@@ -1,0 +1,220 @@
+{
+  "data_mode": "fixture",
+  "basis": "Synthetic modifications of the first B01 raw Event fixture; raw original fixtures remain intact",
+  "official_reference_urls": [
+    "https://pypi.org/project/h3/4.5.1/",
+    "https://h3geo.org/docs/api/indexing/"
+  ],
+  "cases": [
+    {
+      "name": "official_SF",
+      "fields": {
+        "ActionGeo_CountryCode": "US",
+        "ActionGeo_Type": "3",
+        "ActionGeo_Lat": "37.769377",
+        "ActionGeo_Long": "-122.388903"
+      },
+      "expected": {
+        "country_code": "US",
+        "geo_status": "cell_eligible",
+        "h3_cell": "8428309ffffffff"
+      },
+      "cell_expected": true,
+      "event_id": "9001"
+    },
+    {
+      "name": "country_centroid",
+      "fields": {
+        "ActionGeo_Type": "1"
+      },
+      "expected": {
+        "country_code": "GB",
+        "geo_status": "country_only",
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9002"
+    },
+    {
+      "name": "US_state_centroid",
+      "fields": {
+        "ActionGeo_Type": "2",
+        "ActionGeo_CountryCode": "US"
+      },
+      "expected": {
+        "country_code": "US",
+        "geo_status": "country_only",
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9003"
+    },
+    {
+      "name": "world_state_centroid",
+      "fields": {
+        "ActionGeo_Type": "5",
+        "ActionGeo_CountryCode": "IS"
+      },
+      "expected": {
+        "country_code": "IL",
+        "geo_status": "country_only",
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9004"
+    },
+    {
+      "name": "zero_coordinates",
+      "fields": {
+        "ActionGeo_Lat": "0",
+        "ActionGeo_Long": "0"
+      },
+      "expected": {
+        "geo_status": "cell_eligible",
+        "latitude": 0.0,
+        "longitude": 0.0
+      },
+      "cell_expected": true,
+      "event_id": "9005"
+    },
+    {
+      "name": "north_pole",
+      "fields": {
+        "ActionGeo_Lat": "90",
+        "ActionGeo_Long": "30"
+      },
+      "expected": {
+        "geo_status": "cell_eligible",
+        "latitude": 90.0,
+        "longitude": 0.0
+      },
+      "cell_expected": true,
+      "event_id": "9006"
+    },
+    {
+      "name": "south_pole",
+      "fields": {
+        "ActionGeo_Lat": "-90",
+        "ActionGeo_Long": "-60"
+      },
+      "expected": {
+        "geo_status": "cell_eligible",
+        "latitude": -90.0,
+        "longitude": 0.0
+      },
+      "cell_expected": true,
+      "event_id": "9007"
+    },
+    {
+      "name": "antimeridian",
+      "fields": {
+        "ActionGeo_Lat": "10",
+        "ActionGeo_Long": "180"
+      },
+      "expected": {
+        "geo_status": "cell_eligible",
+        "longitude": -180.0,
+        "input_longitude": 180.0
+      },
+      "cell_expected": true,
+      "event_id": "9008"
+    },
+    {
+      "name": "missing_feature",
+      "fields": {
+        "ActionGeo_FeatureID": ""
+      },
+      "expected": {
+        "geo_status": "cell_eligible",
+        "feature_id_status": "missing"
+      },
+      "cell_expected": true,
+      "event_id": "9009"
+    },
+    {
+      "name": "invalid_latitude",
+      "fields": {
+        "ActionGeo_Lat": "91"
+      },
+      "expected": {
+        "country_code": "GB",
+        "geo_status": "invalid_coordinates",
+        "coordinate_status": "invalid_coordinates",
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9010"
+    },
+    {
+      "name": "missing_longitude",
+      "fields": {
+        "ActionGeo_Long": ""
+      },
+      "expected": {
+        "country_code": "GB",
+        "geo_status": "country_only",
+        "coordinate_status": "missing_coordinates",
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9011"
+    },
+    {
+      "name": "unknown_country",
+      "fields": {
+        "ActionGeo_CountryCode": "ZZ"
+      },
+      "expected": {
+        "country_code": null,
+        "country_eligible": false,
+        "geo_status": "unknown_country"
+      },
+      "cell_expected": true,
+      "event_id": "9012"
+    },
+    {
+      "name": "retired_source_country",
+      "fields": {
+        "ActionGeo_CountryCode": "NT"
+      },
+      "expected": {
+        "country_code": null,
+        "country_status": "retired_ISO_code",
+        "geo_status": "unknown_country"
+      },
+      "cell_expected": true,
+      "event_id": "9013"
+    },
+    {
+      "name": "nonstandard_country_review",
+      "fields": {
+        "ActionGeo_CountryCode": "KV"
+      },
+      "expected": {
+        "country_code": null,
+        "country_status": "nonstandard_ISO_code_requires_owner_review",
+        "geo_status": "unknown_country"
+      },
+      "cell_expected": true,
+      "event_id": "9014"
+    },
+    {
+      "name": "no_action_location",
+      "fields": {
+        "ActionGeo_Type": "0",
+        "ActionGeo_CountryCode": "",
+        "ActionGeo_Lat": "",
+        "ActionGeo_Long": "",
+        "ActionGeo_FeatureID": ""
+      },
+      "expected": {
+        "country_code": null,
+        "geo_status": "missing_location",
+        "country_eligible": false,
+        "h3_cell": null
+      },
+      "cell_expected": false,
+      "event_id": "9015"
+    }
+  ]
+}

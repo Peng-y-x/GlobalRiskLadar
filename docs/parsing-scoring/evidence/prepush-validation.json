@@ -1,0 +1,33 @@
+{
+  "status": "READY_FOR_REVIEW_BRANCH_AFTER_USER_APPROVAL",
+  "date": "2026-12-12",
+  "branch": "parsing-scoring",
+  "head_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "repository": "Peng-y-x/GlobalRiskLadar",
+  "proposed_files": 250,
+  "tests": 273,
+  "test_seconds": 66.658,
+  "errors": 0,
+  "failures": 0,
+  "native_v2_cycles": 2,
+  "native_v2_rows": 180000,
+  "native_code_sha256": "4bbe009617b88cf309409502fe22c4b12e27e53a729314a512feaf1819130968",
+  "native_v2_evidence": "shared-v2-integration.json",
+  "missing_markdown_links": [],
+  "python_syntax_errors": [],
+  "credential_pattern_matches": [],
+  "files_over_25_mib": [],
+  "excluded_verified": [
+    ".venv/pyvenv.cfg",
+    "artifacts/shared-v2-20261212/integration-evidence.json"
+  ],
+  "staged_files": 0,
+  "commit_created": false,
+  "pushed": false,
+  "merged": false,
+  "limitations": [
+    "Current 2026 calibration/coverage and approved registry are not supplied",
+    "Scientific methodology/GKG theme and peer acceptance remain open",
+    "The reader certificate must be renewed before expiry"
+  ]
+}

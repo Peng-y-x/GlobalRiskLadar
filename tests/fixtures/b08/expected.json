@@ -1,0 +1,23 @@
+{
+  "input_rows": 3220,
+  "score_rows": 8,
+  "numeric_scores": 6,
+  "numeric_thresholds": 4,
+  "reference_crossings": 2,
+  "query_start": "2026-11-28T00:00:00Z",
+  "query_end": "2026-11-29T00:00:00Z",
+  "cutoff": "2026-11-29T00:15:00Z",
+  "scenarios": {
+    "GB": "reference_crossing",
+    "US": "threshold_equality_not_crossing",
+    "FR": "score_50_core_without_threshold",
+    "DE": "missing_P_suppresses_score"
+  },
+  "threshold_valid_days": {
+    "GB": 320,
+    "US": 320,
+    "FR": 0,
+    "DE": 0
+  },
+  "threshold_rank_for_320": 314
+}

@@ -1,0 +1,38 @@
+{
+  "status": "A09_INTEGRATION_ACCESS_DENIED",
+  "account": "hk4469_nyu_edu",
+  "checked_date": "2026-12-08",
+  "command": "hdfs dfs -ls /user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/stream-1796250828/bronze_records/_delta_log",
+  "exit_code": 1,
+  "exact_error": "ls: Permission denied: user=hk4469_nyu_edu, access=EXECUTE, inode=\"/user/yp2933_nyu_edu\":yp2933_nyu_edu:yp2933_nyu_edu:drwx------",
+  "earlier_tmp_error": "ls: cannot access '/tmp/grr-yp2933-hk4469-gPJry5': No such file or directory",
+  "evidence": "Observed authenticated SSH terminal output; separate check after receipt download",
+  "needed": "Person 1 provides a readable A09 stream release with pinned Delta version, coverage and clock metadata",
+  "path_namespace_correction": {
+    "checked_date": "2026-12-08",
+    "account": "hk4469_nyu_edu",
+    "evidence": "Authenticated Dataproc SSH output",
+    "requested_path": "/tmp/grr-yp2933-hk4469-gPJry54",
+    "requested_local_result": "No such file or directory",
+    "requested_hdfs_exit": 1,
+    "requested_hdfs_exact_error": "ls: `/tmp/grr-yp2933-hk4469-gPJry54': No such file or directory",
+    "working_hdfs_path": "/tmp/grr-yp2933-hk4469-gPJry5",
+    "working_hdfs_exit": 0,
+    "working_hdfs_children": [
+      "clean",
+      "handoff",
+      "stage"
+    ],
+    "release_manifest": "/tmp/grr-yp2933-hk4469-gPJry5/clean/release.json",
+    "release_id": "gdelt-20261128T2300Z-v1",
+    "delta_version": 0,
+    "bronze_path": "/tmp/grr-yp2933-hk4469-gPJry5/clean/bronze_records",
+    "replay_reference_files": [
+      "example-envelope.json",
+      "expected.json",
+      "manifest.txt"
+    ],
+    "correction": "Earlier missing-folder observation used Linux ls, not hdfs dfs -ls; it did not show the HDFS share was absent",
+    "A09": "The protected /user/yp2933_nyu_edu stream permission denial remains valid. The readable share identifies the original pilot Bronze release; this check does not establish live stream access."
+  }
+}

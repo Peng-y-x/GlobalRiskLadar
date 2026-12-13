@@ -1,0 +1,415 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "grr.risk_scores.v1.proposed",
+  "description": "Region-level risk index and separate threshold eligibility; never a probability. Draft; not a frozen producer/consumer agreement.",
+  "x-status": "draft",
+  "x-primary-key": [
+    "region_kind",
+    "region_id",
+    "window_end",
+    "window_kind",
+    "variant",
+    "vintage",
+    "release_id"
+  ],
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.risk_scores.v1.proposed"
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region_kind": {
+      "type": "string",
+      "enum": [
+        "country",
+        "h3"
+      ]
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geo_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_day": {
+      "type": "string",
+      "format": "date"
+    },
+    "window_kind": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "rolling_24h"
+      ]
+    },
+    "window_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "window_end": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "as_of_cutoff": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "latest_input_available_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "available_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vintage": {
+      "type": "string",
+      "enum": [
+        "as_published",
+        "restated"
+      ]
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "z_components": {
+      "type": "object",
+      "properties": {
+        "V": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "S": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "T": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "P": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "G": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "V",
+        "S",
+        "T",
+        "P",
+        "G"
+      ],
+      "additionalProperties": false
+    },
+    "required_components": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "V",
+          "S",
+          "T",
+          "P",
+          "G"
+        ]
+      }
+    },
+    "u": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "score": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "threshold": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "threshold_valid_days": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "crossing": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "score_status": {
+      "type": "string",
+      "enum": [
+        "eligible",
+        "insufficient_history",
+        "insufficient_support",
+        "missing_component",
+        "zero_variance_new_value",
+        "stale_baseline"
+      ]
+    },
+    "threshold_status": {
+      "type": "string",
+      "enum": [
+        "eligible",
+        "insufficient_history",
+        "not_calibrated",
+        "score_unavailable"
+      ]
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "provisional",
+        "publishable"
+      ]
+    },
+    "event_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "document_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "quality_reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "run_id",
+    "data_mode",
+    "config_sha256",
+    "region_kind",
+    "region_id",
+    "geo_version",
+    "feature_day",
+    "window_kind",
+    "window_start",
+    "window_end",
+    "as_of_cutoff",
+    "latest_input_available_at",
+    "available_at",
+    "variant",
+    "vintage",
+    "model_version",
+    "baseline_version",
+    "z_components",
+    "required_components",
+    "u",
+    "score",
+    "threshold",
+    "threshold_valid_days",
+    "crossing",
+    "score_status",
+    "threshold_status",
+    "publication_status",
+    "event_count",
+    "document_count",
+    "quality_reasons"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "score_status": {
+            "const": "eligible"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score": {
+            "type": "number"
+          },
+          "u": {
+            "type": "number"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "score": {
+            "type": "null"
+          },
+          "u": {
+            "type": "null"
+          },
+          "threshold": {
+            "type": "null"
+          },
+          "crossing": {
+            "type": "null"
+          },
+          "threshold_status": {
+            "const": "score_unavailable"
+          }
+        },
+        "required": [
+          "score",
+          "u"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "threshold_status": {
+            "const": "eligible"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score_status": {
+            "const": "eligible"
+          },
+          "threshold": {
+            "type": "number"
+          },
+          "crossing": {
+            "type": "boolean"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "threshold": {
+            "type": "null"
+          },
+          "crossing": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "data_mode": {
+            "const": "fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "publication_status": {
+            "const": "fixture"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": "grr.spark_scoring.v1.b09.proposed",
+  "status": "draft_not_frozen",
+  "spark_verified_runtime": "3.5.3",
+  "python_verified_runtime": "3.11.14",
+  "daily_policy_sha256": "16829b915f2d1714cc97abf305c96cfbe2621838ede443153cd4eaf9281e7f30",
+  "baseline_policy_sha256": "1e06cfa29336c4029eb98f6e66f6a5a956abf2d05ae173820c72f4603999e2d9",
+  "risk_policy_sha256": "95757e3b9e94439cb60e81ea24183f9678201558fffb71dc93b409e418633c0a",
+  "implementation": {
+    "transform_module": "src/grr/transform/spark_scoring.py",
+    "python_UDFs": false,
+    "driver_collection_in_production": false,
+    "day_clock": "UTC source availability day",
+    "geography": "version-keyed B03 ActionGeo dimension; no centroid H3 inference",
+    "history_versions": "calendar range self-joins with latest historical version known by each target cutoff",
+    "reference_IDs": "preserved on frozen aggregate fixtures; native daily source IDs are separately versioned",
+    "reference_comparison": "exact logical region/day/component/model keys, support, reasons, nulls; 1e-9 absolute/relative floats"
+  },
+  "storage": {
+    "format": "parquet",
+    "delta_version": null,
+    "partition_by": [
+      "feature_day"
+    ],
+    "private_parent_mode": "700",
+    "release_gate": "parity candidate then separate Spark consumer; root _SUCCESS contains final manifest SHA256",
+    "existing_release_overwrite": false
+  },
+  "review": {
+    "methodology": "pending_P02",
+    "geography": "pending_Person_3",
+    "GKG": "pending_actual_theme_freeze_and_calibration",
+    "peer_account_consumption": "pending",
+    "alerts_enabled": false
+  }
+}

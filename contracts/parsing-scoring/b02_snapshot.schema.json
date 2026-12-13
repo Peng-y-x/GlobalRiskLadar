@@ -1,0 +1,775 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B02 bounded as-of snapshot (draft)",
+  "x-status": "draft_not_frozen",
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_version_key": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "replay_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_references": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "release_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_pointer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "release_id",
+              "run_id",
+              "raw_pointer"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "typed_record": {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "feed",
+            "record_id",
+            "file_id",
+            "event_id",
+            "payload_sha256",
+            "config_sha256",
+            "data_mode",
+            "input_release_id",
+            "parser_version",
+            "available_at"
+          ],
+          "properties": {
+            "feed": {
+              "enum": [
+                "events",
+                "mentions"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "observation_id",
+        "source_version_key",
+        "event_key",
+        "event_id",
+        "available_at",
+        "record_id",
+        "replay_count",
+        "source_references",
+        "typed_record"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "first_available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "observation_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "goldstein": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -10,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quad_class": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_occurrence_day": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "event_key",
+        "event_id",
+        "observation_id",
+        "record_id",
+        "available_at",
+        "first_available_at",
+        "observation_ids",
+        "goldstein",
+        "quad_class",
+        "event_occurrence_day"
+      ],
+      "additionalProperties": false
+    },
+    "mention": {
+      "type": "object",
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "mention_time": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "join_status": {
+          "enum": [
+            "matched",
+            "orphan"
+          ]
+        },
+        "join_reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_observation_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "observation_id",
+        "record_id",
+        "event_key",
+        "event_id",
+        "available_at",
+        "mention_time",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "join_status",
+        "join_reason",
+        "event_observation_id"
+      ],
+      "additionalProperties": false
+    },
+    "document": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "event_document": {
+      "type": "object",
+      "properties": {
+        "event_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "event_key",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "region_document": {
+      "type": "object",
+      "properties": {
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_collection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tone": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -100,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "record_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "mention_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "event_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tone_conflict": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "region_kind",
+        "region_id",
+        "document_id",
+        "source_collection",
+        "source_document_id",
+        "tone",
+        "available_at",
+        "record_id",
+        "observation_id",
+        "mention_observation_ids",
+        "event_keys",
+        "tone_conflict"
+      ],
+      "additionalProperties": false
+    },
+    "source_counts": {
+      "type": "object",
+      "properties": {
+        "input_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "after_cutoff_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eligible_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "replay_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_source_versions": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "input_rows",
+        "after_cutoff_rows",
+        "eligible_rows",
+        "replay_rows",
+        "unique_source_versions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "context": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "grr.as_of.v1.b02.proposed"
+        },
+        "policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "config_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay",
+            null
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "policy_sha256",
+        "start",
+        "end",
+        "cutoff",
+        "config_sha256",
+        "data_mode"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "event_observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      }
+    },
+    "mention_observations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/observation"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mention"
+      }
+    },
+    "orphans": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mention"
+      }
+    },
+    "event_documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event_document"
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/document"
+      }
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "events": {
+          "$ref": "#/$defs/source_counts"
+        },
+        "mentions": {
+          "$ref": "#/$defs/source_counts"
+        },
+        "selected_events": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "window_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "orphan_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distinct_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "orphan_reasons": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "events",
+        "mentions",
+        "selected_events",
+        "window_mentions",
+        "matched_mentions",
+        "orphan_mentions",
+        "event_documents",
+        "distinct_documents",
+        "orphan_reasons"
+      ],
+      "additionalProperties": false
+    },
+    "overlapping_diagnostics": {
+      "type": "object",
+      "properties": {
+        "event_keys_with_multiple_observations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_keys_with_revisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "same_time_event_conflicts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_document_tone_conflicts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "document_tone_conflicts": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "event_keys_with_multiple_observations",
+        "event_keys_with_revisions",
+        "same_time_event_conflicts",
+        "event_document_tone_conflicts",
+        "document_tone_conflicts"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "context",
+    "snapshot_id",
+    "event_observations",
+    "mention_observations",
+    "events",
+    "mentions",
+    "orphans",
+    "event_documents",
+    "documents",
+    "counts",
+    "overlapping_diagnostics"
+  ],
+  "additionalProperties": false
+}

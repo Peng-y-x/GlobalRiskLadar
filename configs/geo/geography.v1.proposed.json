@@ -1,0 +1,33 @@
+{
+  "version": "grr.geo.v1.b03.proposed",
+  "status": "draft_not_frozen",
+  "input_methodology_sha256": "52b5ad913c03f5996133b649ff1c71a22ebc1dc736acb2a0ac5eb6bd1f58920b",
+  "country_crosswalk_version": "grr.country.geonames.20261207.v1.proposed",
+  "country_crosswalk_sha256": "f1f4ed5cf055a0b65a2344bc66c78a8566ef5f3ebe8c20c7e31d99ee301c6b09",
+  "h3_resolution": 4,
+  "h3_python_version": "4.5.1",
+  "h3_c_version": "4.5.0",
+  "eligible_action_geo_types": [
+    3,
+    4
+  ],
+  "rules": {
+    "event_location": "ActionGeo_only_no_actor_fallback",
+    "country_mapping": "direct_pinned_FIPS_to_ISO_no_identity_or_alias_fallback",
+    "missing_feature_id": "diagnostic_only_for_valid_local_coordinates",
+    "broad_centroids": "country_only_no_H3",
+    "unknown_country": "retain; allow_independent_valid_local_H3",
+    "zero_coordinates": "valid",
+    "out_of_range": "invalid_no_wrapping_or_clamping",
+    "antimeridian": "+180_normalizes_to_-180",
+    "pole_longitude": "zero_at_exact_poles",
+    "h3_call_order": "latitude_longitude_degrees",
+    "geojson_order": "longitude_latitude",
+    "country_assignment": "mapped_country_and_ActionGeo_type_1_to_5"
+  },
+  "person3_review": {
+    "resolution_agreement": "pending",
+    "shared_reference_sites": "pending",
+    "explicit_country_exceptions": "none_approved"
+  }
+}

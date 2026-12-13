@@ -1,0 +1,359 @@
+{
+  "status": "B10_REFERENCE_A09_AND_ISOLATED_KAFKA_CDF_VERIFIED",
+  "checked_date": "2026-12-08",
+  "branch": "parsing-scoring",
+  "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+  "git_commit_push_or_pr_performed": false,
+  "alerts_enabled": false,
+  "tests": {
+    "previous": 184,
+    "new": 28,
+    "total_passed": 212,
+    "local_seconds": 45.985,
+    "local_log": "artifacts/b10/checks-20261208/local-tests.log",
+    "nyu_passed": 28,
+    "nyu_seconds": 0.985,
+    "nyu_exit": 0
+  },
+  "installed_files_sha256": {
+    "src/grr/transform/intraday.py": "1889a778fffe41532678427fc8fa085e47304ed1b53cce33648d6c96773d314c",
+    "src/grr/transform/intraday_store.py": "9dd6ff87a9a4c4fc586c3970100c0e81d7b3244d1f4e7b57ae692b31011260dc",
+    "scripts/intraday_batch.py": "18a9b1026465eb6974318327eb6c7169e1e6ba7b7ecd0533f8e8a078706500be",
+    "scripts/check_intraday.py": "699a37b604c2cc748fabb5f4ab1fff7539bf6b26046c7169c2cd87d2837571d8",
+    "tests/test_intraday.py": "cb0bd6b9cd6d41d95667bdfd439bf1f702bb4adf5fd494dc4cd2f2af6f622955",
+    "configs/model/intraday.v1.proposed.json": "c094c3be661b857a2ab63dca9270506424d47ad1725b036ce115f802c6c4bc9c",
+    "configs/model/intraday.v1.proposed.sha256": "170ddc482097a7c4c28d64e0caa4bdfe0e64b763b0008000b88d0389dbd01f6b",
+    "contracts/parsing-scoring/b10_intraday.schema.json": "eff4062a94fe66252ed3528d9a2f9006ef3a95156cdd87c6a7d22028416e3ddc",
+    "docs/parsing-scoring/B10_INTRADAY.md": "7f6bdeb8c2f336f50dcad01baf86b7265829db050fe75f3645e4932bd7544ff6",
+    "docs/parsing-scoring/B10_DATAPROC_READBACK.json": "54165d360ce1b2433b73c2575518e336adf01cba2ca1956ae6fa7a80224b855c",
+    "docs/parsing-scoring/B10_DATAPROC_RUNTIME.json": "53244e1488e1721b03a214e296467465979290706d82c137d48d845206fab306",
+    "docs/parsing-scoring/B10_A09_ACCESS.json": "b9fecb1f3c8fe7db7d53357bde82f85d9232b2c7f780a12a13ef5b352e07a05c",
+    "docs/parsing-scoring/CHECKLIST.md": "e4ea0e4bcf8c3f04c8c1d784a2d5ff4463690130371885b3f593828a27da4bc7",
+    "START_HERE.md": "d48152b1ad295d2afa0393e9468f5e7676a5933e5ce7f7563721ac0791d93051",
+    "scripts/check_a09_intraday.py": "afddb6518c8291ba4db04d39dc78c8bb9faf00a0f07a727ec443e435af6bc217"
+  },
+  "release": "artifacts/b10/pilot-20261208",
+  "release_manifest_sha256": "a3737a7319700c60316b9a30588c825b2bc1a5a1f26dc3b96880637cc38b98bb",
+  "local_readback": {
+    "status": "B10_LOCAL_RELEASE_READBACK_OK",
+    "manifest_sha256": "a3737a7319700c60316b9a30588c825b2bc1a5a1f26dc3b96880637cc38b98bb",
+    "files_checked": 183,
+    "checkpoint_recomputations": {
+      "real_batch": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "8fa96fa9b5d0509c9d569f665d90827238c02ef579bc4e1443cf64ab999faa68",
+        "batches": 1,
+        "features": 159,
+        "scores": 159,
+        "numeric_scores": 0
+      },
+      "real_replay": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "33e0fe8848e5aa109521e6651fd877d6722cb4caa91fdb3fae612210a2037e10",
+        "batches": 2,
+        "features": 159,
+        "scores": 159,
+        "numeric_scores": 0
+      },
+      "fixture_batch": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "ee066f7169790a2c14eebd3f0af7a403844d8ab2734e4feb38fb5b0463b0172a",
+        "batches": 1,
+        "features": 3,
+        "scores": 3,
+        "numeric_scores": 2
+      },
+      "fixture_replay": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "67298b588a2785a31e6fafb41970badda3e6e411f60c363ca43adb31fef57b2b",
+        "batches": 2,
+        "features": 3,
+        "scores": 3,
+        "numeric_scores": 2
+      }
+    },
+    "real_scores": 159,
+    "real_numeric_scores": 0,
+    "fixture_scores": 3,
+    "fixture_numeric_scores": 2,
+    "alerts_enabled": false
+  },
+  "nyu_runtime": {
+    "account": "hk4469_nyu_edu",
+    "python": "3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:09:32) [GCC 14.3.0]",
+    "checked_at_utc": "2026-12-08T16:38:27.300385+00:00",
+    "work": "/home/hk4469_nyu_edu/grr-b10-readback.SMs1owwl",
+    "readback_exit": 0,
+    "tests_exit": 0,
+    "tests_passed": 28,
+    "spark_or_kafka_job": false,
+    "scope": "bounded local-file adapter readback and unit tests on NYU",
+    "packages": {
+      "h3": "4.5.1",
+      "jsonschema": "4.19.1",
+      "attrs": "26.1.0",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1"
+    },
+    "upload_sha256": "3984bc07001ea8847436359970749f1afa478867821312792b4e3910bd8763bc"
+  },
+  "nyu_readback": {
+    "alerts_enabled": false,
+    "checkpoint_recomputations": {
+      "fixture_batch": {
+        "batches": 1,
+        "features": 3,
+        "last_commit_id": "ee066f7169790a2c14eebd3f0af7a403844d8ab2734e4feb38fb5b0463b0172a",
+        "numeric_scores": 2,
+        "scores": 3,
+        "status": "B10_CHECKPOINT_READBACK_OK"
+      },
+      "fixture_replay": {
+        "batches": 2,
+        "features": 3,
+        "last_commit_id": "67298b588a2785a31e6fafb41970badda3e6e411f60c363ca43adb31fef57b2b",
+        "numeric_scores": 2,
+        "scores": 3,
+        "status": "B10_CHECKPOINT_READBACK_OK"
+      },
+      "real_batch": {
+        "batches": 1,
+        "features": 159,
+        "last_commit_id": "8fa96fa9b5d0509c9d569f665d90827238c02ef579bc4e1443cf64ab999faa68",
+        "numeric_scores": 0,
+        "scores": 159,
+        "status": "B10_CHECKPOINT_READBACK_OK"
+      },
+      "real_replay": {
+        "batches": 2,
+        "features": 159,
+        "last_commit_id": "33e0fe8848e5aa109521e6651fd877d6722cb4caa91fdb3fae612210a2037e10",
+        "numeric_scores": 0,
+        "scores": 159,
+        "status": "B10_CHECKPOINT_READBACK_OK"
+      }
+    },
+    "files_checked": 183,
+    "fixture_numeric_scores": 2,
+    "fixture_scores": 3,
+    "manifest_sha256": "a3737a7319700c60316b9a30588c825b2bc1a5a1f26dc3b96880637cc38b98bb",
+    "real_numeric_scores": 0,
+    "real_scores": 159,
+    "status": "B10_LOCAL_RELEASE_READBACK_OK"
+  },
+  "nyu_spark_or_kafka_job": false,
+  "download_sha256": "8a845c62631bf82f119fbc487fd869c352f637816ffc1bc67b750102e6a95898",
+  "prior_release_manifests_unchanged": {
+    "artifacts\\b02\\fixture-20261207\\run_manifest.json": "9ee6d84f0e90bc681d4313e93f9feb891d636c9d4fb3275d947c3a59b4a76e59",
+    "artifacts\\b02\\pilot-20261207\\run_manifest.json": "70cc85c8b374b2e983c06590c70f4bf34f4be0dcfbdbc0674c8e55f4c178d558",
+    "artifacts\\b03\\fixture-20261207\\run_manifest.json": "0d4361b9a56c035236ffc58ba7752aab22d91b995d456a6a6d9265ec053052f2",
+    "artifacts\\b03\\fixture-b02-20261207\\run_manifest.json": "eea98a474867cdd703cbb53f0118637cb5f1ffdd03f90e5a5a74b21689754f46",
+    "artifacts\\b03\\pilot-20261207\\run_manifest.json": "524864e506e3c942ee640d1f35b7beb26f56a16c8c24ab5172d4f09df1ae03cc",
+    "artifacts\\b05\\fixture-20261207\\run_manifest.json": "7c1dee1f9b527aea55f99b8665052ce119da096a7402bc8cfd2d68fecfa8b62e",
+    "artifacts\\b05\\pilot-20261207-final\\run_manifest.json": "c2cf0efffb58e36d64f9280fd4cb55eb2f6c2ad91635120aba8dd859685295c8",
+    "artifacts\\b06\\handbook-20261207\\run_manifest.json": "e997fc2c7719365d48110b03beef14b8e77dc350c3fcc4803c866c48014df272",
+    "artifacts\\b06\\pilot-20261207-final\\run_manifest.json": "5df0a43a7b29b9865e25177475efa11f54f515230dd6dac7b713e12242bf8aed",
+    "artifacts\\b06\\shared-document-20261207\\run_manifest.json": "4c1dbf81d5faa679cb590faa6cc4078e89fae5dd8e91914a2b6553aa1234e779",
+    "artifacts\\b07\\fixture-20261207\\run_manifest.json": "ee0fb380858eddb53af1ad31d65e98763406a581211f34805168f8fd2695b00c",
+    "artifacts\\b07\\pilot-20261207\\run_manifest.json": "8413bc6787d6d718ee33e5ca933f7d5386b0321167595c2af5a544c0a56a98b4",
+    "artifacts\\b08\\fixture-20261208\\run_manifest.json": "43ef6380f659eda8c25a29816b0de1d494178830722a83d3467d0bd009b6fc18",
+    "artifacts\\b08\\pilot-20261208\\run_manifest.json": "f702f6d84852cf043369ac49f8b073e7470af540234596d5edb35518059e4fb5",
+    "artifacts\\b09\\dataproc-20261208\\release\\release.json": "22ac4229659cf261513423b302fa103c390c1cbb41df9e78a6682661b93573b1",
+    "artifacts\\silver\\grr-silver-20261128T2300Z-private-v1\\release.json": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+    "artifacts\\silver\\grr-silver-b04-fixture-v1\\release.json": "007a0c2ee4ef226f0778d56f4ca122ee44f333f3f497b4c81aa625caaa522bd0",
+    "artifacts\\silver\\grr-silver-20261128T2300Z-private-v1\\inputs\\b02\\run_manifest.json": "70cc85c8b374b2e983c06590c70f4bf34f4be0dcfbdbc0674c8e55f4c178d558",
+    "artifacts\\silver\\grr-silver-20261128T2300Z-private-v1\\inputs\\b03\\run_manifest.json": "524864e506e3c942ee640d1f35b7beb26f56a16c8c24ab5172d4f09df1ae03cc",
+    "artifacts\\silver\\grr-silver-b04-fixture-v1\\inputs\\b02\\run_manifest.json": "941f02f63470035a5b1dfd56f7cad1bced258adafc77f8511c36d128377f998f",
+    "artifacts\\silver\\grr-silver-b04-fixture-v1\\inputs\\b03\\run_manifest.json": "0f5082a5d68b095506be06300635251ab91b66528fe68b99012458f75787eb97",
+    "artifacts\\silver-checks\\fixture-inputs\\b02\\run_manifest.json": "941f02f63470035a5b1dfd56f7cad1bced258adafc77f8511c36d128377f998f",
+    "artifacts\\silver-checks\\fixture-inputs\\b03\\run_manifest.json": "0f5082a5d68b095506be06300635251ab91b66528fe68b99012458f75787eb97"
+  },
+  "samples": "artifacts/b10/review-exports-20261208",
+  "trace_keys": [
+    "score_id",
+    "source_feature_id",
+    "baseline_snapshot_id",
+    "window_end",
+    "utc_slot",
+    "as_of_cutoff"
+  ],
+  "access": {
+    "status": "A09_INTEGRATION_ACCESS_DENIED",
+    "account": "hk4469_nyu_edu",
+    "checked_date": "2026-12-08",
+    "command": "hdfs dfs -ls /user/yp2933_nyu_edu/global-risk-radar/releases/role-a-gPJry5/stream-1796250828/bronze_records/_delta_log",
+    "exit_code": 1,
+    "exact_error": "ls: Permission denied: user=hk4469_nyu_edu, access=EXECUTE, inode=\"/user/yp2933_nyu_edu\":yp2933_nyu_edu:yp2933_nyu_edu:drwx------",
+    "earlier_tmp_error": "ls: cannot access '/tmp/grr-yp2933-hk4469-gPJry5': No such file or directory",
+    "evidence": "Observed authenticated SSH terminal output; separate check after receipt download",
+    "needed": "Person 1 provides a readable A09 stream release with pinned Delta version, coverage and clock metadata",
+    "path_namespace_correction": {
+      "checked_date": "2026-12-08",
+      "account": "hk4469_nyu_edu",
+      "evidence": "Authenticated Dataproc SSH output",
+      "requested_path": "/tmp/grr-yp2933-hk4469-gPJry54",
+      "requested_local_result": "No such file or directory",
+      "requested_hdfs_exit": 1,
+      "requested_hdfs_exact_error": "ls: `/tmp/grr-yp2933-hk4469-gPJry54': No such file or directory",
+      "working_hdfs_path": "/tmp/grr-yp2933-hk4469-gPJry5",
+      "working_hdfs_exit": 0,
+      "working_hdfs_children": [
+        "clean",
+        "handoff",
+        "stage"
+      ],
+      "release_manifest": "/tmp/grr-yp2933-hk4469-gPJry5/clean/release.json",
+      "release_id": "gdelt-20261128T2300Z-v1",
+      "delta_version": 0,
+      "bronze_path": "/tmp/grr-yp2933-hk4469-gPJry5/clean/bronze_records",
+      "replay_reference_files": [
+        "example-envelope.json",
+        "expected.json",
+        "manifest.txt"
+      ],
+      "correction": "Earlier missing-folder observation used Linux ls, not hdfs dfs -ls; it did not show the HDFS share was absent",
+      "A09": "The protected /user/yp2933_nyu_edu stream permission denial remains valid. The readable share identifies the original pilot Bronze release; this check does not establish live stream access."
+    }
+  },
+  "completed": [
+    "Rolling 24-hour reference arithmetic and UTC endpoints",
+    "Prior 90 same-slot windows; minimum 60; sample SD",
+    "Completed-day B07 persistence",
+    "Immutable snapshots with availability and fresh/stale/missing states",
+    "Replay/batch parity, rollover, restart, retry, gaps, conflicting commit and independent readback",
+    "Real partial-coverage nulls and separate synthetic warm-up",
+    "Contracts, stage timings and prepared handoff samples"
+  ],
+  "pending": [
+    "Production Kafka/Spark bridge, distributed state/transactions and cross-team integration acceptance",
+    "P02/geography/GKG methodology freeze and same-slot calibration approval",
+    "Person 4 consumer acceptance; samples prepared but no teammate message sent",
+    "B11 and Git commit/push/PR require next approval"
+  ],
+  "snapshot_clock": "reference replay; no claim of historical publication",
+  "durability": "fsynced local-file hard-link publication; process restart/retry verified, power loss and network-filesystem guarantees unverified",
+  "follow_up_path_check": {
+    "report": "docs/parsing-scoring/B10_HDFS_PATH_CHECK.json",
+    "sha256": "8c90edb8deb6918e7850a5bca4f5e34f08256565d37137bdfd9d152026f661a8",
+    "checked_date": "2026-12-08",
+    "account": "hk4469_nyu_edu",
+    "evidence": "Authenticated Dataproc SSH output",
+    "requested_path": "/tmp/grr-yp2933-hk4469-gPJry54",
+    "requested_local_result": "No such file or directory",
+    "requested_hdfs_exit": 1,
+    "requested_hdfs_exact_error": "ls: `/tmp/grr-yp2933-hk4469-gPJry54': No such file or directory",
+    "working_hdfs_path": "/tmp/grr-yp2933-hk4469-gPJry5",
+    "working_hdfs_exit": 0,
+    "working_hdfs_children": [
+      "clean",
+      "handoff",
+      "stage"
+    ],
+    "release_manifest": "/tmp/grr-yp2933-hk4469-gPJry5/clean/release.json",
+    "release_id": "gdelt-20261128T2300Z-v1",
+    "delta_version": 0,
+    "bronze_path": "/tmp/grr-yp2933-hk4469-gPJry5/clean/bronze_records",
+    "replay_reference_files": [
+      "example-envelope.json",
+      "expected.json",
+      "manifest.txt"
+    ],
+    "correction": "Earlier missing-folder observation used Linux ls, not hdfs dfs -ls; it did not show the HDFS share was absent",
+    "A09": "The protected /user/yp2933_nyu_edu stream permission denial remains valid. The readable share identifies the original pilot Bronze release; this check does not establish live stream access."
+  },
+  "follow_up_a09": {
+    "status": "A09_B01_B10_BOUNDED_INTEGRATION_VERIFIED_LOCAL_AND_NYU",
+    "account": "hk4469_nyu_edu",
+    "source_hdfs": "/tmp/grr-yp2933-hk4469-gPJry5/a09",
+    "versions": {
+      "bronze_records": 1,
+      "deliveries": 0
+    },
+    "source_release_ids": [
+      "20240325-first-5"
+    ],
+    "parser_accepted": 100,
+    "parser_rejected": 0,
+    "bronze_events": 50,
+    "bronze_mentions": 50,
+    "deliveries": 110,
+    "duplicates": 10,
+    "transport_quarantine": 0,
+    "scores": 113,
+    "numeric_scores": 0,
+    "replay_batches": 5,
+    "canonical_batch_exact": true,
+    "committed_retries_exact": true,
+    "nyu_local_parsed_rows_and_scores_exact": true,
+    "nyu_python_exit": 0,
+    "spark_or_kafka_job": false,
+    "source_archive_sha256": "9615912462db0682a7f5a29dd6bb6cd9fbcf75e198fff10c6f7a41d9e1367396",
+    "executed_code_zip_sha256": "c36f0a4f07d504dfce32067bfe1e2e9b0474e5530f0644b293b4a3358c26c35b",
+    "nyu_result_archive_sha256": "9a2b470fd17a3c724b275dc1eec4d8254eca70b8165b5e905c090eb43e158256",
+    "nyu_work": "/home/hk4469_nyu_edu/grr-a09-consumer.2D6myqsj",
+    "full_local_suite": {
+      "passed": 213,
+      "seconds": 39.427,
+      "new_b10_tests": 29
+    },
+    "utf8_regression": {
+      "trigger": "Accented names in actual A09 checkpoint inputs",
+      "cause": "UTF-8 canonical bytes reopened with Windows default encoding",
+      "fix": "Explicit UTF-8 in checkpoint/snapshot and input JSON readers",
+      "observed_before": "Checkpoint content mismatch; UTF-8 digest true versus default-encoding digest false",
+      "preservation": "Original B10 reports saved before follow-up; original immutable release and code archive unchanged"
+    },
+    "installed_readback": {
+      "local-result/batch": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "e3273d3b0a8435e0190d28064ebdc565a9033c718a401a8e5700bc5e5f098245",
+        "batches": 1,
+        "features": 113,
+        "scores": 113,
+        "numeric_scores": 0
+      },
+      "local-result/replay": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "583f1a8f610207ac71ceb396e28b4778b82214d61ca552b4850c04240376b1f0",
+        "batches": 5,
+        "features": 113,
+        "scores": 113,
+        "numeric_scores": 0
+      },
+      "nyu-results/b10-result/batch": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "eab92f1a5d90d816bfacf8de6f9f3cd9830ab517c2db8c5c648e6b89070e5366",
+        "batches": 1,
+        "features": 113,
+        "scores": 113,
+        "numeric_scores": 0
+      },
+      "nyu-results/b10-result/replay": {
+        "status": "B10_CHECKPOINT_READBACK_OK",
+        "last_commit_id": "00d8978a0b89fe5e590c087a8d61dd35a13eed47ec3c651b97ed6fd1e24ea4df",
+        "batches": 5,
+        "features": 113,
+        "scores": 113,
+        "numeric_scores": 0
+      }
+    },
+    "prior_b10_manifest_sha256": "a3737a7319700c60316b9a30588c825b2bc1a5a1f26dc3b96880637cc38b98bb",
+    "code_sha256": {
+      "src/grr/transform/intraday_store.py": "9dd6ff87a9a4c4fc586c3970100c0e81d7b3244d1f4e7b57ae692b31011260dc",
+      "scripts/intraday_batch.py": "18a9b1026465eb6974318327eb6c7169e1e6ba7b7ecd0533f8e8a078706500be",
+      "tests/test_intraday.py": "cb0bd6b9cd6d41d95667bdfd439bf1f702bb4adf5fd494dc4cd2f2af6f622955",
+      "scripts/check_a09_intraday.py": "afddb6518c8291ba4db04d39dc78c8bb9faf00a0f07a727ec443e435af6bc217"
+    },
+    "artifacts": "artifacts/b10/a09-20261208",
+    "limitations": [
+      "Read-only frozen A09 drill; live Kafka/private checkpoint not restarted",
+      "Replay grouped by original provider slots; offsets audited independently; example send timestamps are illustrative",
+      "Only sampled source rows; complete_claim_allowed=false; no eligible daily/same-slot warm-up or calibrated threshold",
+      "No baseline snapshots supplied; baseline_status=missing; all scoring remains provisional",
+      "Distributed live bridge and cross-team acceptance remain pending"
+    ],
+    "alerts_enabled": false,
+    "git_commit_push_pr_performed": false
+  },
+  "streaming_followup": "B10_STREAM_ACCEPTANCE.json"
+}

@@ -1,0 +1,24 @@
+{
+  "version": "grr.as_of.v1.b02.proposed",
+  "status": "draft_not_frozen",
+  "cutoff": "available_at <= cutoff",
+  "window": "start <= selected_available_at < end",
+  "event_selection": "latest eligible available_at, greatest record_id, greatest observation_id",
+  "event_window_order": "select as of cutoff before window filtering",
+  "join": "event_id; selected event in window; same UTC availability day",
+  "document_identity": "source_collection plus exact source_document_id; no URL normalization",
+  "tone_selection": "latest eligible matched mention; same stable tie-break; null does not fall back",
+  "severity_grain": "one document per event/window",
+  "tone_grain": "one document per region/window; resolve after restricting to region events",
+  "future_event_diagnostics": "no lookahead; no_eligible_event_at_cutoff",
+  "source_version_key": [
+    "record_id",
+    "input_release_id",
+    "parser_version"
+  ],
+  "operational_replay_fields": [
+    "release_id",
+    "run_id",
+    "raw_pointer"
+  ]
+}

@@ -1,0 +1,10 @@
+# Isolated Windows Python 3.12 project and validation environment.
+-r requirements-silver.txt
+-r requirements-geo.txt
+jsonschema==4.19.1
+attrs==25.3.0
+jsonschema-specifications==2023.7.1
+referencing==0.30.2
+rpds-py==0.10.6
+rfc3339-validator==0.1.4
+six==1.17.0

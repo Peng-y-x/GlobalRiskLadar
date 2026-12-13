@@ -1,0 +1,1256 @@
+{
+  "active_process": null,
+  "alerts_enabled": false,
+  "certificate_expires_utc": "2026-12-13T19:02:35+00:00",
+  "code_archive_sha256": "4bbe009617b88cf309409502fe22c4b12e27e53a729314a512feaf1819130968",
+  "cycles": [
+    {
+      "consumer_application_id": "local-1797102912733",
+      "index": 1,
+      "offsets": [
+        {
+          "count": 16509,
+          "first": 0,
+          "last": 16508,
+          "partition": 5,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15966,
+          "first": 0,
+          "last": 15965,
+          "partition": 1,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15992,
+          "first": 0,
+          "last": 15991,
+          "partition": 0,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15885,
+          "first": 0,
+          "last": 15884,
+          "partition": 7,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15575,
+          "first": 0,
+          "last": 15574,
+          "partition": 6,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15236,
+          "first": 0,
+          "last": 15235,
+          "partition": 2,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6419,
+          "first": 0,
+          "last": 6418,
+          "partition": 4,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6352,
+          "first": 0,
+          "last": 6351,
+          "partition": 1,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 15819,
+          "first": 0,
+          "last": 15818,
+          "partition": 4,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15809,
+          "first": 0,
+          "last": 15808,
+          "partition": 3,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6320,
+          "first": 0,
+          "last": 6319,
+          "partition": 5,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6312,
+          "first": 0,
+          "last": 6311,
+          "partition": 0,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6211,
+          "first": 0,
+          "last": 6210,
+          "partition": 6,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6193,
+          "first": 0,
+          "last": 6192,
+          "partition": 7,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6169,
+          "first": 0,
+          "last": 6168,
+          "partition": 2,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6184,
+          "first": 0,
+          "last": 6183,
+          "partition": 3,
+          "topic": "grr-v2-live-events"
+        }
+      ],
+      "report": "cycle-0001-consumer.json",
+      "source_rows": 176951
+    },
+    {
+      "consumer_application_id": "local-1797103668033",
+      "index": 2,
+      "offsets": [
+        {
+          "count": 16831,
+          "first": 0,
+          "last": 16830,
+          "partition": 5,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16240,
+          "first": 0,
+          "last": 16239,
+          "partition": 1,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16324,
+          "first": 0,
+          "last": 16323,
+          "partition": 0,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16181,
+          "first": 0,
+          "last": 16180,
+          "partition": 7,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15870,
+          "first": 0,
+          "last": 15869,
+          "partition": 6,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15499,
+          "first": 0,
+          "last": 15498,
+          "partition": 2,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6495,
+          "first": 0,
+          "last": 6494,
+          "partition": 4,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6442,
+          "first": 0,
+          "last": 6441,
+          "partition": 1,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 16143,
+          "first": 0,
+          "last": 16142,
+          "partition": 4,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16102,
+          "first": 0,
+          "last": 16101,
+          "partition": 3,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6397,
+          "first": 0,
+          "last": 6396,
+          "partition": 5,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6400,
+          "first": 0,
+          "last": 6399,
+          "partition": 0,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6293,
+          "first": 0,
+          "last": 6292,
+          "partition": 6,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6275,
+          "first": 0,
+          "last": 6274,
+          "partition": 7,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6250,
+          "first": 0,
+          "last": 6249,
+          "partition": 2,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6258,
+          "first": 0,
+          "last": 6257,
+          "partition": 3,
+          "topic": "grr-v2-live-events"
+        }
+      ],
+      "report": "cycle-0002-consumer.json",
+      "source_rows": 180000
+    }
+  ],
+  "health_checks": [
+    {
+      "alerts_enabled": false,
+      "blockers": [
+        "verified complete live coverage is missing",
+        "live baseline snapshot registry is missing",
+        "calibration has not passed independent readiness validation"
+      ],
+      "certificate_hours_remaining": 23.53,
+      "feed_fresh": true,
+      "freshness_tolerance_minutes": 45,
+      "observed_at_utc": "2026-12-12T19:31:00.546233+00:00",
+      "partition_inventory": [
+        {
+          "available_utc": "2026-12-12T19:30:00+00:00",
+          "end_offset_exclusive": 50810,
+          "partitions": [
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6400,
+              "partition": 0,
+              "sent_utc": "2026-12-12T19:20:36.532015+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6442,
+              "partition": 1,
+              "sent_utc": "2026-12-12T19:20:36.572699+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6250,
+              "partition": 2,
+              "sent_utc": "2026-12-12T19:20:36.578593+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6258,
+              "partition": 3,
+              "sent_utc": "2026-12-12T19:20:36.569755+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6495,
+              "partition": 4,
+              "sent_utc": "2026-12-12T19:20:36.549953+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6397,
+              "partition": 5,
+              "sent_utc": "2026-12-12T19:20:36.581536+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6293,
+              "partition": 6,
+              "sent_utc": "2026-12-12T19:20:36.575642+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6275,
+              "partition": 7,
+              "sent_utc": "2026-12-12T19:20:36.590379+00:00"
+            }
+          ],
+          "sent_utc": "2026-12-12T19:20:36.590379+00:00",
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "available_utc": "2026-12-12T19:30:00+00:00",
+          "end_offset_exclusive": 129190,
+          "partitions": [
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16324,
+              "partition": 0,
+              "sent_utc": "2026-12-12T19:20:44.531181+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16240,
+              "partition": 1,
+              "sent_utc": "2026-12-12T19:20:44.558505+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15499,
+              "partition": 2,
+              "sent_utc": "2026-12-12T19:20:44.571203+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16102,
+              "partition": 3,
+              "sent_utc": "2026-12-12T19:20:44.555542+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16143,
+              "partition": 4,
+              "sent_utc": "2026-12-12T19:20:44.543758+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16831,
+              "partition": 5,
+              "sent_utc": "2026-12-12T19:20:44.567972+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15870,
+              "partition": 6,
+              "sent_utc": "2026-12-12T19:20:44.561455+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:30:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16181,
+              "partition": 7,
+              "sent_utc": "2026-12-12T19:20:44.583890+00:00"
+            }
+          ],
+          "sent_utc": "2026-12-12T19:20:44.583890+00:00",
+          "topic": "grr-v2-live-mentions"
+        }
+      ],
+      "publication": "ON_HOLD",
+      "source_check_scope": "latest retained message in each of eight partitions per topic; does not prove continuous source coverage",
+      "status": "LIVE_INPUTS_BLOCKED",
+      "topics": [
+        {
+          "available_utc": "2026-12-12T19:30:00+00:00",
+          "end_offset_exclusive": 50810,
+          "provider_age_minutes": 1.01,
+          "send_age_minutes": 10.4,
+          "sent_utc": "2026-12-12T19:20:36.590379+00:00",
+          "tail_fresh": true,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "available_utc": "2026-12-12T19:30:00+00:00",
+          "end_offset_exclusive": 129190,
+          "provider_age_minutes": 1.01,
+          "send_age_minutes": 10.27,
+          "sent_utc": "2026-12-12T19:20:44.583890+00:00",
+          "tail_fresh": true,
+          "topic": "grr-v2-live-mentions"
+        }
+      ],
+      "transport": "shared-v2"
+    },
+    {
+      "alerts_enabled": false,
+      "blockers": [
+        "verified complete live coverage is missing",
+        "live baseline snapshot registry is missing",
+        "calibration has not passed independent readiness validation"
+      ],
+      "certificate_hours_remaining": 23.78,
+      "feed_fresh": true,
+      "freshness_tolerance_minutes": 45,
+      "observed_at_utc": "2026-12-12T19:15:55.843985+00:00",
+      "partition_inventory": [
+        {
+          "available_utc": "2026-12-12T19:15:00+00:00",
+          "end_offset_exclusive": 50160,
+          "partitions": [
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6312,
+              "partition": 0,
+              "sent_utc": "2026-12-12T19:05:32.810643+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6352,
+              "partition": 1,
+              "sent_utc": "2026-12-12T19:05:32.804713+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6169,
+              "partition": 2,
+              "sent_utc": "2026-12-12T19:05:32.748522+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6184,
+              "partition": 3,
+              "sent_utc": "2026-12-12T19:05:32.816524+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6419,
+              "partition": 4,
+              "sent_utc": "2026-12-12T19:05:32.775233+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6320,
+              "partition": 5,
+              "sent_utc": "2026-12-12T19:05:32.813581+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6211,
+              "partition": 6,
+              "sent_utc": "2026-12-12T19:05:32.801753+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 6193,
+              "partition": 7,
+              "sent_utc": "2026-12-12T19:05:32.769334+00:00"
+            }
+          ],
+          "sent_utc": "2026-12-12T19:05:32.816524+00:00",
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "available_utc": "2026-12-12T19:15:00+00:00",
+          "end_offset_exclusive": 126791,
+          "partitions": [
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15992,
+              "partition": 0,
+              "sent_utc": "2026-12-12T19:05:30.365741+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15966,
+              "partition": 1,
+              "sent_utc": "2026-12-12T19:05:30.342010+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15236,
+              "partition": 2,
+              "sent_utc": "2026-12-12T19:05:30.295471+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15809,
+              "partition": 3,
+              "sent_utc": "2026-12-12T19:05:30.374882+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15819,
+              "partition": 4,
+              "sent_utc": "2026-12-12T19:05:30.276896+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 16509,
+              "partition": 5,
+              "sent_utc": "2026-12-12T19:05:30.371927+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15575,
+              "partition": 6,
+              "sent_utc": "2026-12-12T19:05:30.321995+00:00"
+            },
+            {
+              "available_utc": "2026-12-12T19:15:00+00:00",
+              "begin_offset": 0,
+              "end_offset_exclusive": 15885,
+              "partition": 7,
+              "sent_utc": "2026-12-12T19:05:30.253301+00:00"
+            }
+          ],
+          "sent_utc": "2026-12-12T19:05:30.374882+00:00",
+          "topic": "grr-v2-live-mentions"
+        }
+      ],
+      "publication": "ON_HOLD",
+      "source_check_scope": "latest retained message in each of eight partitions per topic; does not prove continuous source coverage",
+      "status": "LIVE_INPUTS_BLOCKED",
+      "topics": [
+        {
+          "available_utc": "2026-12-12T19:15:00+00:00",
+          "end_offset_exclusive": 50160,
+          "provider_age_minutes": 0.93,
+          "send_age_minutes": 10.38,
+          "sent_utc": "2026-12-12T19:05:32.816524+00:00",
+          "tail_fresh": true,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "available_utc": "2026-12-12T19:15:00+00:00",
+          "end_offset_exclusive": 126791,
+          "provider_age_minutes": 0.93,
+          "send_age_minutes": 10.42,
+          "sent_utc": "2026-12-12T19:05:30.374882+00:00",
+          "tail_fresh": true,
+          "topic": "grr-v2-live-mentions"
+        }
+      ],
+      "transport": "shared-v2"
+    }
+  ],
+  "independent_consumers": [
+    {
+      "alerts_enabled": false,
+      "application_id": "local-1797102912733",
+      "committed_ingest_batches": 1,
+      "committed_parser_batches": 1,
+      "deliveries": 176951,
+      "feed_counts": [
+        {
+          "count": 50160,
+          "feed": "events"
+        },
+        {
+          "count": 126791,
+          "feed": "mentions"
+        }
+      ],
+      "latest_bronze_version": 1,
+      "latest_source_clock_endpoints": [
+        "2026-12-12T19:00:00Z"
+      ],
+      "latest_state_version": 1,
+      "live_calibration": "No complete live coverage/snapshot registry supplied",
+      "live_numeric_scores": 0,
+      "offsets": [
+        {
+          "count": 16509,
+          "first": 0,
+          "last": 16508,
+          "partition": 5,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15966,
+          "first": 0,
+          "last": 15965,
+          "partition": 1,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15992,
+          "first": 0,
+          "last": 15991,
+          "partition": 0,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15885,
+          "first": 0,
+          "last": 15884,
+          "partition": 7,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15575,
+          "first": 0,
+          "last": 15574,
+          "partition": 6,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15236,
+          "first": 0,
+          "last": 15235,
+          "partition": 2,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6419,
+          "first": 0,
+          "last": 6418,
+          "partition": 4,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6352,
+          "first": 0,
+          "last": 6351,
+          "partition": 1,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 15819,
+          "first": 0,
+          "last": 15818,
+          "partition": 4,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15809,
+          "first": 0,
+          "last": 15808,
+          "partition": 3,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6320,
+          "first": 0,
+          "last": 6319,
+          "partition": 5,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6312,
+          "first": 0,
+          "last": 6311,
+          "partition": 0,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6211,
+          "first": 0,
+          "last": 6210,
+          "partition": 6,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6193,
+          "first": 0,
+          "last": 6192,
+          "partition": 7,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6169,
+          "first": 0,
+          "last": 6168,
+          "partition": 2,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6184,
+          "first": 0,
+          "last": 6183,
+          "partition": 3,
+          "topic": "grr-v2-live-events"
+        }
+      ],
+      "parser_accepted": 176951,
+      "parser_quarantined": 0,
+      "provisional": true,
+      "publication": "ON_HOLD",
+      "root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.v2_5zo2WHcb",
+      "score_status_rows": 2521,
+      "source_payload_sha256": "all_match",
+      "source_rows": 176951,
+      "status": "SHARED_KAFKA_PARSER_INDEPENDENT_CONSUMER_OK",
+      "transport_quarantined": 0,
+      "typed_rows": 176951
+    },
+    {
+      "alerts_enabled": false,
+      "application_id": "local-1797103668033",
+      "committed_ingest_batches": 2,
+      "committed_parser_batches": 2,
+      "deliveries": 180000,
+      "feed_counts": [
+        {
+          "count": 50810,
+          "feed": "events"
+        },
+        {
+          "count": 129190,
+          "feed": "mentions"
+        }
+      ],
+      "latest_bronze_version": 2,
+      "latest_source_clock_endpoints": [
+        "2026-12-12T19:15:00Z"
+      ],
+      "latest_state_version": 2,
+      "live_calibration": "No complete live coverage/snapshot registry supplied",
+      "live_numeric_scores": 0,
+      "offsets": [
+        {
+          "count": 16831,
+          "first": 0,
+          "last": 16830,
+          "partition": 5,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16240,
+          "first": 0,
+          "last": 16239,
+          "partition": 1,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16324,
+          "first": 0,
+          "last": 16323,
+          "partition": 0,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16181,
+          "first": 0,
+          "last": 16180,
+          "partition": 7,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15870,
+          "first": 0,
+          "last": 15869,
+          "partition": 6,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 15499,
+          "first": 0,
+          "last": 15498,
+          "partition": 2,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6495,
+          "first": 0,
+          "last": 6494,
+          "partition": 4,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6442,
+          "first": 0,
+          "last": 6441,
+          "partition": 1,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 16143,
+          "first": 0,
+          "last": 16142,
+          "partition": 4,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 16102,
+          "first": 0,
+          "last": 16101,
+          "partition": 3,
+          "topic": "grr-v2-live-mentions"
+        },
+        {
+          "count": 6397,
+          "first": 0,
+          "last": 6396,
+          "partition": 5,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6400,
+          "first": 0,
+          "last": 6399,
+          "partition": 0,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6293,
+          "first": 0,
+          "last": 6292,
+          "partition": 6,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6275,
+          "first": 0,
+          "last": 6274,
+          "partition": 7,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6250,
+          "first": 0,
+          "last": 6249,
+          "partition": 2,
+          "topic": "grr-v2-live-events"
+        },
+        {
+          "count": 6258,
+          "first": 0,
+          "last": 6257,
+          "partition": 3,
+          "topic": "grr-v2-live-events"
+        }
+      ],
+      "parser_accepted": 180000,
+      "parser_quarantined": 0,
+      "provisional": true,
+      "publication": "ON_HOLD",
+      "root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.v2_5zo2WHcb",
+      "score_status_rows": 5060,
+      "source_payload_sha256": "all_match",
+      "source_rows": 180000,
+      "status": "SHARED_KAFKA_PARSER_INDEPENDENT_CONSUMER_OK",
+      "transport_quarantined": 0,
+      "typed_rows": 180000
+    }
+  ],
+  "legacy_preserved": {
+    "root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.kzutvw2_r3",
+    "status": "FAILED",
+    "verified_cycles": 31
+  },
+  "local_tests": {
+    "errors": 0,
+    "failures": 0,
+    "seconds": 66.658,
+    "tests": 273
+  },
+  "observed_at_utc": "2026-12-12T19:33:38.054959+00:00",
+  "publication": "ON_HOLD",
+  "reader_acceptance": [
+    "TEAM_PROFILE_OK grr-p2 192.168.1.70:43491,192.168.1.70:33849,192.168.1.70:39651 group prefix grr-p2-",
+    "TEAM_SPARK_OK local-1797102164562 {'grr-v2-live-events': 49470, 'grr-v2-live-mentions': 124875}"
+  ],
+  "reader_exit": 0,
+  "root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.v2_5zo2WHcb",
+  "runtime_error": null,
+  "runtime_status": "WAITING_FOR_NEXT_15_MINUTE_POLL",
+  "source_slot_checks": [
+    {
+      "alerts_enabled": false,
+      "all_source_payload_hashes_verified": true,
+      "checked_utc": "2026-12-12T19:20:59.550472+00:00",
+      "consumer_application_id": "local-1797102912733",
+      "matched_releases": [
+        {
+          "canonical_delta_version": 30,
+          "files": [
+            {
+              "content_digest": "89dcbb839d5c8191dcb5df4e1eeafce975f9fca4c2f95fc6fb24100eabe99709",
+              "feed": "mentions",
+              "file_id": "58c7a7ac6ec6121d5795241657d0d1b57d11fe4a3c09bcdd37eec8e9314c8a24",
+              "rows": 1847
+            },
+            {
+              "content_digest": "beec3aad1a2eee0771a3234c7d22f0e87dcc63b5aa6c05f342233aad26ce5731",
+              "feed": "events",
+              "file_id": "666e15658a126631a94fdbf4f2539a7cc617256e010d07b0c0fc0949b19e7d00",
+              "rows": 678
+            }
+          ],
+          "published_utc": "2026-12-12T17:21:42.681980+00:00",
+          "release_id": "live-20261212173000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 31,
+          "files": [
+            {
+              "content_digest": "5d1c6ad28b8031225959ec0df22ee8aa48cc6b56489612cce662fdf3519ce6d3",
+              "feed": "mentions",
+              "file_id": "0cf636a2aa1e2265c95714b6752c6d8dd18e9de29dcadc5e50a9beecc1df661a",
+              "rows": 2168
+            },
+            {
+              "content_digest": "eb015025c2bc3560dab607b2e7be43f4183da89d5f19a6390f2feeda7cba1e1a",
+              "feed": "events",
+              "file_id": "60ebfba10eaf7e893e7098ba709918d77d69302e08506f8d6e5477bd3b92c44b",
+              "rows": 759
+            }
+          ],
+          "published_utc": "2026-12-12T17:36:27.098314+00:00",
+          "release_id": "live-20261212174500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 32,
+          "files": [
+            {
+              "content_digest": "2701e940b34812c7158ef2db8ab00da0028f7987104280976444fc0a2cb883c0",
+              "feed": "mentions",
+              "file_id": "5430336a60b90dbed0fb11d4ba0e6a9e327f53903331d09f61f6a4a25fe878c4",
+              "rows": 1459
+            },
+            {
+              "content_digest": "b921925a0c193d2cd9aba48ad45137f8969f8d92b4280fae702f2ee00995fca2",
+              "feed": "events",
+              "file_id": "e77bf478788ec24138373bfd2f83e4d836682ce5460ead75b3da676497039e62",
+              "rows": 433
+            }
+          ],
+          "published_utc": "2026-12-12T17:51:35.519170+00:00",
+          "release_id": "live-20261212180000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 33,
+          "files": [
+            {
+              "content_digest": "9b8116906bafe15b4b62acac51bb835994512b0b7655814d3d7a3def77265aea",
+              "feed": "events",
+              "file_id": "6ba9a938b4e80f6838b14748560c7b67f6c1a894669ce25f2659a7f90399088d",
+              "rows": 933
+            },
+            {
+              "content_digest": "6381be7fa439b6b6ecaad30b6f5f7003c3a001a60e97bdab0fa54b33e2046baa",
+              "feed": "mentions",
+              "file_id": "cc2b281128c09ffaf6a931082ddc1291b89cceaa12ddf8e7fea763ebd0ea8a31",
+              "rows": 2339
+            }
+          ],
+          "published_utc": "2026-12-12T18:06:49.201264+00:00",
+          "release_id": "live-20261212181500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 34,
+          "files": [
+            {
+              "content_digest": "cf0b4016e01d2d62ce7d4792e16c4a35ba1343b176a6fd04e78d17609cd4febd",
+              "feed": "events",
+              "file_id": "4f5730074d819b29ba2d94143ded20637d337b3d4d6228cbf1c058ae73f87734",
+              "rows": 666
+            },
+            {
+              "content_digest": "f0cbef2efc48ca5b85a54040a4db3344fdf901dfbd976fd9674212bb7ab23715",
+              "feed": "mentions",
+              "file_id": "9768b0ee180098d0a136ba7e77873723272e18e5fd2e6570db8d45ddd1574fb7",
+              "rows": 2094
+            }
+          ],
+          "published_utc": "2026-12-12T18:20:59.674313+00:00",
+          "release_id": "live-20261212183000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 35,
+          "files": [
+            {
+              "content_digest": "4af8cc773350a1f6d8ee2a09d8b4150cd695bd74404785ff5776e7244a1bf6d5",
+              "feed": "events",
+              "file_id": "1f2298597c6708bd306cac912e83ad58ed1e38c7f41471708f1c44119f1e7bde",
+              "rows": 751
+            },
+            {
+              "content_digest": "8948018856361175424840f563cff298289879027d109d2a9c377514520df83c",
+              "feed": "mentions",
+              "file_id": "e320eb13b96334b472dd1f8392071ca3c2bec41b382cd4f373856ef9642c7e58",
+              "rows": 2541
+            }
+          ],
+          "published_utc": "2026-12-12T18:36:22.330679+00:00",
+          "release_id": "live-20261212184500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 36,
+          "files": [
+            {
+              "content_digest": "39fec6760adb2ce1419b1dab4f7ce8314992c08e81689bebadab50481a9f601e",
+              "feed": "mentions",
+              "file_id": "7d66b6812273726c52289985a0ebd61211a67b2ad9aa241543d39fdd25e816c0",
+              "rows": 2659
+            },
+            {
+              "content_digest": "1c2e38b2e8ba28a27350aa3105c0a40c221a00475faf367eb3119052360b57b6",
+              "feed": "events",
+              "file_id": "b5e6f2ac2790dc1e6346d8fc6b7d2e0bd7e99ce1d6cfc25161fd07e8cb402b0e",
+              "rows": 825
+            }
+          ],
+          "published_utc": "2026-12-12T18:51:40.477096+00:00",
+          "release_id": "live-20261212190000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 37,
+          "files": [
+            {
+              "content_digest": "1b7a734840c106379b463a8ce07f0d56cb98d2fde4463422a303170bb95ca3cf",
+              "feed": "mentions",
+              "file_id": "1e4a80cf4e002f1345953ad0eb9e6ea82005539520c582af05556f379d058b4a",
+              "rows": 1916
+            },
+            {
+              "content_digest": "423aab5872798083ff4b2d2beb2d8507f4cca024a9bb4c4a08d29477f6fe3535",
+              "feed": "events",
+              "file_id": "e6bc162021e01a55786f1a58cf394948a91d2d048f2f76f3a379a92c2b536fa3",
+              "rows": 690
+            }
+          ],
+          "published_utc": "2026-12-12T19:07:02.890914+00:00",
+          "release_id": "live-20261212191500",
+          "transport": "shared-v2"
+        }
+      ],
+      "parser_quarantined": 0,
+      "private_bronze_version": 1,
+      "private_root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.v2_5zo2WHcb",
+      "publication": "ON_HOLD",
+      "source_rows": 176951,
+      "status": "V2_RECENT_SOURCE_SLOTS_VERIFIED"
+    },
+    {
+      "alerts_enabled": false,
+      "all_source_payload_hashes_verified": true,
+      "checked_utc": "2026-12-12T19:32:17.318809+00:00",
+      "consumer_application_id": "local-1797103668033",
+      "matched_releases": [
+        {
+          "canonical_delta_version": 31,
+          "files": [
+            {
+              "content_digest": "5d1c6ad28b8031225959ec0df22ee8aa48cc6b56489612cce662fdf3519ce6d3",
+              "feed": "mentions",
+              "file_id": "0cf636a2aa1e2265c95714b6752c6d8dd18e9de29dcadc5e50a9beecc1df661a",
+              "rows": 2168
+            },
+            {
+              "content_digest": "eb015025c2bc3560dab607b2e7be43f4183da89d5f19a6390f2feeda7cba1e1a",
+              "feed": "events",
+              "file_id": "60ebfba10eaf7e893e7098ba709918d77d69302e08506f8d6e5477bd3b92c44b",
+              "rows": 759
+            }
+          ],
+          "published_utc": "2026-12-12T17:36:27.098314+00:00",
+          "release_id": "live-20261212174500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 32,
+          "files": [
+            {
+              "content_digest": "2701e940b34812c7158ef2db8ab00da0028f7987104280976444fc0a2cb883c0",
+              "feed": "mentions",
+              "file_id": "5430336a60b90dbed0fb11d4ba0e6a9e327f53903331d09f61f6a4a25fe878c4",
+              "rows": 1459
+            },
+            {
+              "content_digest": "b921925a0c193d2cd9aba48ad45137f8969f8d92b4280fae702f2ee00995fca2",
+              "feed": "events",
+              "file_id": "e77bf478788ec24138373bfd2f83e4d836682ce5460ead75b3da676497039e62",
+              "rows": 433
+            }
+          ],
+          "published_utc": "2026-12-12T17:51:35.519170+00:00",
+          "release_id": "live-20261212180000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 33,
+          "files": [
+            {
+              "content_digest": "9b8116906bafe15b4b62acac51bb835994512b0b7655814d3d7a3def77265aea",
+              "feed": "events",
+              "file_id": "6ba9a938b4e80f6838b14748560c7b67f6c1a894669ce25f2659a7f90399088d",
+              "rows": 933
+            },
+            {
+              "content_digest": "6381be7fa439b6b6ecaad30b6f5f7003c3a001a60e97bdab0fa54b33e2046baa",
+              "feed": "mentions",
+              "file_id": "cc2b281128c09ffaf6a931082ddc1291b89cceaa12ddf8e7fea763ebd0ea8a31",
+              "rows": 2339
+            }
+          ],
+          "published_utc": "2026-12-12T18:06:49.201264+00:00",
+          "release_id": "live-20261212181500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 34,
+          "files": [
+            {
+              "content_digest": "cf0b4016e01d2d62ce7d4792e16c4a35ba1343b176a6fd04e78d17609cd4febd",
+              "feed": "events",
+              "file_id": "4f5730074d819b29ba2d94143ded20637d337b3d4d6228cbf1c058ae73f87734",
+              "rows": 666
+            },
+            {
+              "content_digest": "f0cbef2efc48ca5b85a54040a4db3344fdf901dfbd976fd9674212bb7ab23715",
+              "feed": "mentions",
+              "file_id": "9768b0ee180098d0a136ba7e77873723272e18e5fd2e6570db8d45ddd1574fb7",
+              "rows": 2094
+            }
+          ],
+          "published_utc": "2026-12-12T18:20:59.674313+00:00",
+          "release_id": "live-20261212183000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 35,
+          "files": [
+            {
+              "content_digest": "4af8cc773350a1f6d8ee2a09d8b4150cd695bd74404785ff5776e7244a1bf6d5",
+              "feed": "events",
+              "file_id": "1f2298597c6708bd306cac912e83ad58ed1e38c7f41471708f1c44119f1e7bde",
+              "rows": 751
+            },
+            {
+              "content_digest": "8948018856361175424840f563cff298289879027d109d2a9c377514520df83c",
+              "feed": "mentions",
+              "file_id": "e320eb13b96334b472dd1f8392071ca3c2bec41b382cd4f373856ef9642c7e58",
+              "rows": 2541
+            }
+          ],
+          "published_utc": "2026-12-12T18:36:22.330679+00:00",
+          "release_id": "live-20261212184500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 36,
+          "files": [
+            {
+              "content_digest": "39fec6760adb2ce1419b1dab4f7ce8314992c08e81689bebadab50481a9f601e",
+              "feed": "mentions",
+              "file_id": "7d66b6812273726c52289985a0ebd61211a67b2ad9aa241543d39fdd25e816c0",
+              "rows": 2659
+            },
+            {
+              "content_digest": "1c2e38b2e8ba28a27350aa3105c0a40c221a00475faf367eb3119052360b57b6",
+              "feed": "events",
+              "file_id": "b5e6f2ac2790dc1e6346d8fc6b7d2e0bd7e99ce1d6cfc25161fd07e8cb402b0e",
+              "rows": 825
+            }
+          ],
+          "published_utc": "2026-12-12T18:51:40.477096+00:00",
+          "release_id": "live-20261212190000",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 37,
+          "files": [
+            {
+              "content_digest": "1b7a734840c106379b463a8ce07f0d56cb98d2fde4463422a303170bb95ca3cf",
+              "feed": "mentions",
+              "file_id": "1e4a80cf4e002f1345953ad0eb9e6ea82005539520c582af05556f379d058b4a",
+              "rows": 1916
+            },
+            {
+              "content_digest": "423aab5872798083ff4b2d2beb2d8507f4cca024a9bb4c4a08d29477f6fe3535",
+              "feed": "events",
+              "file_id": "e6bc162021e01a55786f1a58cf394948a91d2d048f2f76f3a379a92c2b536fa3",
+              "rows": 690
+            }
+          ],
+          "published_utc": "2026-12-12T19:07:02.890914+00:00",
+          "release_id": "live-20261212191500",
+          "transport": "shared-v2"
+        },
+        {
+          "canonical_delta_version": 38,
+          "files": [
+            {
+              "content_digest": "fba981053e703c976a3aa30702ea9ae3ebb407b1a7c8f3c288feb341fe6899c9",
+              "feed": "events",
+              "file_id": "246e443dd01ad4ede843e892df075c5a8be16f64167266895f5f170257350cb3",
+              "rows": 650
+            },
+            {
+              "content_digest": "231cdb904fbdee28adf8c1f15aed1b0e9430e31d5c1b7d819afb9bd929383247",
+              "feed": "mentions",
+              "file_id": "601e2166b95e23b5365c70bbc168b9ad7f1411de3aa8ff6c264cfdd57abd6521",
+              "rows": 2399
+            }
+          ],
+          "published_utc": "2026-12-12T19:22:17.344447+00:00",
+          "release_id": "live-20261212193000",
+          "transport": "shared-v2"
+        }
+      ],
+      "parser_quarantined": 0,
+      "private_bronze_version": 2,
+      "private_root": "/user/hk4469_nyu_edu/global-risk-radar/streaming/grr-shared-kafka.v2_5zo2WHcb",
+      "publication": "ON_HOLD",
+      "source_rows": 180000,
+      "status": "V2_RECENT_SOURCE_SLOTS_VERIFIED"
+    }
+  ],
+  "status": "SHARED_V2_INTEGRATION_VERIFIED",
+  "upstream_commit": "9b504c2b1e2b69b0cb1bbf8fd208ff4e409f85fe",
+  "work": "/home/hk4469_nyu_edu/grr-shared-kafka.v2_5zo2WHcb"
+}

@@ -1,0 +1,3440 @@
+{
+  "alerts_enabled": false,
+  "application_id": "application_1788279331828_14683",
+  "checks": {
+    "fixture_baselines": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 6.106226635438361e-16,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 100
+    },
+    "fixture_distinct_severity_document_support": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 20
+    },
+    "fixture_features": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 20
+    },
+    "fixture_scores": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 7.105427357601002e-15,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 40
+    },
+    "gkg_coverage": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 334
+    },
+    "golden_scores": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 8
+    },
+    "handbook_features": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 1
+    },
+    "real_baselines": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 8.881784197001252e-16,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 265
+    },
+    "real_distinct_severity_document_support": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 53
+    },
+    "real_features": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 1.4210854715202004e-14,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 53
+    },
+    "real_scores": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 106
+    },
+    "shared-document_features": {
+      "absolute_tolerance": 1e-09,
+      "exact_count_and_reason_mismatches": 0,
+      "key_mismatches": 0,
+      "maximum_numeric_absolute_error": 0,
+      "null_mismatches": 0,
+      "relative_tolerance": 1e-09,
+      "rows": 1
+    }
+  },
+  "data_complete": false,
+  "files": {
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-19/part-00003-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19639,
+      "sha256": "97c954d4ee0bade68d8c548fdd8fbe3f74d70f8e120354294797810bcda592ef"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-20/part-00001-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19664,
+      "sha256": "d5dc484ba723255c083f47e810e8c82ebab7e797259aecaa11b893a9c8809ac8"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-21/part-00003-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19621,
+      "sha256": "55d643be4674f68a6dba14b1854b86af0c7c01765cca3ebab922b5aa6a4eb637"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-22/part-00001-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19657,
+      "sha256": "e41f577def6e3a45d0b64afad57c8f04dc87b9bdf7d501115f96e23e67578f2c"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-23/part-00000-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19641,
+      "sha256": "58cabcc92fc9e99f50a7ac757f5b842b91fe8912aa2592eaf94e7a419f8f7089"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-24/part-00000-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19636,
+      "sha256": "8425be7694676dd236d77bfe9a8bb88a01dc511ffc7dc63d903ee2a634c0341b"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-25/part-00003-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19668,
+      "sha256": "2e78923195ade7c648b5d5b1a94ef9c52548e3d594b88595d12cfb5a43311d62"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-26/part-00002-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19614,
+      "sha256": "e6fcf047ff88be4fbc0ae7aca121857ae2672d580b304d5c616b3779c2a391a8"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-27/part-00002-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19667,
+      "sha256": "f832b52a017776ed1ab32e02e9fbf301c1445c9762da826e8303e678dcd8e1b8"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines/feature_day=2026-11-28/part-00000-a8793571-b2dc-4a7d-808f-0531f3d8a3a7.c000.snappy.parquet": {
+      "bytes": 19648,
+      "sha256": "33b1eeb05ca0b42c6c5416c8e10ce7b54e744773c35104041f09384150a88bb9"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-19/part-00003-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14517,
+      "sha256": "344413b3a2c4745a2fa11de626f06a552c9b0bc81b1c619abd9298321c49b8e1"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-20/part-00001-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14466,
+      "sha256": "ff11534a7aa12eaf8cb61c62dbc027a3283edd4559bd9802afb9283766578ee6"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-21/part-00003-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14492,
+      "sha256": "b01c8037427f32d36cafbb5d29188176f4ddd900e9248025d60d4f7388cd120d"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-22/part-00001-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14467,
+      "sha256": "fdf7ca23c0a09472a7744d3d4525ef87c391b02e01d66e0c6de54d8c1ee234c5"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-23/part-00000-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14518,
+      "sha256": "21acc3a65093bdf192b357a498a6201b5d300a8af9275f622c8b0f088f937a0e"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-24/part-00000-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14513,
+      "sha256": "e43f8b201d5d19b478b70eff1b88e29c3a73de85af24fb55e3fb79d788ec3a5a"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-25/part-00003-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14465,
+      "sha256": "13ed53264a78ebb36d6c1d72d96184521ad05093e10b1be2f724b8c26ec6f9ee"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-26/part-00002-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14542,
+      "sha256": "00e82e0a7a7c47dbe300c8bf8ebfd7dcc2dfa63b8d56dfb885410dc837ef56e2"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-27/part-00002-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14467,
+      "sha256": "e139bf370d3ba23fb8f7cf87afe0d49fca8fe38192e66b48aaba81307c5f1507"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features/feature_day=2026-11-28/part-00000-0d22fea2-ef75-483f-bb67-d10eb343772f.c000.snappy.parquet": {
+      "bytes": 14468,
+      "sha256": "bdea2f90aada6953d128e87b54a862e01d496aa60c00b0ebdfde921ffbe98798"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-19/part-00003-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15728,
+      "sha256": "e141131fafd74a3e447d7c9f70b98b0bd211e3ea5e0e1cf5af3c20bcf8ea5942"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-20/part-00001-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15727,
+      "sha256": "284407a84314bc881c0ab8b4f7c39f3eb64908288ba74563c6baa77998726419"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-21/part-00003-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15699,
+      "sha256": "0cae339a34bf8ee221f61c13e1bb18954f45d22e92c2e0e3df7901988281fcd5"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-22/part-00001-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15708,
+      "sha256": "6d491d617c753e54b9e442a0e479fa51dd0da781e1864515c2da687153789ae6"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-23/part-00000-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15728,
+      "sha256": "2e352d65248e0fe7675d9ba9e9e0fb118bd47bc6ad043379fdfa042aabee6753"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-24/part-00000-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15724,
+      "sha256": "b6381996bd3c4b93483fed8d63f08ea91cf6d357aa680e49cbad65b9bc136669"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-25/part-00003-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15724,
+      "sha256": "9ee016dc54a1b5d6696b03d063639c276ebd7759a944c67b4dd4b91bc86c3fc7"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-26/part-00002-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15720,
+      "sha256": "d960f87b443960a6d2d8651f25f1ecd760e522664ebbf3646f639ad6f9f003cc"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-27/part-00002-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15727,
+      "sha256": "3cc75964c42f79244dfd65b945d1ae409306ab456482dee3d8aa4afd02cfda62"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores/feature_day=2026-11-28/part-00000-970c4c2f-a089-4ff2-b34d-78ead022e6e4.c000.snappy.parquet": {
+      "bytes": 15708,
+      "sha256": "a499245ea276a1941133e66233aef1a84b97352d214d3294c9acc016e8c68e44"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-19/part-00003-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "d43cb51f3c1a1453dddb1b69a3a19f281db2bdd762d8410bd9609435e35e3ab1"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-20/part-00001-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "2f661231645325528c4f4b2e09fcf29645b5412e579b3cc4498eaa6e40108b1f"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-21/part-00003-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "46bb4d2f06df5727d7e7be691b3842637a8357c463abf9e4bb16ebd3886e4fff"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-22/part-00001-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "a3e5ceb461d51c0cc9ee0911e386b458ae831ffd2cdd3f26bfaac3192f1ff34c"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-23/part-00000-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "394501eea07e97bbf08a6d2a3a4588f4ccb79ad9c42e52e019ed608bbc72c37a"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-24/part-00000-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "b90ca6518fa4478457af50673353b214ff009e6d931a796cd1852c4ab3db313e"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-25/part-00003-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "54eb07da3267564a66597d35b18571aeaa70f34b0a342438e3bf63275f440e27"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-26/part-00002-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6428,
+      "sha256": "a0d4768d04d00690eeee4f0485ca52372395f1812753e91f9f6f30ef01a8b9af"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-27/part-00002-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6429,
+      "sha256": "6b071b12f235349237e6f2b799cc1c6594490a1384bd81ad8f420b6236307ffe"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison/feature_day=2026-11-28/part-00000-41a92e1e-a0d0-401d-b251-426f7b2cbe27.c000.snappy.parquet": {
+      "bytes": 6428,
+      "sha256": "6609ceba323a1ce47b43ddd005521fd617b3110a9bd145e0750f90e1e989b76d"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/golden/risk_scores/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/golden/risk_scores/feature_day=2026-11-28/part-00000-3e59268c-6ba5-4594-bc2d-5d62931050fc.c000.snappy.parquet": {
+      "bytes": 16216,
+      "sha256": "1af5e5b5aa878acf86db00eb5f680acdf8dfabdd5825e9a35cb5d90e3891b36c"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/handbook/region_features/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/handbook/region_features/feature_day=2026-11-28/part-00000-f800624a-6e86-48b5-80af-6dccec3e568c.c000.snappy.parquet": {
+      "bytes": 13574,
+      "sha256": "fb7333e91c5f30740caa0c73106a0a4e000563bc7c70c0cc89fc41970feeb9e9"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/provenance/code-and-input.zip": {
+      "bytes": 395535,
+      "sha256": "5bd2570400755378958b54be9d26d3746f7e15d83043ece4b18b69b2d63e28e0"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/baselines/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/baselines/feature_day=2026-11-28/part-00000-b8033cb1-f82f-4135-844d-073bc9fbb8b6.c000.snappy.parquet": {
+      "bytes": 31088,
+      "sha256": "f776d414fa108a75d68cabb33706178de9b220c6c9eb2a4c3f46aca479207bf5"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/gkg_coverage/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/gkg_coverage/feature_day=2026-11-28/part-00000-3e6ddd98-4040-4a77-8c6c-64199478ae12.c000.snappy.parquet": {
+      "bytes": 9038,
+      "sha256": "53dda00c5ffd63fd312887cfe9fcc19a0be0295ad120a25ce395d4aa577bd811"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/region_features/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/region_features/feature_day=2026-11-28/part-00000-516c86cd-7e27-4a94-83d1-59601ae4837f.c000.snappy.parquet": {
+      "bytes": 23851,
+      "sha256": "7ba6816c145726eac9f55abc2e0199a6d3feb1d2cf0dada5634d70329c629036"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/risk_scores/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/risk_scores/feature_day=2026-11-28/part-00000-f4f3c139-3cde-4b28-a0a7-df456e567cac.c000.snappy.parquet": {
+      "bytes": 24599,
+      "sha256": "e819c7d1c057e6325b57d81fe29b62f8cafeb1432b01a9664566c6ee64605ad6"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/variant_comparison/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/variant_comparison/feature_day=2026-11-28/part-00000-d3db1ae5-d126-404a-abeb-4addb092da87.c000.snappy.parquet": {
+      "bytes": 7473,
+      "sha256": "55df4bd4b90e16374571bb009c2a83331048c78cffb0038835e898feef1fe9cb"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/shared-document/region_features/_SUCCESS": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "hdfs://nyu-dataproc-m/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/shared-document/region_features/feature_day=2026-11-28/part-00000-4b9cd905-6009-469f-8a8e-1b77f5eec5e3.c000.snappy.parquet": {
+      "bytes": 13571,
+      "sha256": "72d3690ee4d0fc3265f746dbc82edd91eee471723724b3313e931163da082d43"
+    }
+  },
+  "implementation": {
+    "base_commit": "c43109838e32aaa2aea97c186d4da8f490dcefa2",
+    "code_state": "uncommitted_worktree",
+    "files_sha256": {
+      "provenance/release.schema.json": "750df79f951a5dfac357eefcc178f74e301e07f287fabb2723d7e33548cc83eb",
+      "provenance/spark_scoring_policy.json": "13aad684d9431b9eb9ff03625f2587bf66c374dd91476a806672a130eb5be3a8",
+      "scripts/read_spark_scoring_release.py": "e2dd498eabfa35693ff334639b6f4a28fdd9833f59e3547e1fc911435a502ca1",
+      "scripts/run_spark_scoring_check.py": "0d7a443a8c0e7482e1f92e4f3bd1389d8522151cc4e45098d6fdcae56986d97f",
+      "src/grr/__init__.py": "57ae5d81d6db3bcfb0853541c3e198002e5942b533097543a9eb8fc11c1f3eb1",
+      "src/grr/transform/__init__.py": "5140650329780593323f2f7cdd86a50d63a1d944b431dbebd7927ab28251ade3",
+      "src/grr/transform/as_of.py": "9405babc30ffe0b4c71123917a9b527c0db494f33119740ee25461cad1aafacb",
+      "src/grr/transform/baselines.py": "e560ba914955851afb71ac1433041f8345a36c9eeefc347ebbf3a48081aa429c",
+      "src/grr/transform/daily_features.py": "ea4c5ac661567f5c4e7a28a44f45d6c1f6929e2700bb51cbb80f170cf0cbdf8a",
+      "src/grr/transform/geography.py": "6dd5c2d9a4408040d87f4af7b5868442946b672c696760854cd5d4c183630bf4",
+      "src/grr/transform/gkg_regions.py": "754b0371513a6f42115dfb6dde27ca4d713e486ba1f5207782d2a0501d70a1d2",
+      "src/grr/transform/layouts.py": "7ed73faf661c55086eb6f082030d589a3f1f78708cda6df8303ca24ba9c41ad9",
+      "src/grr/transform/parse_release.py": "11c013b91941138b9d0c7f4e70c7f36c6c1138531ed4f326e512049cb4620372",
+      "src/grr/transform/parser.py": "b79e5ceeafc57763f19fb18871aa27d17e3e2412870e87cf59c0a626ba12316f",
+      "src/grr/transform/risk.py": "3ebc56820928d3204f2f78c8b513e8b122f7e55bbcd505fdd97e1785e4442351",
+      "src/grr/transform/silver_prepare.py": "ccf682fdeb15d3987e6d6ba6a408b4b01aac7117e06aa3ed86851d751ea5dc9d",
+      "src/grr/transform/silver_schema.py": "9dd3fcb3db9b05456fe22bac2bb0191893ca3717658dc9f9d7c141515c22b96e",
+      "src/grr/transform/silver_store.py": "3c6072b0ec40fb8667007b28fe191644a462f0378425649891413a8ab930ad49",
+      "src/grr/transform/spark_parity.py": "8ac888e2d56dfd64a8575aa90ff7f87b89d6f8c4ae0c7619763fc20c7bb63cfc",
+      "src/grr/transform/spark_scoring.py": "adb670c0cdb4f3c133f40a96edc61c1a3a0794ddcc813dd82d0669b9973027ee"
+    },
+    "revision": "r2",
+    "version": "grr.spark_scoring.v1.b09.proposed"
+  },
+  "input_lineage": {
+    "b05": {
+      "manifest_sha256": "c2cf0efffb58e36d64f9280fd4cb55eb2f6c2ad91635120aba8dd859685295c8",
+      "snapshot_id": "8a667da8ad6cd3118cc5f82ea9451e38494f3277eed165124f9ef6bb8efa7671"
+    },
+    "b06": {
+      "manifest_sha256": "5df0a43a7b29b9865e25177475efa11f54f515230dd6dac7b713e12242bf8aed",
+      "snapshot_id": "5157bda649db83707886d8f5eca6ce76ea55b08cd848722faabd3be5f8897233"
+    },
+    "b07": {
+      "manifest_sha256": "8413bc6787d6d718ee33e5ca933f7d5386b0321167595c2af5a544c0a56a98b4",
+      "snapshot_id": "e20eaaedbb23e738ab15e68bdefbf1d961dea33a0554fae5ea9d14f218e39af1"
+    },
+    "b08": {
+      "manifest_sha256": "f702f6d84852cf043369ac49f8b073e7470af540234596d5edb35518059e4fb5",
+      "snapshot_id": "46fdd18a15508867d2f1031325222ed2f6edf3407fe5228ca37e3903ad0477c9"
+    },
+    "silver": {
+      "arrow_version": "26.0.1",
+      "data_complete": false,
+      "logical_hashes": {
+        "documents": "b44808b7dc6662b8241ab4dd858ad2d785d3b86ef518fd227060c0d082e0b7c2",
+        "event_documents": "3f3aa3e983ec10d0a87efeb1491ccda2ba25c97503a6dccfb27cc387262967d3",
+        "event_regions": "8badf964b59c0948b30d54c1d7a0c4481b2cc5ffd1fb1410747da02790f4dd21",
+        "events": "cf790985e38c1e1fbb316ca42da46584e4be0ffa921e2ad7f26296ca8f328694",
+        "geography": "19ca2cd2218b5baf324a150682b417ee6935c71aead97d60180bdc5b1c80a55a",
+        "gkg_articles": "9f5e24e184883c672af42284262ecdaf2b1614a015d57e1ed8f56befa0e926d2",
+        "mentions": "3cfece0f048d09e3cd12fbe61ea33bc55d4c46028680c64aea673615ec2423b0",
+        "orphan_mentions": "178c0085c9e6253161b63004cea0a7408ad281379589f9c37b3ead900b3b68d0",
+        "quarantine": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "region_documents": "4504c734d064a23294ae77e3325addbe96a6feb98703d99217eaa90bd594bf45",
+        "selected_events": "2e3b52119e9352b0e2b0467ec975871b0bd0cf1a6c84ad77d8cca320c80c69e4"
+      },
+      "manifest_sha256": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+      "mode": "committed",
+      "publication_scope": "private_draft",
+      "release_id": "grr-silver-20261128T2300Z-private-v1",
+      "status": "SILVER_READBACK_OK",
+      "table_rows": {
+        "documents": 61,
+        "event_documents": 257,
+        "event_regions": 378,
+        "events": 236,
+        "geography": 236,
+        "gkg_articles": 424,
+        "mentions": 906,
+        "orphan_mentions": 649,
+        "quarantine": 0,
+        "region_documents": 120,
+        "selected_events": 236
+      }
+    }
+  },
+  "limitations": [
+    "real release covers 15 minutes only",
+    "synthetic history is correctness-only",
+    "GKG actual theme approval and formal calibration pending",
+    "peer account acceptance pending"
+  ],
+  "methodology_status": "draft_not_frozen",
+  "output_uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release",
+  "outputs": [
+    {
+      "case": "real",
+      "data_mode": "real",
+      "dataset": "region_features",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 53,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/region_features"
+    },
+    {
+      "case": "real",
+      "data_mode": "real",
+      "dataset": "baselines",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 265,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "component",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "current_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "observed_history_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "valid_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "mean",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "sample_sd",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "missing_calendar_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "ineligible_history_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "current_support_eligible",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "z_value",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "quality_reasons",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "valid_history_days",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "date",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/baselines"
+    },
+    {
+      "case": "real",
+      "data_mode": "real",
+      "dataset": "risk_scores",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 106,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "variant",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "model_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "required_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "component_mask",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "missing_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "contributions",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "double",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "u",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "score_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "quality_reasons",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "threshold_observed_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_valid_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_missing_calendar_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_ineligible_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_order_statistic_rank",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "threshold",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "reference_crossing",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/risk_scores"
+    },
+    {
+      "case": "real",
+      "data_mode": "real",
+      "dataset": "variant_comparison",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 53,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "core_score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "both_scores_eligible",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "region_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "theme_evaluable_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/variant_comparison"
+    },
+    {
+      "case": "fixture",
+      "data_mode": "fixture",
+      "dataset": "region_features",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 20,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/region_features"
+    },
+    {
+      "case": "fixture",
+      "data_mode": "fixture",
+      "dataset": "baselines",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 100,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "component",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "current_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "observed_history_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "valid_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "mean",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "sample_sd",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "missing_calendar_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "ineligible_history_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "current_support_eligible",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "z_value",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "quality_reasons",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "valid_history_days",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "date",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/baselines"
+    },
+    {
+      "case": "fixture",
+      "data_mode": "fixture",
+      "dataset": "risk_scores",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 40,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "variant",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "model_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "required_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "component_mask",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "missing_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "contributions",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "double",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "u",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "score_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "quality_reasons",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "threshold_observed_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_valid_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_missing_calendar_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_ineligible_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_order_statistic_rank",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "threshold",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "reference_crossing",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/risk_scores"
+    },
+    {
+      "case": "fixture",
+      "data_mode": "fixture",
+      "dataset": "variant_comparison",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 20,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "core_score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "both_scores_eligible",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/fixture/variant_comparison"
+    },
+    {
+      "case": "handbook",
+      "data_mode": "fixture",
+      "dataset": "region_features",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 1,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/handbook/region_features"
+    },
+    {
+      "case": "shared-document",
+      "data_mode": "fixture",
+      "dataset": "region_features",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 1,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "conflict_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_quad_class_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "invalid_goldstein_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "events_without_documents",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "event_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_numerator",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_denominator",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_sum",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "matched_mention_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "volume_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "severity_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "tone_missing_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "data_complete",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "latest_input_available_at",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/shared-document/region_features"
+    },
+    {
+      "case": "golden",
+      "data_mode": "fixture",
+      "dataset": "risk_scores",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 8,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "observation_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "variant",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "day",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "known",
+            "nullable": true,
+            "type": "timestamp"
+          },
+          {
+            "metadata": {},
+            "name": "feature_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_event_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "severity_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "tone_document_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "model_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "required_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "component_mask",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "missing_components",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "contributions",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "double",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "u",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "score",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "score_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "quality_reasons",
+            "nullable": true,
+            "type": {
+              "containsNull": true,
+              "elementType": "string",
+              "type": "array"
+            }
+          },
+          {
+            "metadata": {},
+            "name": "threshold_observed_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_valid_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_missing_calendar_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_ineligible_days",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_order_statistic_rank",
+            "nullable": true,
+            "type": "integer"
+          },
+          {
+            "metadata": {},
+            "name": "threshold",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "threshold_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "reference_crossing",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/golden/risk_scores"
+    },
+    {
+      "case": "real",
+      "data_mode": "real",
+      "dataset": "gkg_coverage",
+      "delta_version": null,
+      "format": "parquet",
+      "partition_by": [
+        "feature_day"
+      ],
+      "readback": "passed",
+      "rows": 334,
+      "schema": {
+        "fields": [
+          {
+            "metadata": {},
+            "name": "region_kind",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "region_article_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "theme_evaluable_count",
+            "nullable": true,
+            "type": "long"
+          },
+          {
+            "metadata": {},
+            "name": "gkg_raw",
+            "nullable": true,
+            "type": "double"
+          },
+          {
+            "metadata": {},
+            "name": "release_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "run_id",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "data_mode",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "methodology_status",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "publication_scope",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "b09_schema_version",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "alerts_enabled",
+            "nullable": true,
+            "type": "boolean"
+          },
+          {
+            "metadata": {},
+            "name": "input_silver_manifest_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "baseline_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "risk_policy_sha256",
+            "nullable": true,
+            "type": "string"
+          },
+          {
+            "metadata": {},
+            "name": "feature_day",
+            "nullable": true,
+            "type": "date"
+          }
+        ],
+        "type": "struct"
+      },
+      "uri": "/user/hk4469_nyu_edu/global-risk-radar/scoring/b09-20261208-run2/release/real/gkg_coverage"
+    }
+  ],
+  "publication_scope": "private_reference",
+  "python_version": "3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:09:32) [GCC 14.3.0]",
+  "release_id": "grr-b09-20261128-private-v1",
+  "run_id": "b09-20261208",
+  "runtime_seconds": 111.24450929835439,
+  "source_archive_sha256": "5bd2570400755378958b54be9d26d3746f7e15d83043ece4b18b69b2d63e28e0",
+  "spark_version": "3.5.3",
+  "status": "B09_SPARK_PARITY_OK",
+  "timings": {
+    "fixture_all_baselines": {
+      "rows": 2000,
+      "seconds": 0.2372016217559576
+    },
+    "fixture_core_baselines": {
+      "rows": 1600,
+      "seconds": 2.725265558809042
+    },
+    "fixture_features": {
+      "rows": 400,
+      "seconds": 0.2926483117043972
+    },
+    "fixture_persistence_baselines": {
+      "rows": 400,
+      "seconds": 1.2162319533526897
+    },
+    "fixture_persistence_raw": {
+      "rows": 400,
+      "seconds": 0.7778052613139153
+    },
+    "fixture_raw_scores": {
+      "rows": 800,
+      "seconds": 0.6885320451110601
+    },
+    "fixture_thresholds": {
+      "rows": 800,
+      "seconds": 1.3553812522441149
+    },
+    "gkg_coverage": {
+      "rows": 334,
+      "seconds": 7.557554092258215
+    },
+    "golden_raw_scores": {
+      "rows": 1288,
+      "seconds": 0.7703091483563185
+    },
+    "golden_scores": {
+      "rows": 1288,
+      "seconds": 2.426876602694392
+    },
+    "handbook_daily": {
+      "rows": 1,
+      "seconds": 3.3350448552519083
+    },
+    "real_all_baselines": {
+      "rows": 265,
+      "seconds": 0.2375596221536398
+    },
+    "real_core_baselines": {
+      "rows": 212,
+      "seconds": 1.7711548898369074
+    },
+    "real_features": {
+      "rows": 53,
+      "seconds": 9.25611824169755
+    },
+    "real_persistence_baselines": {
+      "rows": 53,
+      "seconds": 0.9724368304014206
+    },
+    "real_persistence_raw": {
+      "rows": 53,
+      "seconds": 0.8032908402383327
+    },
+    "real_raw_scores": {
+      "rows": 106,
+      "seconds": 0.7446660790592432
+    },
+    "real_thresholds": {
+      "rows": 106,
+      "seconds": 0.8400656916201115
+    },
+    "shared-document_daily": {
+      "rows": 1,
+      "seconds": 2.839372394606471
+    }
+  }
+}

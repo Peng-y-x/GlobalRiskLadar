@@ -1,0 +1,772 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B10 proposed rolling features, immutable snapshot and provisional core score",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "record_kind",
+        "data_mode",
+        "region_kind",
+        "region_id",
+        "window_kind",
+        "window_start",
+        "window_end",
+        "utc_slot",
+        "as_of_cutoff",
+        "source_clock",
+        "feature_policy_sha256",
+        "data_complete",
+        "support",
+        "volume_raw",
+        "severity_raw",
+        "tone_raw",
+        "conflict_event_count",
+        "severity_numerator",
+        "severity_denominator",
+        "tone_sum",
+        "source_observation_ids",
+        "coverage_evidence",
+        "quality_reasons",
+        "alerts_enabled",
+        "feature_id"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "grr.intraday.v1.b10.proposed"
+        },
+        "record_kind": {
+          "const": "rolling_feature"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string"
+        },
+        "window_kind": {
+          "const": "rolling_24h"
+        },
+        "window_start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "window_end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "utc_slot": {
+          "type": "string",
+          "pattern": "^(?:[01][0-9]|2[0-3]):(?:00|15|30|45)$"
+        },
+        "as_of_cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "source_clock": {
+          "const": "original_available_at"
+        },
+        "feature_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "data_complete": {
+          "type": "boolean"
+        },
+        "support": {
+          "type": "object",
+          "required": [
+            "event_count",
+            "document_count",
+            "severity_event_count",
+            "severity_document_count",
+            "tone_document_count"
+          ],
+          "properties": {
+            "event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tone_document_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "volume_raw": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "severity_raw": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "tone_raw": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "conflict_event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "severity_numerator": {
+          "type": "number"
+        },
+        "severity_denominator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tone_sum": {
+          "type": "number"
+        },
+        "source_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage_evidence": {
+          "type": "string"
+        },
+        "quality_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "alerts_enabled": {
+          "const": false
+        },
+        "feature_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "record_kind",
+        "data_mode",
+        "region_kind",
+        "region_id",
+        "window_kind",
+        "utc_slot",
+        "target_endpoint",
+        "known_at",
+        "available_at",
+        "availability_clock",
+        "intraday_policy_sha256",
+        "baseline_policy_sha256",
+        "history_start",
+        "history_end_exclusive",
+        "statistics",
+        "persistence_day",
+        "persistence_baseline_id",
+        "persistence_raw",
+        "persistence_z",
+        "persistence_volume_z_values",
+        "persistence_dates",
+        "alerts_enabled",
+        "methodology_status",
+        "snapshot_id"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "grr.intraday.v1.b10.proposed"
+        },
+        "record_kind": {
+          "const": "baseline_snapshot"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string"
+        },
+        "window_kind": {
+          "const": "rolling_24h"
+        },
+        "utc_slot": {
+          "type": "string",
+          "pattern": "^(?:[01][0-9]|2[0-3]):(?:00|15|30|45)$"
+        },
+        "target_endpoint": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "known_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "available_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "availability_clock": {
+          "type": "string"
+        },
+        "intraday_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "baseline_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "history_start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "history_end_exclusive": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "statistics": {
+          "type": "object",
+          "required": [
+            "V",
+            "S",
+            "T"
+          ],
+          "properties": {
+            "V": {
+              "type": "object",
+              "required": [
+                "valid_days",
+                "mean",
+                "sample_sd",
+                "history_feature_ids",
+                "history_dates"
+              ],
+              "properties": {
+                "valid_days": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "mean": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "sample_sd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "history_feature_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "history_dates": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "S": {
+              "type": "object",
+              "required": [
+                "valid_days",
+                "mean",
+                "sample_sd",
+                "history_feature_ids",
+                "history_dates"
+              ],
+              "properties": {
+                "valid_days": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "mean": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "sample_sd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "history_feature_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "history_dates": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "T": {
+              "type": "object",
+              "required": [
+                "valid_days",
+                "mean",
+                "sample_sd",
+                "history_feature_ids",
+                "history_dates"
+              ],
+              "properties": {
+                "valid_days": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "mean": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "sample_sd": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "history_feature_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "history_dates": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "persistence_day": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "persistence_baseline_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "persistence_raw": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "persistence_z": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "persistence_volume_z_values": {
+          "type": "array",
+          "items": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "persistence_dates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "alerts_enabled": {
+          "const": false
+        },
+        "methodology_status": {
+          "const": "draft_not_frozen"
+        },
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "record_kind",
+        "data_mode",
+        "region_kind",
+        "region_id",
+        "variant",
+        "model_version",
+        "window_kind",
+        "window_start",
+        "window_end",
+        "utc_slot",
+        "as_of_cutoff",
+        "intraday_policy_sha256",
+        "source_feature_id",
+        "baseline_snapshot_id",
+        "baseline_available_at",
+        "baseline_availability_clock",
+        "baseline_status",
+        "persistence_day",
+        "support",
+        "data_complete",
+        "drivers",
+        "u",
+        "score",
+        "threshold",
+        "reference_crossing",
+        "threshold_grain",
+        "provisional",
+        "alerts_enabled",
+        "quality_reasons",
+        "score_id"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "grr.intraday.v1.b10.proposed"
+        },
+        "record_kind": {
+          "const": "intraday_score"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string"
+        },
+        "variant": {
+          "const": "core"
+        },
+        "model_version": {
+          "const": "grr.core.rolling24h.b10.proposed"
+        },
+        "window_kind": {
+          "const": "rolling_24h"
+        },
+        "window_start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "window_end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "utc_slot": {
+          "type": "string",
+          "pattern": "^(?:[01][0-9]|2[0-3]):(?:00|15|30|45)$"
+        },
+        "as_of_cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "intraday_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_feature_id": {
+          "type": "string"
+        },
+        "baseline_snapshot_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "baseline_available_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "baseline_availability_clock": {
+          "type": "string"
+        },
+        "baseline_status": {
+          "enum": [
+            "fresh",
+            "stale",
+            "missing"
+          ]
+        },
+        "persistence_day": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "support": {
+          "type": "object",
+          "required": [
+            "event_count",
+            "document_count",
+            "severity_event_count",
+            "severity_document_count",
+            "tone_document_count"
+          ],
+          "properties": {
+            "event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tone_document_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "data_complete": {
+          "type": "boolean"
+        },
+        "drivers": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "component": {
+                    "type": "string"
+                  },
+                  "contribution_to_u": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "current_raw": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "mean": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "quality_reasons": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "sample_sd": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "valid_days": {
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  "z_value": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "component",
+                  "current_raw",
+                  "z_value",
+                  "valid_days",
+                  "mean",
+                  "sample_sd",
+                  "quality_reasons",
+                  "contribution_to_u"
+                ],
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "component": {
+                    "type": "string"
+                  },
+                  "contribution_to_u": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "current_raw": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "quality_reasons": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "source_baseline_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "z_value": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "component",
+                  "current_raw",
+                  "z_value",
+                  "source_baseline_id",
+                  "quality_reasons",
+                  "contribution_to_u"
+                ],
+                "type": "object"
+              }
+            ]
+          }
+        },
+        "u": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "threshold": {
+          "type": "null"
+        },
+        "reference_crossing": {
+          "type": "null"
+        },
+        "threshold_grain": {
+          "const": "same_UTC_slot_only_unapproved"
+        },
+        "provisional": {
+          "const": true
+        },
+        "alerts_enabled": {
+          "const": false
+        },
+        "quality_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "score_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

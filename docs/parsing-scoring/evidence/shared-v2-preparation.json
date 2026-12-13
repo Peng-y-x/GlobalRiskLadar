@@ -1,0 +1,21 @@
+{
+  "status": "V2_CODE_READY_AWAITING_ENROLLMENT_APPROVAL",
+  "upstream_commit": "9b504c2b1e2b69b0cb1bbf8fd208ff4e409f85fe",
+  "tests": 270,
+  "test_seconds": 81.72,
+  "errors": 0,
+  "failures": 0,
+  "decoder_equivalence": {
+    "stream.py:decode": true,
+    "stream.py:STRINGS": true,
+    "bronze.py:identity": true,
+    "bronze.py:sha": true,
+    "bronze.py:SCHEMA_VERSION": true,
+    "bronze.py:FEEDS": true
+  },
+  "private_work": "/home/hk4469_nyu_edu/grr-shared-kafka.v2_5zo2WHcb",
+  "code_archive_sha256": "4bbe009617b88cf309409502fe22c4b12e27e53a729314a512feaf1819130968",
+  "credential_enrollment": false,
+  "live_v2_parser_started": false,
+  "publication": "ON_HOLD"
+}

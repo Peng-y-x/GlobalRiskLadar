@@ -1,0 +1,44 @@
+{
+  "alerts_enabled": false,
+  "application_id": "local-1797063579438",
+  "data_mode": "replay",
+  "new_records_processed": true,
+  "no_op_outputs_unchanged": true,
+  "publication": "ON_HOLD",
+  "real_fresh_shared_slot_verified": false,
+  "root": "/user/hk4469_nyu_edu/global-risk-radar/qa/grr-qa-increment.ChJPgK9c",
+  "scope": "80 retained source records then 40 distinct new records; third start adds no input",
+  "status": "CONTROLLED_INCREMENTAL_REPLAY_OK",
+  "steps": [
+    {
+      "audit_rows": 80,
+      "audit_version": 0,
+      "committed_batches": 1,
+      "score_rows": 34,
+      "scores_version": 0,
+      "step": "initial_80_rows",
+      "typed_rows": 80,
+      "typed_version": 1
+    },
+    {
+      "audit_rows": 120,
+      "audit_version": 1,
+      "committed_batches": 2,
+      "score_rows": 84,
+      "scores_version": 1,
+      "step": "new_40_rows_same_checkpoint",
+      "typed_rows": 120,
+      "typed_version": 2
+    },
+    {
+      "audit_rows": 120,
+      "audit_version": 1,
+      "committed_batches": 2,
+      "score_rows": 84,
+      "scores_version": 1,
+      "step": "no_new_rows_same_checkpoint",
+      "typed_rows": 120,
+      "typed_version": 2
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "alerts_enabled": false,
+  "changed_cells": 746,
+  "changed_cells_by_stage": {
+    "crossing_gkg": 1,
+    "persistence_raw": 97,
+    "raw_G": 1,
+    "raw_S": 1,
+    "raw_T": 1,
+    "raw_V": 1,
+    "score_core": 97,
+    "score_gkg": 97,
+    "threshold_core": 52,
+    "threshold_gkg": 119,
+    "z_P": 97,
+    "z_T": 91,
+    "z_V": 91
+  },
+  "changed_valid_later_core_thresholds": 52,
+  "data_mode": "fixture",
+  "exact_full_targeted_parity": true,
+  "first_changed_valid_later_threshold": {
+    "after": {
+      "order_statistic_rank": 294,
+      "quality_reasons": [],
+      "threshold": 78.04328726532582,
+      "valid_days": 300
+    },
+    "before": {
+      "order_statistic_rank": 294,
+      "quality_reasons": [],
+      "threshold": 77.72750932698517,
+      "valid_days": 300
+    },
+    "day": "2024-03-02",
+    "reason": "late_source_revision_or_dependent_recalculation",
+    "region_id": "GB",
+    "region_kind": "country",
+    "stage": "threshold_core"
+  },
+  "full_cells": 9600,
+  "full_recomputed_cells": 9600,
+  "limits": [
+    "Synthetic daily sufficient-statistic fixture; no claim of real warm-up or real alert calibration",
+    "Retrospective restated vintage uses source versions known at repair cutoff; preserve original vintage for historical evaluation",
+    "Person 3 must accept exposure/episode repair and Person 4 must accept serving-pointer behavior before coordinated publication",
+    "No shared serving pointer, production source or existing release was modified"
+  ],
+  "math_policy_sha256": "1e06cfa29336c4029eb98f6e66f6a5a956abf2d05ae173820c72f4603999e2d9",
+  "methodology_status": "draft; same policy in both vintages, scientific owner approval pending",
+  "original_files_unchanged": true,
+  "original_manifest_sha256": "f3ecf662c78fe4ebfe3249a8a14e25b2e70740d586c96f49539096a425ee63ca",
+  "output_days": 600,
+  "repair_plan_id": "89a20ec360e3ab2880ba66abaea8f0aa3b6b955f9a779e25f50e5b2f962e329b",
+  "restated_manifest_sha256": "539f880241d1bb75599c11739c5a19dcfc304bc8d7203850fea186b8c060dbea",
+  "selected_input_rows": 600,
+  "source_revision": {
+    "components": [
+      "V",
+      "T"
+    ],
+    "day": "2023-10-28",
+    "new_observation_id": "8b82e09e012a84420bf5ba67bf0457fb3e153c9510a4013bcd12fc233563a2ec",
+    "old_observation_id": "a47cefb6516fdfbad29963dcfeea2558b126fca7922517be5fd4770d9cb176cb",
+    "original_release_id": "b11-as-published",
+    "region_id": "GB",
+    "region_kind": "country",
+    "revision_id": "synthetic-late-source-300"
+  },
+  "source_versions_after_correction": 601,
+  "status": "B11_REFERENCE_FIXTURE_VERIFIED",
+  "targeted_recomputed_cells": 2042,
+  "unchanged_earlier_cells": 4800,
+  "tests": {
+    "repair_cases": 17,
+    "total_local_passed": 235,
+    "seconds": 62.454,
+    "exit_code": 0,
+    "log": "artifacts/completion-20261208/full-suite-20261208.log"
+  },
+  "artifact_root": "artifacts/b11/fixture-20261208"
+}

@@ -1,0 +1,33 @@
+{
+  "alerts_enabled": false,
+  "certificate_expires_utc": "2026-12-13T06:24:50+00:00",
+  "certificate_valid_hours_remaining": 21.6371464325,
+  "committed_bronze_version": 1,
+  "controller_status": "INDEPENDENT_CONSUMER_RUNNING",
+  "coverage_supplied": false,
+  "current_target_endpoint_utc": "2026-12-12T08:45:00+00:00",
+  "full_persistence_chain_source_start": "2026-06-08",
+  "historical_core_months": "2022-06 through 2024-12; separate from current 2026 calibration",
+  "latest_consumer": "local-1797064264802",
+  "latest_published_bronze_manifest": "/user/yp2933_nyu_edu/global-risk-radar/live-core-v1/manifests/20261212051500.json",
+  "live_numeric_scoring_ready": false,
+  "methodology_status": "draft_not_frozen",
+  "minimum_valid_days": 60,
+  "observed_at_utc": "2026-12-12T08:46:36.272843+00:00",
+  "publication": "ON_HOLD",
+  "renewal_required_now": false,
+  "required_persistence_day": "2026-12-11",
+  "required_rolling_window_start_utc": "2026-12-11T08:45:00+00:00",
+  "same_slot_history_end": "2026-12-11",
+  "same_slot_history_start": "2026-09-13",
+  "snapshot_registry": null,
+  "source_available_max": "2026-12-12T05:30:00+00:00",
+  "source_available_min": "2026-12-12T02:00:00+00:00",
+  "source_dates": [
+    "2026-12-12"
+  ],
+  "source_rows": 38680,
+  "status": "LIVE_READINESS_CHECKED_EXTERNAL_INPUTS_MISSING",
+  "supplied_prior_calendar_dates": [],
+  "verified_cycles": 8
+}

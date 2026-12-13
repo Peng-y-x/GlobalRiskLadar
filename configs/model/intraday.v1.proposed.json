@@ -1,0 +1,19 @@
+{
+  "version": "grr.intraday.v1.b10.proposed",
+  "status": "draft_not_frozen",
+  "baseline_policy_sha256": "1e06cfa29336c4029eb98f6e66f6a5a956abf2d05ae173820c72f4603999e2d9",
+  "lookback_days": 90,
+  "minimum_valid_days": 60,
+  "window": "[t-24h,t)",
+  "window_kind": "rolling_24h",
+  "slot": "UTC quarter-hour endpoint on prior 90 calendar dates",
+  "persistence": "B07 P of last completed UTC day; V dates d-7 through d-1; own daily prior-90 baseline",
+  "source_clock": "original availability strictly before endpoint; operational replay send clock ignored",
+  "snapshot": "immutable content-addressed; available <= cutoff; known <= endpoint; exact target date and slot required for fresh",
+  "stale": "retain snapshot identity and status; null score until fresh snapshot",
+  "daily_threshold_reuse": false,
+  "threshold_status": "same-slot calibration and owner approval pending",
+  "alerts_enabled": false,
+  "adapter": "bounded local durable file micro-batches; Kafka/Spark live adapter acceptance pending",
+  "availability_clock": "reference_replay_not_proven_historical_publication"
+}

@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "grr.region_features.v1.proposed",
+  "description": "Sufficient statistics and raw features; missing denominators produce null features, not zero-valued observations. Draft; not a frozen producer/consumer agreement.",
+  "x-status": "draft",
+  "x-primary-key": [
+    "region_kind",
+    "region_id",
+    "window_end",
+    "window_kind",
+    "variant",
+    "vintage",
+    "release_id"
+  ],
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.region_features.v1.proposed"
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region_kind": {
+      "type": "string",
+      "enum": [
+        "country",
+        "h3"
+      ]
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geo_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_day": {
+      "type": "string",
+      "format": "date"
+    },
+    "window_kind": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "rolling_24h"
+      ]
+    },
+    "window_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "window_end": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "as_of_cutoff": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "latest_input_available_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "available_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vintage": {
+      "type": "string",
+      "enum": [
+        "as_published",
+        "restated"
+      ]
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "conflict_event_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "document_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "severity_numerator": {
+      "type": "number"
+    },
+    "severity_denominator": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tone_sum": {
+      "type": "number"
+    },
+    "tone_document_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "gkg_article_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "gkg_theme_article_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "volume_raw": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "severity_raw": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "tone_raw": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gkg_raw": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "quality_reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "run_id",
+    "data_mode",
+    "config_sha256",
+    "region_kind",
+    "region_id",
+    "geo_version",
+    "feature_day",
+    "window_kind",
+    "window_start",
+    "window_end",
+    "as_of_cutoff",
+    "latest_input_available_at",
+    "available_at",
+    "variant",
+    "vintage",
+    "model_version",
+    "event_count",
+    "conflict_event_count",
+    "document_count",
+    "severity_numerator",
+    "severity_denominator",
+    "tone_sum",
+    "tone_document_count",
+    "gkg_article_count",
+    "gkg_theme_article_count",
+    "volume_raw",
+    "severity_raw",
+    "tone_raw",
+    "gkg_raw",
+    "quality_reasons"
+  ],
+  "additionalProperties": false
+}

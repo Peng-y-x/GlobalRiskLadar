@@ -1,0 +1,50 @@
+{
+  "scope": "B01 local/reference parser acceptance; not a Silver publication or scoring result",
+  "checked_date": "2026-12-07",
+  "python_version": "3.12.0",
+  "unit_tests_passed": 26,
+  "schema_validated_records": 1581,
+  "schema_definitions_validated": 9,
+  "synthetic_score_examples_validated": 2,
+  "config_sha256": "52b5ad913c03f5996133b649ff1c71a22ebc1dc736acb2a0ac5eb6bd1f58920b",
+  "full_original_archive_counts": {
+    "events": {
+      "input_rows": 236,
+      "accepted_rows": 236,
+      "rejected_rows": 0
+    },
+    "mentions": {
+      "input_rows": 906,
+      "accepted_rows": 906,
+      "rejected_rows": 0
+    },
+    "gkg": {
+      "input_rows": 424,
+      "accepted_rows": 424,
+      "rejected_rows": 0
+    }
+  },
+  "all_original_archive_size_md5_checks_passed": true,
+  "per_file_digests_match_checked_in_bronze_receipts": true,
+  "per_file_rows": {
+    "31e12ba6f8106962146732335ed260d07d5f090d822ec85fabcbe16db391b1e7": 236,
+    "5d64b53b6ca5578a7486f5e4dc9af5dbbc923b773b2db7ffb0232f47df05b6be": 906,
+    "29b4c56206e8d4f86ca886ea3985fcc5c2a6fb360287486a6797d8a3a230d2af": 424
+  },
+  "per_file_raw_bytes": {
+    "31e12ba6f8106962146732335ed260d07d5f090d822ec85fabcbe16db391b1e7": 96534,
+    "5d64b53b6ca5578a7486f5e4dc9af5dbbc923b773b2db7ffb0232f47df05b6be": 203678,
+    "29b4c56206e8d4f86ca886ea3985fcc5c2a6fb360287486a6797d8a3a230d2af": 5370205
+  },
+  "per_file_content_sha256": {
+    "31e12ba6f8106962146732335ed260d07d5f090d822ec85fabcbe16db391b1e7": "1510a8ccd2d96900077c81c3ed7ad652ef2a8290e40426441b675a057cdce7a8",
+    "5d64b53b6ca5578a7486f5e4dc9af5dbbc923b773b2db7ffb0232f47df05b6be": "f33f2a47afac58bd2ce78b2800f8ae800d1d1741d01765c51db2a53d4ec896d7",
+    "29b4c56206e8d4f86ca886ea3985fcc5c2a6fb360287486a6797d8a3a230d2af": "1dd96e595f307f7f5c1b71406455ada9a712779d751203164e14c8e82fff98ca"
+  },
+  "known_limits": [
+    "Full raw archive smoke run, not a new Delta parser integration run",
+    "Python 3.11/Dataproc execution pending stage 4 approval",
+    "B02/B03/B04/B05 and scoring remain pending",
+    "Methodology/configuration remains proposed, not frozen"
+  ]
+}

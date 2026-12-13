@@ -1,0 +1,34 @@
+{
+  "version": "grr.gkg.v1.b05.proposed",
+  "status": "draft_not_frozen",
+  "geo_config_sha256": "a91d8b01b4ab0d8e6cb2ca434081cda0aee1d37169cac99e2cce283ae327fbe2",
+  "theme_dictionary_sha256": "2e6f72680f4bb9f86e477b7632ec3b6890608b87a0772a971e9abd0498d6f50c",
+  "rules": {
+    "themes": "union_valid_V1_and_V2_exact_identifiers; no_theme_location_cross_product",
+    "locations": "prefer_nonempty_V2; V1_fallback_only_if_V2_absent",
+    "malformed_location": "retain_token_diagnostics; valid_country_can_survive_bad_coordinates_or_offset",
+    "source_selection": "latest_eligible_available_at_then_record_id_then_observation_id_before_window_filter",
+    "document_identity": "collection_plus_exact_identifier",
+    "region_kind": "country_or_cell",
+    "dictionary_not_frozen": "null_match_numerator_denominator_fraction; retain_region_article_coverage",
+    "malformed_themes": "no_theme_feature_eligibility; do_not_drop_geography",
+    "malformed_theme_offset": "retain_valid_identifier; offset_diagnostic_does_not_change_article_membership",
+    "empty_themes": "valid_empty_theme_set",
+    "tone": "independent_seven_component_parser; null_with_reason"
+  },
+  "codebook": {
+    "url": "https://data.gdeltproject.org/documentation/GDELT-Global_Knowledge_Graph_Codebook-V2.1.pdf",
+    "sha256": "64062c0173a5b97180c0cbdb8b858715d03d4c8a1ebbc9956e6db80dd376281f",
+    "layouts": {
+      "V1Locations": 7,
+      "V2Locations": 9,
+      "V2Themes": 2,
+      "V2Tone": 7
+    }
+  },
+  "review": {
+    "theme_dictionary": "pending_scoring_and_validation_owners",
+    "geography": "pending_Person_3",
+    "historical_taxonomy": "current lookup snapshot; no claim of historical first-seen taxonomy"
+  }
+}

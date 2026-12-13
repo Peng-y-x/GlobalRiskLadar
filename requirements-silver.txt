@@ -1,0 +1,4 @@
+# Private Silver writer/standalone Arrow reader. Python >=3.11.
+pyarrow==26.0.1
+numpy==2.3.5
+tzdata==2025.2

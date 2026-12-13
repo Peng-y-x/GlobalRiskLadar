@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "grr.gkg_article_regions.v1.proposed",
+  "description": "Distinct selected article-region observation at a specified cutoff; multiple themes do not multiply rows. Draft; not a frozen producer/consumer agreement.",
+  "x-status": "draft",
+  "x-primary-key": [
+    "document_id",
+    "region_kind",
+    "region_id",
+    "geo_version",
+    "as_of_cutoff",
+    "release_id"
+  ],
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.gkg_article_regions.v1.proposed"
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region_kind": {
+      "type": "string",
+      "enum": [
+        "country",
+        "h3"
+      ]
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geo_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_record_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "available_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "as_of_cutoff": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "theme_dictionary_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "approved_theme_match": {
+      "type": "boolean"
+    },
+    "quality_reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "run_id",
+    "data_mode",
+    "config_sha256",
+    "region_kind",
+    "region_id",
+    "geo_version",
+    "document_id",
+    "source_record_id",
+    "available_at",
+    "as_of_cutoff",
+    "theme_dictionary_sha256",
+    "approved_theme_match",
+    "quality_reasons"
+  ],
+  "additionalProperties": false
+}

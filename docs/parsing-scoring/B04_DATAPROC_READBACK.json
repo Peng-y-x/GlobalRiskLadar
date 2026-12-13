@@ -1,0 +1,34 @@
+{
+  "application_id": "application_1788279331828_14650",
+  "data_complete": false,
+  "logical_hashes": {
+    "documents": "b44808b7dc6662b8241ab4dd858ad2d785d3b86ef518fd227060c0d082e0b7c2",
+    "event_documents": "3f3aa3e983ec10d0a87efeb1491ccda2ba25c97503a6dccfb27cc387262967d3",
+    "event_regions": "8badf964b59c0948b30d54c1d7a0c4481b2cc5ffd1fb1410747da02790f4dd21",
+    "events": "cf790985e38c1e1fbb316ca42da46584e4be0ffa921e2ad7f26296ca8f328694",
+    "geography": "19ca2cd2218b5baf324a150682b417ee6935c71aead97d60180bdc5b1c80a55a",
+    "gkg_articles": "9f5e24e184883c672af42284262ecdaf2b1614a015d57e1ed8f56befa0e926d2",
+    "mentions": "3cfece0f048d09e3cd12fbe61ea33bc55d4c46028680c64aea673615ec2423b0",
+    "orphan_mentions": "178c0085c9e6253161b63004cea0a7408ad281379589f9c37b3ead900b3b68d0",
+    "quarantine": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "region_documents": "4504c734d064a23294ae77e3325addbe96a6feb98703d99217eaa90bd594bf45",
+    "selected_events": "2e3b52119e9352b0e2b0467ec975871b0bd0cf1a6c84ad77d8cca320c80c69e4"
+  },
+  "manifest_sha256": "8140cb533e88527ef8875b9e9db98dafeab36a242288af4a41989a452f963fa6",
+  "publication_scope": "private_draft",
+  "release_id": "grr-silver-20261128T2300Z-private-v1",
+  "status": "SPARK_SILVER_READBACK_OK",
+  "table_rows": {
+    "documents": 61,
+    "event_documents": 257,
+    "event_regions": 378,
+    "events": 236,
+    "geography": 236,
+    "gkg_articles": 424,
+    "mentions": 906,
+    "orphan_mentions": 649,
+    "quarantine": 0,
+    "region_documents": 120,
+    "selected_events": 236
+  }
+}

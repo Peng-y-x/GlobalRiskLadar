@@ -1,0 +1,250 @@
+{
+  "config_version": "grr.methodology.v1.proposed",
+  "status": "draft_not_frozen",
+  "created_date": "2026-12-07",
+  "basis": "December 1, 2026 parsing/data-quality/scoring handbook; planning defaults require review",
+  "review": {
+    "scoring_owner": null,
+    "validation_owner": null,
+    "approved_at_utc": null,
+    "pre_outcome_checkpoint_commit": null,
+    "proposal_change_audit": "pending"
+  },
+  "time": {
+    "timezone": "UTC",
+    "interval": "[start,end)",
+    "daily_grain": "UTC_calendar_day",
+    "source_fields": {
+      "events": "DATEADDED",
+      "mentions": "MentionTimeDate",
+      "gkg": "DATE"
+    },
+    "available_at_proposal": "max(parsed_source_timestamp,bronze_available_utc)",
+    "historical_availability_caveat": "provider slot is a proxy, not proof of historical first observation",
+    "event_occurrence": "separate from availability; never replace availability",
+    "daily_inclusion": "start <= available_at < end and available_at <= as_of_cutoff",
+    "replay_cutoff_clock": "original_source_timeline",
+    "replay_send_time": "operational_only",
+    "real_publication": "successful_release_publication_time",
+    "retrospective_daily_publication_proposal": "next_day_00:15_UTC_no_earlier_than_latest_included_availability"
+  },
+  "parsing": {
+    "encoding": "UTF-8_strict",
+    "delimiter": "\t",
+    "header": false,
+    "record_terminator": "remove_one_CRLF_or_LF_or_CR_only",
+    "preserve_empty_and_trailing_fields": true,
+    "source_widths": {
+      "events": 61,
+      "mentions": 16,
+      "gkg": 27
+    },
+    "ordered_codebook_mapping_status": "B01_top_level_layouts_verified_against_pinned_official_codebooks; B05_nested_semantics_pending",
+    "identifiers": "strings; retain exact decimal digits and leading-zero CAMEO codes",
+    "required_field_error": "quarantine_record",
+    "optional_field_error": "null_with_field_reason_if_contract_allows",
+    "non_finite_numbers": "invalid"
+  },
+  "identity": {
+    "bronze_file_id": "upstream SHA256(compact UTF-8 JSON [feed,canonical_url,lowercase_manifest_md5])",
+    "bronze_record_id": "upstream SHA256(compact UTF-8 JSON [file_id,archive_member,line_no])",
+    "source_version_key": [
+      "record_id",
+      "input_release_id",
+      "parser_version"
+    ],
+    "analytical_document_proposal": [
+      "source_collection",
+      "source_document_id"
+    ],
+    "document_url_normalization_proposal": "none; preserve exact source identifier",
+    "as_of_selection_proposal": "latest eligible available_at; lexicographically greatest record_id breaks ties",
+    "severity_dedup": "one document per event/window",
+    "tone_dedup": "one document per region/window",
+    "tone_resolution_proposal": "latest eligible document observation; same deterministic tie-break",
+    "mentions_join": "event_id; eligible availability and same UTC feature day",
+    "orphan_mentions": "retain_with_reason; reconcile only in eligible cutoff/vintage"
+  },
+  "geography": {
+    "event_location": "ActionGeo",
+    "country_crosswalk_version": null,
+    "canonical_country_standard_proposal": "ISO_3166_1_alpha_2",
+    "country_crosswalk_status": "pending_source_mapping_and_disputed_code_review",
+    "cell_eligible_action_geo_types": [
+      3,
+      4
+    ],
+    "h3_resolution_proposal": 4,
+    "h3_library_version": null,
+    "h3_id_type": "string",
+    "latitude_range": [
+      -90,
+      90
+    ],
+    "longitude_range": [
+      -180,
+      180
+    ],
+    "zero_coordinates": "not_automatically_missing",
+    "h3_call_order": "latitude_longitude",
+    "geojson_order": "longitude_latitude",
+    "broad_location_policy": "country_only_no_cell"
+  },
+  "features": {
+    "volume": {
+      "symbol": "v",
+      "formula": "conflict_distinct_events / all_distinct_events",
+      "conflict_quadclasses": [
+        3,
+        4
+      ]
+    },
+    "severity": {
+      "symbol": "s",
+      "formula": "sum(distinct_docs_per_event * -Goldstein) / sum(distinct_docs_per_event)",
+      "eligible": "valid_Goldstein_and_at_least_one_eligible_document"
+    },
+    "tone": {
+      "symbol": "t",
+      "formula": "-mean(valid_tone_of_distinct_region_documents)"
+    },
+    "gkg": {
+      "symbol": "g",
+      "formula": "approved_theme_articles / eligible_distinct_articles",
+      "approved_theme_ids": [],
+      "dictionary_sha256": null,
+      "status": "disabled_pending_theme_freeze"
+    },
+    "zero_denominator": "null_with_reason"
+  },
+  "support_proposals": {
+    "country_day": {
+      "events": 20,
+      "documents": 10
+    },
+    "cell_day": {
+      "events": 5,
+      "documents": 3
+    },
+    "gkg_articles_per_region_day": 3,
+    "apply_per_component": true
+  },
+  "baselines": {
+    "lookback_calendar_days": 90,
+    "window": "[d-90,d)",
+    "minimum_valid_days_proposal": 60,
+    "standard_deviation": "sample_ddof_1",
+    "missing_dates": "remain_missing",
+    "z_formula": "(current-mean)/sample_sd",
+    "zero_sd_equal": "z=0_if_equal_within_frozen_tolerance",
+    "zero_sd_different": "null:zero_variance_new_value",
+    "equality_absolute_tolerance_proposal": 1e-12
+  },
+  "persistence": {
+    "days": 7,
+    "require_all_days": true,
+    "condition": "standardized_volume > 2",
+    "raw_formula": "count(condition over d-6 through d)",
+    "standardization": "own_prior_90_calendar_days_excluding_d"
+  },
+  "risk": {
+    "core_components": [
+      "V",
+      "S",
+      "T",
+      "P"
+    ],
+    "gkg_components": [
+      "V",
+      "S",
+      "T",
+      "P",
+      "G"
+    ],
+    "formula": "u=mean(required_z_components); score=100*sigmoid(u)",
+    "missing_component": "null_score_with_reason; do_not_reweight_remaining_components",
+    "meaning": "relative_anomaly_index_not_disruption_probability",
+    "variants": [
+      "core",
+      "gkg",
+      "leave_one_out",
+      "count_only"
+    ],
+    "comparison_variant_details": "pending_Person_3_freeze"
+  },
+  "daily_thresholds": {
+    "window": "[d-365,d)",
+    "quantile": 0.98,
+    "method": "sorted_values[ceil(0.98*n)-1]",
+    "minimum_valid_scores_proposal": 300,
+    "crossing": "score > threshold",
+    "partition_by": [
+      "region_kind",
+      "region_id",
+      "variant",
+      "window_kind"
+    ],
+    "gkg_alerts": "disabled_without_own_eligible_history",
+    "asset_threshold_owner": "Person_3"
+  },
+  "intraday": {
+    "window_kind": "rolling_24h",
+    "window": "[t-24h,t)",
+    "baseline": "same_UTC_quarter_hour_endpoint_on_prior_90_days",
+    "persistence": "last_7_completed_UTC_days",
+    "snapshot": "immutable_and_available_no_later_than_cutoff",
+    "status": "provisional_without_separate_same_slot_calibration",
+    "daily_threshold_reuse": false
+  },
+  "validation_coordination_proposals": {
+    "owner": "Person_3",
+    "traffic_measure": null,
+    "cohort_manifest": null,
+    "h3_radius_km": 150,
+    "distance_decay_km": 50,
+    "exposure_min_cells": 2,
+    "exposure_min_weight_coverage": 0.2,
+    "q7": "trailing_7_calendar_day_mean_including_d",
+    "b90": "prior_90_raw_day_median_excluding_d",
+    "yoy7": "mean_matching_7_calendar_dates_previous_year",
+    "leap_day_mapping": "February_28",
+    "qualifying_day": "q7 < 0.70*b90 and q7 < yoy7; complete_observations_and_positive_references",
+    "confirmation_days": 3,
+    "onset": "first_qualifying_day",
+    "confirmation": "third_qualifying_day",
+    "recovery_valid_nonqualifying_days": 7,
+    "alert_close_valid_nonalert_days": 2,
+    "unknown_days": "break_required_valid_runs",
+    "matching": "one_to_one_earliest_unmatched_alert_available_in_[onset-30d,onset)",
+    "same_day": "concurrent_not_early_warning",
+    "follow_up_days": 30,
+    "censoring_details": "pending_joint_review"
+  },
+  "evaluation_scope": {
+    "primary_start_proposal": "2022-01-01",
+    "primary_end_exclusive_proposal": "2025-01-01",
+    "history_start_proposal": "2020-01-01",
+    "planning_warmup_calendar_days": 552,
+    "actual_eligible_dates": "derive_from_verified_coverage_and_valid_history",
+    "current_november_release": "parser_integration_only_not_historical_alert_evaluation"
+  },
+  "late_data": {
+    "vintages": [
+      "as_published",
+      "restated"
+    ],
+    "original_release": "immutable",
+    "repair": "versioned_dependency_plan_compared_to_full_fixture_recomputation"
+  },
+  "parity": {
+    "keys_and_counts": "exact",
+    "float_absolute_tolerance_proposal": 1e-09,
+    "float_relative_tolerance_proposal": 1e-09,
+    "nulls_and_reasons": "exact"
+  },
+  "release_gate": {
+    "frozen_methodology_required_for_formal_evaluation": true,
+    "synthetic_history": "fixture_only_never_report_as_real_coverage",
+    "draft_contracts": "not_accepted_by_team_until_reviewed"
+  }
+}

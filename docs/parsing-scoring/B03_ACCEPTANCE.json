@@ -1,0 +1,232 @@
+{
+  "scope": "B03 local reference implementation; draft geography; no canonical Silver publication",
+  "checked_date": "2026-12-07",
+  "branch": "parsing-scoring",
+  "existing_tests": 52,
+  "new_b03_tests": 20,
+  "total_tests_passed": 72,
+  "test_command": ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+  "test_log": "artifacts/b03/tests-20261207.log",
+  "versions": {
+    "h3": {
+      "c": "4.5.0",
+      "python": "4.5.1"
+    },
+    "python": "3.12.0",
+    "jsonschema": "4.19.1"
+  },
+  "input_release_id": "gdelt-20261128T2300Z-v1",
+  "input_delta_version": 0,
+  "input_b01_spark_application_id": "application_1788279331828_14645",
+  "b03_execution": "local Windows Python on verified B02 outputs; no new Dataproc job",
+  "input_b02_snapshot_id": "f6673c4249918f8dd508dfa8c6e359d61f440cdcfe394c774eb6da1b1c4169b8",
+  "crosswalk_check": {
+    "excluded_rows": 3,
+    "input_rows": 252,
+    "mapping_rows": 246,
+    "version": "grr.country.geonames.20261207.v1.proposed"
+  },
+  "pilot_run": {
+    "counts": {
+      "cell_assignments": 146,
+      "country_assignments": 232,
+      "distinct_cells": 33,
+      "distinct_countries": 20,
+      "geography_rows": 236,
+      "overlapping_diagnostics": {
+        "invalid_coordinates": 0,
+        "missing_coordinates": 4,
+        "missing_country": 4,
+        "missing_feature_id": 4,
+        "unknown_country": 4
+      },
+      "primary_status_counts": {
+        "cell_eligible": 146,
+        "country_only": 86,
+        "missing_location": 4
+      },
+      "region_document_rows": 120,
+      "selected_events": 236,
+      "unmapped_source_codes": {}
+    },
+    "snapshot_id": "ea2bebf6123ba751ef820e393c6a81f6971a387a42345e3c99bd2ebcce3b6809",
+    "status": "B03_REFERENCE_COMPLETE_NOT_SILVER_PUBLICATION"
+  },
+  "pilot_readback": {
+    "counts": {
+      "cell_assignments": 146,
+      "country_assignments": 232,
+      "distinct_cells": 33,
+      "distinct_countries": 20,
+      "geography_rows": 236,
+      "overlapping_diagnostics": {
+        "invalid_coordinates": 0,
+        "missing_coordinates": 4,
+        "missing_country": 4,
+        "missing_feature_id": 4,
+        "unknown_country": 4
+      },
+      "primary_status_counts": {
+        "cell_eligible": 146,
+        "country_only": 86,
+        "missing_location": 4
+      },
+      "region_document_rows": 120,
+      "selected_events": 236,
+      "unmapped_source_codes": {}
+    },
+    "json_schema_validated": true,
+    "person3_shared_site_check": "pending",
+    "snapshot_id": "ea2bebf6123ba751ef820e393c6a81f6971a387a42345e3c99bd2ebcce3b6809",
+    "status": "B03_READBACK_OK"
+  },
+  "fixture_run": {
+    "counts": {
+      "cell_assignments": 9,
+      "country_assignments": 11,
+      "distinct_cells": 6,
+      "distinct_countries": 3,
+      "geography_rows": 15,
+      "overlapping_diagnostics": {
+        "invalid_coordinates": 1,
+        "missing_coordinates": 2,
+        "missing_country": 1,
+        "missing_feature_id": 2,
+        "unknown_country": 4
+      },
+      "primary_status_counts": {
+        "cell_eligible": 6,
+        "country_only": 4,
+        "invalid_coordinates": 1,
+        "missing_location": 1,
+        "unknown_country": 3
+      },
+      "region_document_rows": 0,
+      "selected_events": 15,
+      "unmapped_source_codes": {
+        "KV": 1,
+        "NT": 1,
+        "ZZ": 1
+      }
+    },
+    "snapshot_id": "307f9c09410db1ebb9f1f30aa1a78d59a942a6c10ca2de7c49c13e5ef95d0414",
+    "status": "B03_REFERENCE_COMPLETE_NOT_SILVER_PUBLICATION"
+  },
+  "fixture_readback": {
+    "counts": {
+      "cell_assignments": 9,
+      "country_assignments": 11,
+      "distinct_cells": 6,
+      "distinct_countries": 3,
+      "geography_rows": 15,
+      "overlapping_diagnostics": {
+        "invalid_coordinates": 1,
+        "missing_coordinates": 2,
+        "missing_country": 1,
+        "missing_feature_id": 2,
+        "unknown_country": 4
+      },
+      "primary_status_counts": {
+        "cell_eligible": 6,
+        "country_only": 4,
+        "invalid_coordinates": 1,
+        "missing_location": 1,
+        "unknown_country": 3
+      },
+      "region_document_rows": 0,
+      "selected_events": 15,
+      "unmapped_source_codes": {
+        "KV": 1,
+        "NT": 1,
+        "ZZ": 1
+      }
+    },
+    "json_schema_validated": true,
+    "person3_shared_site_check": "pending",
+    "snapshot_id": "307f9c09410db1ebb9f1f30aa1a78d59a942a6c10ca2de7c49c13e5ef95d0414",
+    "status": "B03_READBACK_OK"
+  },
+  "independent_precision_country_count_check": true,
+  "independent_region_document_set_check": true,
+  "code_and_schema_sha256": {
+    "src/grr/transform/geography.py": "6dd5c2d9a4408040d87f4af7b5868442946b672c696760854cd5d4c183630bf4",
+    "scripts/normalize_geography.py": "0aaaa4b2dcda36cd41963662af27caba1a6d55dc6e416b1643487273702665ca",
+    "scripts/build_country_crosswalk.py": "81978303d6c0a68529ab4ff51ffd94359d5f412826f1ef9046f41b360bb155de",
+    "tests/test_geography.py": "abba4de4c60fe58a843b0dec834855a63c74a31813b1ecdc9463e24f72bd160d",
+    "contracts/parsing-scoring/event_geography.schema.json": "a7594984757632c5bbc17871c09596514c728c5e811b7fc25141a6828052e430",
+    "contracts/parsing-scoring/event_regions.schema.json": "c2f22bcc653c6f127d93a853ff4591ad75cb42a57637444c5ef27360141a1db4",
+    "requirements-geo.txt": "510fc2c5c3586c39cf8e73340998e2367a046f76d1a806db84ea7df5abda1dd7"
+  },
+  "country_source_sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+  "policy_sha256": "a91d8b01b4ab0d8e6cb2ca434081cda0aee1d37169cac99e2cce283ae327fbe2",
+  "commands": [
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\build_country_crosswalk.py",
+      "--source",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\configs\\geo\\sources\\geonames-countryInfo-20261207.txt",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\configs\\geo\\fips-to-iso.v1.proposed.json",
+      "--check"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\normalize_geography.py",
+      "--input-b02",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b02\\pilot-20261207",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\pilot-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\normalize_geography.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\pilot-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\select_as_of.py",
+      "--events",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\tests\\fixtures\\b03\\events.jsonl",
+      "--mentions",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\tests\\fixtures\\b03\\mentions.jsonl",
+      "--start",
+      "2026-11-28T00:00:00Z",
+      "--end",
+      "2026-11-29T00:00:00Z",
+      "--cutoff",
+      "2026-11-29T00:00:00Z",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\fixture-b02-20261207"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\normalize_geography.py",
+      "--input-b02",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\fixture-b02-20261207",
+      "--output",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\fixture-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ],
+    [
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\.venv\\Scripts\\python.exe",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\scripts\\normalize_geography.py",
+      "--verify",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\artifacts\\b03\\fixture-20261207",
+      "--schemas",
+      "C:\\Users\\HP\\Downloads\\GlobalRiskLadar-Person2\\contracts\\parsing-scoring"
+    ]
+  ],
+  "remaining": [
+    "Person 3 resolution/convention agreement",
+    "Person 3 shared site crosscheck",
+    "Explicit historical/disputed country exceptions if required",
+    "P02/P04 freeze",
+    "B04 Silver publication"
+  ]
+}

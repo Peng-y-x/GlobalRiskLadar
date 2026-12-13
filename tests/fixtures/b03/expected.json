@@ -1,0 +1,15 @@
+{
+  "data_mode": "fixture",
+  "selected_events": 15,
+  "geography_rows": 15,
+  "country_assignments": 11,
+  "cell_assignments": 9,
+  "primary_status_counts": {
+    "cell_eligible": 6,
+    "country_only": 4,
+    "invalid_coordinates": 1,
+    "unknown_country": 3,
+    "missing_location": 1
+  },
+  "note": "Unknown/unapproved countries can still have a valid local cell; no country is inferred from actor nationality or coordinates."
+}

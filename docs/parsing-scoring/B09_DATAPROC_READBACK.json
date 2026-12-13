@@ -1,0 +1,150 @@
+{
+  "alerts_enabled": false,
+  "application_id": "application_1788279331828_14684",
+  "candidate_sha256": "52cdf202204c4941109d1f93260d306abd655308f46e39231df99c314061be34",
+  "files_checked": 61,
+  "manifest_sha256": "22ac4229659cf261513423b302fa103c390c1cbb41df9e78a6682661b93573b1",
+  "publication_scope": "private_reference",
+  "release_id": "grr-b09-20261128-private-v1",
+  "spark_version": "3.5.3",
+  "status": "B09_PRIVATE_RELEASE_READY",
+  "tables": [
+    {
+      "case": "real",
+      "dataset": "region_features",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 53,
+      "schema_checked": true
+    },
+    {
+      "case": "real",
+      "dataset": "baselines",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day",
+        "component"
+      ],
+      "rows": 265,
+      "schema_checked": true
+    },
+    {
+      "case": "real",
+      "dataset": "risk_scores",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day",
+        "variant"
+      ],
+      "rows": 106,
+      "schema_checked": true
+    },
+    {
+      "case": "real",
+      "dataset": "variant_comparison",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 53,
+      "schema_checked": true
+    },
+    {
+      "case": "fixture",
+      "dataset": "region_features",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 20,
+      "schema_checked": true
+    },
+    {
+      "case": "fixture",
+      "dataset": "baselines",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day",
+        "component"
+      ],
+      "rows": 100,
+      "schema_checked": true
+    },
+    {
+      "case": "fixture",
+      "dataset": "risk_scores",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day",
+        "variant"
+      ],
+      "rows": 40,
+      "schema_checked": true
+    },
+    {
+      "case": "fixture",
+      "dataset": "variant_comparison",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 20,
+      "schema_checked": true
+    },
+    {
+      "case": "handbook",
+      "dataset": "region_features",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 1,
+      "schema_checked": true
+    },
+    {
+      "case": "shared-document",
+      "dataset": "region_features",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 1,
+      "schema_checked": true
+    },
+    {
+      "case": "golden",
+      "dataset": "risk_scores",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day",
+        "variant"
+      ],
+      "rows": 8,
+      "schema_checked": true
+    },
+    {
+      "case": "real",
+      "dataset": "gkg_coverage",
+      "keys": [
+        "region_kind",
+        "region_id",
+        "feature_day"
+      ],
+      "rows": 334,
+      "schema_checked": true
+    }
+  ]
+}

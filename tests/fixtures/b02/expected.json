@@ -1,0 +1,35 @@
+{
+  "data_mode": "fixture",
+  "start": "2026-11-28T00:00:00Z",
+  "end": "2026-11-29T00:00:00Z",
+  "cutoff": "2026-11-28T23:10:00Z",
+  "counts": {
+    "selected_events": 2,
+    "window_mentions": 5,
+    "matched_mentions": 4,
+    "orphan_mentions": 1,
+    "event_documents": 3,
+    "distinct_documents": 2
+  },
+  "event_ids": [
+    "1",
+    "2"
+  ],
+  "selected_goldstein": {
+    "1": -8,
+    "2": -2
+  },
+  "resolved_document_tone": {
+    "fixture://doc-A": -8,
+    "fixture://doc-B": -6
+  },
+  "illustrative_document_weighted_severity": 6,
+  "illustrative_negative_document_tone": 7,
+  "orphan_event_ids": [
+    "99"
+  ],
+  "orphan_reason": "no_eligible_event_at_cutoff",
+  "source_events": 3,
+  "source_mentions": 6,
+  "future_mentions_excluded": 1
+}

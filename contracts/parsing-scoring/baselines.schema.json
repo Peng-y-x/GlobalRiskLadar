@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "grr.baselines.v1.proposed",
+  "description": "Prior-only calendar baseline for one component; utc_slot is required for rolling snapshots and null for daily rows. Draft; not a frozen producer/consumer agreement.",
+  "x-status": "draft",
+  "x-primary-key": [
+    "region_kind",
+    "region_id",
+    "component",
+    "window_end",
+    "window_kind",
+    "variant",
+    "vintage",
+    "baseline_version",
+    "release_id"
+  ],
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "grr.baselines.v1.proposed"
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "data_mode": {
+      "type": "string",
+      "enum": [
+        "fixture",
+        "real",
+        "replay"
+      ]
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "region_kind": {
+      "type": "string",
+      "enum": [
+        "country",
+        "h3"
+      ]
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "geo_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_day": {
+      "type": "string",
+      "format": "date"
+    },
+    "window_kind": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "rolling_24h"
+      ]
+    },
+    "window_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "window_end": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "as_of_cutoff": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "latest_input_available_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "available_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vintage": {
+      "type": "string",
+      "enum": [
+        "as_published",
+        "restated"
+      ]
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "component": {
+      "type": "string",
+      "enum": [
+        "V",
+        "S",
+        "T",
+        "P",
+        "G"
+      ]
+    },
+    "history_start": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "history_end_exclusive": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|\\+00:00)$"
+    },
+    "valid_days": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "required_valid_days": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "mean": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sample_sd": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "current_raw": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "z_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "quality_reasons": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "utc_slot": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):(00|15|30|45)$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_id",
+    "run_id",
+    "data_mode",
+    "config_sha256",
+    "region_kind",
+    "region_id",
+    "geo_version",
+    "feature_day",
+    "window_kind",
+    "window_start",
+    "window_end",
+    "as_of_cutoff",
+    "latest_input_available_at",
+    "available_at",
+    "variant",
+    "vintage",
+    "model_version",
+    "baseline_version",
+    "component",
+    "history_start",
+    "history_end_exclusive",
+    "valid_days",
+    "required_valid_days",
+    "mean",
+    "sample_sd",
+    "current_raw",
+    "z_value",
+    "quality_reasons",
+    "utc_slot"
+  ],
+  "additionalProperties": false
+}

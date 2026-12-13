@@ -1,0 +1,833 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "B08 risk/threshold reference (draft)",
+  "x-status": "draft_not_frozen",
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "properties": {
+        "baseline": {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "const": "grr.baseline_reference.v1.b07.proposed"
+            },
+            "baseline_id": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "region_kind": {
+              "enum": [
+                "country",
+                "cell"
+              ]
+            },
+            "region_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "region_key": {
+              "type": "string",
+              "minLength": 1
+            },
+            "feature_day": {
+              "type": "string",
+              "format": "date"
+            },
+            "component": {
+              "enum": [
+                "V",
+                "S",
+                "T",
+                "P",
+                "G"
+              ]
+            },
+            "data_mode": {
+              "enum": [
+                "fixture",
+                "real",
+                "replay"
+              ]
+            },
+            "as_of_cutoff": {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "(Z|\\+00:00)$"
+            },
+            "source_feature_id": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "source_observation_id": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "baseline_policy_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "methodology_status": {
+              "const": "draft_not_frozen"
+            },
+            "scoring_enabled": {
+              "const": false
+            },
+            "history_start": {
+              "type": "string",
+              "format": "date"
+            },
+            "history_end_exclusive": {
+              "type": "string",
+              "format": "date"
+            },
+            "observed_history_days": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_calendar_days": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ineligible_history_days": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "required_valid_days": {
+              "const": 60
+            },
+            "current_raw": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "current_support_eligible": {
+              "type": "boolean"
+            },
+            "valid_history_days": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "valid_history_observation_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "persistence_volume_observation_ids": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "persistence_volume_z_values": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "valid_days": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mean": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sample_sd": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "z_value": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "quality_reasons": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "schema_version",
+            "baseline_id",
+            "region_kind",
+            "region_id",
+            "region_key",
+            "feature_day",
+            "component",
+            "data_mode",
+            "as_of_cutoff",
+            "source_feature_id",
+            "source_observation_id",
+            "baseline_policy_sha256",
+            "methodology_status",
+            "scoring_enabled",
+            "history_start",
+            "history_end_exclusive",
+            "observed_history_days",
+            "missing_calendar_days",
+            "ineligible_history_days",
+            "required_valid_days",
+            "current_raw",
+            "current_support_eligible",
+            "valid_history_days",
+            "valid_history_observation_ids",
+            "persistence_volume_observation_ids",
+            "persistence_volume_z_values",
+            "valid_days",
+            "mean",
+            "sample_sd",
+            "z_value",
+            "quality_reasons"
+          ],
+          "additionalProperties": false
+        },
+        "support": {
+          "type": "object",
+          "properties": {
+            "event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tone_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "gkg_article_count": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "event_count",
+            "document_count",
+            "severity_event_count",
+            "severity_document_count",
+            "tone_document_count",
+            "gkg_article_count"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "baseline",
+        "support"
+      ],
+      "additionalProperties": false
+    },
+    "score": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "grr.risk_reference.v1.b08.proposed"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "region_kind": {
+          "enum": [
+            "country",
+            "cell"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "feature_day": {
+          "type": "string",
+          "format": "date"
+        },
+        "window_kind": {
+          "const": "daily"
+        },
+        "variant": {
+          "enum": [
+            "core",
+            "gkg"
+          ]
+        },
+        "model_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "as_of_cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "source_feature_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_observation_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "risk_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "baseline_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "required_components": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "component_mask": {
+          "type": "string",
+          "pattern": "^[01]{4,5}$"
+        },
+        "missing_components": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "drivers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "component": {
+                "enum": [
+                  "V",
+                  "S",
+                  "T",
+                  "P",
+                  "G"
+                ]
+              },
+              "z_value": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "contribution_to_u": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "baseline_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "current_raw": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "valid_baseline_days": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "required_baseline_days": {
+                "const": 60
+              },
+              "current_support_eligible": {
+                "type": "boolean"
+              },
+              "quality_reasons": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "component",
+              "z_value",
+              "contribution_to_u",
+              "baseline_id",
+              "current_raw",
+              "valid_baseline_days",
+              "required_baseline_days",
+              "current_support_eligible",
+              "quality_reasons"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "support": {
+          "type": "object",
+          "properties": {
+            "event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "severity_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tone_document_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "gkg_article_count": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "event_count",
+            "document_count",
+            "severity_event_count",
+            "severity_document_count",
+            "tone_document_count",
+            "gkg_article_count"
+          ],
+          "additionalProperties": false
+        },
+        "u": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_status": {
+          "enum": [
+            "reference_available",
+            "missing_required_components"
+          ]
+        },
+        "methodology_status": {
+          "const": "draft_not_frozen"
+        },
+        "alerts_enabled": {
+          "const": false
+        },
+        "score_meaning": {
+          "const": "relative_anomaly_index_not_disruption_probability"
+        },
+        "quality_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "raw_score_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "threshold_history_start": {
+          "type": "string",
+          "format": "date"
+        },
+        "threshold_history_end_exclusive": {
+          "type": "string",
+          "format": "date"
+        },
+        "threshold_observed_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "threshold_missing_calendar_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "threshold_ineligible_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "threshold_valid_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "threshold_required_days": {
+          "const": 300
+        },
+        "threshold_order_statistic_rank": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "threshold_status": {
+          "enum": [
+            "reference_available",
+            "insufficient_threshold_history"
+          ]
+        },
+        "threshold_history_days": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "threshold_history_raw_score_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "reference_crossing": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "data_mode",
+        "region_kind",
+        "region_id",
+        "region_key",
+        "feature_day",
+        "window_kind",
+        "variant",
+        "model_version",
+        "as_of_cutoff",
+        "source_feature_id",
+        "source_observation_id",
+        "risk_policy_sha256",
+        "baseline_policy_sha256",
+        "required_components",
+        "component_mask",
+        "missing_components",
+        "drivers",
+        "support",
+        "u",
+        "score",
+        "score_status",
+        "methodology_status",
+        "alerts_enabled",
+        "score_meaning",
+        "quality_reasons",
+        "raw_score_id",
+        "threshold_history_start",
+        "threshold_history_end_exclusive",
+        "threshold_observed_days",
+        "threshold_missing_calendar_days",
+        "threshold_ineligible_days",
+        "threshold_valid_days",
+        "threshold_required_days",
+        "threshold_order_statistic_rank",
+        "threshold",
+        "threshold_status",
+        "threshold_history_days",
+        "threshold_history_raw_score_ids",
+        "reference_crossing",
+        "score_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "context": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "grr.risk_reference.v1.b08.proposed"
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "end": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "(Z|\\+00:00)$"
+        },
+        "data_mode": {
+          "enum": [
+            "fixture",
+            "real",
+            "replay"
+          ]
+        },
+        "risk_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "baseline_policy_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "methodology_status": {
+          "const": "draft_not_frozen"
+        },
+        "alerts_enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "version",
+        "start",
+        "end",
+        "cutoff",
+        "data_mode",
+        "risk_policy_sha256",
+        "baseline_policy_sha256",
+        "methodology_status",
+        "alerts_enabled"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "scores": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/score"
+      }
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "input_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_baseline_versions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "replay_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "after_cutoff_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "after_query_day_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_feature_versions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "score_rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "numeric_scores": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "numeric_thresholds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reference_crossings": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "score_rows_by_variant": {
+          "type": "object",
+          "properties": {
+            "core": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "gkg": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "core",
+            "gkg"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "input_rows",
+        "source_baseline_versions",
+        "replay_rows",
+        "after_cutoff_rows",
+        "after_query_day_rows",
+        "source_feature_versions",
+        "score_rows",
+        "numeric_scores",
+        "numeric_thresholds",
+        "reference_crossings",
+        "score_rows_by_variant"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "context",
+    "snapshot_id",
+    "scores",
+    "counts"
+  ],
+  "additionalProperties": false
+}

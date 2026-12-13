@@ -1,0 +1,42 @@
+{
+  "status": "pending_Person_3_review",
+  "proposed_resolution": 4,
+  "h3_versions": {
+    "c": "4.5.0",
+    "python": "4.5.1"
+  },
+  "conventions": {
+    "source": "ActionGeo only",
+    "coordinates": "WGS84 latitude,longitude degrees",
+    "geojson": "longitude,latitude",
+    "missing_feature_id": "diagnostic only for valid type 3/4",
+    "unknown_country": "no country inference; valid local H3 independent"
+  },
+  "country_exceptions_approved": [],
+  "excluded_crosswalk_candidates": {
+    "KV": {
+      "source_candidate": "XK",
+      "country_name": "Kosovo",
+      "reason": "nonstandard_ISO_code_requires_owner_review"
+    },
+    "NT": {
+      "source_candidate": "AN",
+      "country_name": "Netherlands Antilles",
+      "reason": "retired_ISO_code"
+    },
+    "YI": {
+      "source_candidate": "CS",
+      "country_name": "Serbia and Montenegro",
+      "reason": "retired_ISO_code"
+    }
+  },
+  "pilot_unmapped_source_codes": {},
+  "shared_site_fixtures_received": false,
+  "official_reference_tests_passed": true,
+  "files": [
+    "configs/geo/geography.v1.proposed.json",
+    "configs/geo/fips-to-iso.v1.proposed.json",
+    "tests/fixtures/b03/cases.json",
+    "docs/parsing-scoring/B03_GEOGRAPHY.md"
+  ]
+}

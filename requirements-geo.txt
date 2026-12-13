@@ -1,0 +1,2 @@
+# B03 H3 runtime; Python >= 3.10. JSON Schema is a validation dependency already used by B01/B02.
+h3==4.5.1
