@@ -16,8 +16,8 @@ Use [the read-only replay audit](HANDOFF.md) for the saved output. Events offset
 
 ## Shared A09 recovery on YARN
 
-The [current Kafka guide](KAFKA.md) covers the shared endpoint, isolated replay topics, checkpoints, startup and incident evidence. Published 2024 releases and the earlier private fixtures remain unchanged. Shared PostgreSQL is still pending.
+The [current Kafka guide](KAFKA.md) covers the shared endpoint, isolated replay topics, checkpoints, startup and incident evidence. Published 2024 releases and the earlier private fixtures remain unchanged. The [December 13 review](../docs/handoffs/person1-2026-12-13.md) covers the shared PostgreSQL catalog and the isolated interruption test.
 
 Person 1 uses a fresh run ID with the owner scripts. Person 2 reads the named replay and compares batch and replay results at identical availability cutoffs. Person 4 records rates, backlog, stage times and publication behavior. Only the owner can inject duplicate messages, and the deliberate post-merge failure is limited to replay. The read-only validation command for everyone is `python3 role_a/shared_yarn.py --source replay-a09` from the repository root. Use a different user-owned query name for an independent reread while the records remain available.
 
-For I03, interrupt publication in a disposable schema and verify that readers keep seeing the previous complete version until the next validation passes. Record the owner, command, UTC times, application IDs, expected and observed results, and any unresolved gap.
+For I03, rerun `bash role_a/db_acceptance.sh drill` in a disposable instance to verify stable reads and recovery. Record the owner, command, UTC times, application IDs, expected and observed results, and any unresolved gap.
