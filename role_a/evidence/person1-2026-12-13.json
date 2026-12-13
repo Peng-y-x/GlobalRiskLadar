@@ -1,0 +1,219 @@
+{
+  "project": "Peng-y-x/GlobalRiskLadar",
+  "integration_base": "a84008256a66874f9d67d3fbf15fc7c2631d2d19",
+  "owner": "Person 1",
+  "observed_utc_date": "2026-12-13",
+  "database": {
+    "server": "PostgreSQL 17.6",
+    "transport": "Unix socket, peer authentication and explicit user maps",
+    "tcp_listeners": false,
+    "migrations": [
+      1,
+      2
+    ],
+    "repeat_apply_exit": 0,
+    "release": "formal-2024-22yH5g",
+    "read_only_view": "serving.bronze_catalog",
+    "accepted_rows": 452939604,
+    "catalog_row_count": 1,
+    "account_read_write_rollback": [
+      "P1"
+    ],
+    "mapped_roles_checked": 4,
+    "role_test": "Operator SET LOCAL ROLE, own schema write rolled back, no cross-schema CREATE and no serving or validation updates",
+    "other_account_confirmation_pending": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "shared_dashboard_pointer_advanced": false,
+    "observed": [
+      "PG_SHARED_OK|17.6|t|2|1",
+      "SHARED_ROLES_OK mapped=4 role_checks=4 shared_write=denied",
+      "grr_p1|formal-2024-22yH5g|452939604|CLOSED_WITH_EXCLUSIONS",
+      "WRITE_OK|1",
+      "ROLLBACK_OK",
+      "READER_ONLY"
+    ]
+  },
+  "publication_drill": {
+    "mode": "isolated PostgreSQL instance, disposable fixture",
+    "started": "2026-12-13T14:26:18Z",
+    "ended": "2026-12-13T14:26:21Z",
+    "fault": "terminate publisher during an open transaction after pointer change",
+    "expected_prior": "before",
+    "expected_next": "after",
+    "reads_during_transaction": 3,
+    "prior_visible_before_and_after_abort": true,
+    "unvalidated_denied": true,
+    "retry_visible": "after",
+    "output": "I03_PG_OK unvalidated=denied reads_during=3 interruption=before retry=after"
+  },
+  "bronze_drill": {
+    "started": "2026-12-13T14:29:03.411406+00:00",
+    "ended": "2026-12-13T14:29:03.530177+00:00",
+    "mode": "local fixture",
+    "delta_rs": "0.25.5",
+    "pyarrow": "16.1.0",
+    "expired_and_stale_token": "rejected",
+    "conflicts": "rejected",
+    "repeated_input": 20,
+    "unique": 15,
+    "outcomes": [
+      {
+        "scenario": "clean",
+        "rows": 15,
+        "version": 0,
+        "hash": "050df3e7a3f6375365b1ff4e30aa20a43cb89c8486dafa552ac18e628567f80b"
+      },
+      {
+        "scenario": "before",
+        "rows": 15,
+        "version": 0,
+        "hash": "050df3e7a3f6375365b1ff4e30aa20a43cb89c8486dafa552ac18e628567f80b"
+      },
+      {
+        "scenario": "after",
+        "rows": 15,
+        "version": 0,
+        "hash": "050df3e7a3f6375365b1ff4e30aa20a43cb89c8486dafa552ac18e628567f80b"
+      }
+    ]
+  },
+  "shared_recovery": {
+    "observed_utc_date": "2026-12-12",
+    "reference": "role_a/KAFKA.md",
+    "input": "replay-a09",
+    "applications": [
+      "application_1788279331828_16427",
+      "application_1788279331828_16428",
+      "application_1788279331828_16429"
+    ],
+    "checkpoint": "/user/yp2933_nyu_edu/global-risk-radar/shared-v2/replay-a09/events-mentions/recovery-v3/checkpoint",
+    "expected_and_verified": {
+      "offsets": 110,
+      "canonical": 100,
+      "duplicates": 10,
+      "quarantined": 0,
+      "last_checkpoint_batch": 0
+    }
+  },
+  "late_repair": {
+    "data_mode": "fixture",
+    "full_cells": 9600,
+    "targeted_recomputed_cells": 2042,
+    "changed_cells": 746,
+    "changed_valid_later_core_thresholds": 52,
+    "unchanged_earlier_cells": 4800,
+    "original_files_unchanged": true,
+    "exact_full_targeted_parity": true,
+    "original_manifest_sha256": "0bd15735c8572930542539525c86fdbd0461af0cb2ccc4ef587fc018caf8517f",
+    "restated_manifest_sha256": "83f3d60b205e187512a77f4fcc7a78592ad1018886593139bbb959568c145c15",
+    "alerts_enabled": false
+  },
+  "tests": {
+    "role_a": 12,
+    "person2": {
+      "as_of": 21,
+      "repair": 17,
+      "intraday": 29,
+      "shared_kafka_v2_config": 4,
+      "shared_v2_health": 3,
+      "historical_recovery": 5
+    },
+    "person3": 15,
+    "h3_separate_profiles": [
+      "4.5.1",
+      "4.3.1"
+    ]
+  },
+  "scope": {
+    "releases": 1189,
+    "rows": 452939604,
+    "source_zips": 201743,
+    "parts": 9116,
+    "parquet_bytes": 179426353662,
+    "rejected": 0,
+    "excluded_warmup_dates": 3,
+    "full_2020_2024": false,
+    "proof": "role_a/formal/closeout/summary.json"
+  },
+  "backup": {
+    "source": "NYU HDFS formal-2024-22yH5g",
+    "destination": "Dataproc master owner home, global-risk-radar/closeout-p1-CK0UUF/bronze-v0",
+    "same_cluster": true,
+    "started_utc": "2026-12-13T14:21:12Z",
+    "completed_utc": "2026-12-13T14:53:09.247407Z",
+    "status": "SNAPSHOT_OK",
+    "copied_files": 17439,
+    "parquet_bytes": 179426353662,
+    "parts": 9116,
+    "releases": 1189,
+    "rows": 452939604,
+    "zips": 201743,
+    "receipts_sha256": "b1cf5d6ed972b9aa20804d6b3b82ef10872223a08caf19d836237faf11b32fd8",
+    "checks": "Reopened file SHA-256 vs HDFS stream, Delta v0 actions, sizes, row counts from footers, source receipts and ZIP counts",
+    "recheck_started_utc": "2026-12-13T17:16:30Z",
+    "recheck_completed_utc": "2026-12-13T17:17:14Z",
+    "command": "GRR_SAMPLE_RESTORE=1 bash role_a/recheck_owner.sh",
+    "observed": [
+      "SEAL_OK",
+      "PAYLOAD_OK core 20240325 508782",
+      "PAYLOAD_OK gkg 20240325 151247"
+    ],
+    "payload_hash_scope": "Only 2024-03-25 UTC, both source families, 660029 rows"
+  },
+  "capacity": {
+    "census_sha256": "dedc35e6abd5c9175c6b64cf5e64611ec0706742613183d2bd08e4106dae82f2",
+    "scope_utc": [
+      "2020-01-01",
+      "2025-01-01"
+    ],
+    "core_files_listed": 344050,
+    "core_missing": 6734,
+    "core_zip_bytes": 36162343757,
+    "frozen_core_listed_bytes": 17903040368,
+    "observed_core_bronze_bytes": 42880471291,
+    "p2_observed_core_silver_gib": 234.67,
+    "p2_observed_gkg_silver_gib": 152.54,
+    "p2_free_gib_at_recheck": 86.75,
+    "p1_hdfs_remaining_gib_preflight": 331.3,
+    "p1_home_free_tib_preflight": 1.3,
+    "core_full_bronze_estimate_gib": 80.67,
+    "additional_core_silver_estimate_gib": 239.34,
+    "basis": "Scale observed core storage by listed ZIP bytes. Preflight only. No allocation or acquisition."
+  },
+  "doctor": {
+    "completed_utc": "2026-12-13T17:15:48Z",
+    "profile": "cluster",
+    "member": 1,
+    "exit": 0,
+    "platform": "Linux x86_64",
+    "python": "3.11.14",
+    "numpy": "1.26.4",
+    "pyarrow": "16.1.0",
+    "spark": "3.5.3",
+    "scala": "2.12.18",
+    "java": "11.0.30",
+    "postgres": "17.6",
+    "free_disk_bytes": 1151342612480,
+    "verified_pilot_jars": 6,
+    "verified_team_jars": 4,
+    "cluster_compatible": true,
+    "fixture_compatible": true,
+    "postgres_transport": "unix-peer",
+    "shared_checks": {
+      "kafka_team_bundle": "ok",
+      "postgres_peer": "ok",
+      "kafka_three_tls": "ok",
+      "hdfs_write_rename_read": "ok"
+    }
+  },
+  "live_observation": {
+    "observed_utc": "2026-12-13T17:18:01Z",
+    "source_slot": "20261213171500",
+    "producer": "LIVE_ACK 20261213171500 2386 0",
+    "publisher": "PUBLISHED_V2 20261213171500 2386 122",
+    "scope": "Events and Mentions"
+  }
+}
