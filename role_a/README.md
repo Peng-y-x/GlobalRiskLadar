@@ -64,10 +64,10 @@ bash "$SRC/db_drill.sh" > "$WORK/postgres.log" 2>&1
 
 The YARN drill packages the course Kafka distribution for heterogeneous workers, starts a loopback-only KRaft broker on one executor, sends 100 verified historical rows plus 10 duplicates, and launches separate Spark processes. One stops after the Delta merge. Its successor uses the same HDFS checkpoint. A third process reads the Delta tables and reconciles the precise partition offsets and payload hashes. If a one-slot live capture exists, the same broker also receives it on separate topics. This exercise validates persistent HDFS state while the broker remains private to the drill.
 
-The SQL migration defines group roles, four development schemas, versioned release metadata and a transactional publication function. The PostgreSQL test creates a disposable socket-only instance, reapplies the migration, tests four role-based reversible writes, refuses a reader write, interrupts a publisher transaction, checks the previous active release from another connection, then publishes the validated release. Its roles simulate account classes. A shared deployment needs a team-approved PostgreSQL endpoint, TLS CA/hostname, a migrator authorized to create the named objects and memberships assigned to real course principals. Never put credentials in the repository. Keep `sslmode=verify-full` for shared TLS connections.
+The SQL migration defines group roles, four development schemas, versioned release metadata and a transactional publication function. The PostgreSQL test creates a disposable socket-only instance, reapplies the migration, tests four role-based reversible writes, refuses a reader write, interrupts a publisher transaction, checks the previous active release from another connection, then publishes the validated release. Its roles simulate account classes. The current deployment uses the [second migration](002_team.sql) and a peer-authenticated Unix socket. See [the P1 handoff](../docs/handoffs/person1-2026-12-13.md) for user verification, operator checks and snapshot recovery.
 
 ## Outstanding team acceptance
 
-- Collect peer application IDs and results in [the access matrix](access-matrix.csv). Permissions were checked from the owner account.
-- Confirm service access, a clean-machine setup and a joint restart and publication test. The recorded snapshot can be evaluated independently.
-- Preserve the exclusions and document any scope amendments. A full restore of the formal archive remains unverified.
+- Record actual P2–4 database logins separately from role simulations in [the access matrix](access-matrix.csv).
+- Have P4 reproduce setup and review publication behavior with P2 using the saved evidence.
+- Keep the verified backup and its [receipt digest](evidence/person1-2026-12-13.json). Preserve the exclusions and document scope decisions before expanding coverage.
