@@ -1,0 +1,62 @@
+{
+  "assets_with_exposure_2024": 1,
+  "assets_with_numeric_overlap": 21,
+  "assets_with_threshold_2024": 0,
+  "cohort_assets": 48,
+  "cohort_pairs": 2129,
+  "cohort_unique_cells": 1770,
+  "comparisons": "not estimable: count-only and leave-one-out variants not supplied; GKG scores disabled",
+  "disruptions_2024": 41,
+  "evaluable_disruptions": 0,
+  "h3_version": "4.3.1",
+  "matches": 0,
+  "max_prior_valid_days_2024": 217,
+  "model_versions": [
+    "grr.core.v1.proposed"
+  ],
+  "numeric_counts_by_month": {
+    "2022-11": 1527,
+    "2022-12": 5439,
+    "2023-01": 3379,
+    "2023-02": 5546,
+    "2023-03": 1734,
+    "2023-04": 2481,
+    "2023-08": 1678,
+    "2023-09": 4522,
+    "2023-10": 4068,
+    "2023-11": 206,
+    "2023-12": 3989,
+    "2024-01": 5969,
+    "2024-02": 7640,
+    "2024-03": 8742,
+    "2024-04": 8539,
+    "2024-05": 8637,
+    "2024-06": 8298,
+    "2024-07": 6206,
+    "2024-08": 7724,
+    "2024-09": 5326,
+    "2024-10": 7460,
+    "2024-11": 7266,
+    "2024-12": 5733
+  },
+  "overlapping_cohort_cells": 23,
+  "primary_asset_days": 17568,
+  "primary_days_any_numeric_cells": 5694,
+  "primary_exposure_eligible_days": 218,
+  "primary_joint_eligible_days": 0,
+  "primary_threshold_eligible_days": 0,
+  "reference_alerts": 0,
+  "source_cells": 382,
+  "source_limitation": "numeric-only retrospective cell export; missing/unexported cell-days unknown; no actual historical publication time; formal alerts disabled",
+  "source_rows": 122109,
+  "source_run_ids": [
+    "grr-history-recovery.BaVrMsfj"
+  ],
+  "source_status": "draft_not_frozen",
+  "support_status_2024": {
+    "eligible": 218,
+    "fewer_than_two_cells": 4223,
+    "mapped_weight_below_20_percent": 1253,
+    "no_numeric_cell_scores": 11874
+  }
+}

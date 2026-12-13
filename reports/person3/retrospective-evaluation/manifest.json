@@ -1,0 +1,39 @@
+{
+  "formal_alerts_enabled": false,
+  "input_hashes": {
+    "../actual_run/input/evidence/cohort/asset_cells.jsonl": "578faa8f4038ed62da5e46748295ec6e7385209a9a5d30362dc2af609b063248",
+    "../actual_run/input/evidence/cohort/cohort.jsonl": "201bc0116435cd0c6f60f031226671f46257df98b3d5adff074222709b5970a4",
+    "../actual_run/input/evidence/history/traffic.jsonl": "2f2b448f0067b1f1d213d1d843e65efe8a2e29b2a6208000d8fb4942d515c0bb",
+    "../actual_run/input/evidence/real-labels/disruptions.jsonl": "19a01a2c2480d29f2102c7329f2b4bb5dce6973abc14cd7e050eefac031f2a46",
+    "../actual_run/input/evidence/real-labels/labels_daily.jsonl": "0fea8b7c13276d18693e3f5a80c7b6542d49ddd6fce93f3ea58b82c08a0fe5cb",
+    "../actual_run/input/person3_coverage.json": "f6e287e07d8559c55c4a287aaf57acef964bf9d9f2f938a45e0dd6be1e678507",
+    "../actual_run/input/person3_scores.jsonl.gz": "e6d1d21fe63616b17d90e56312d0be65954a7a627ec291d7e85c7c21f99a8564",
+    "configs/validation/cases-v1.json": "d80eff5a9e29c83f45012464ce4f7584cb3489695c98be348e453b9e4d6a8fab",
+    "configs/validation/person3-v1.json": "853eb8f24165126e8907e43461f512ab899de0f6d2691022134ecbd5fe71d642"
+  },
+  "outputs": {
+    "asset_coverage.csv": "fbc45e546a60989f3b099799c84d74c5b7108bb8a2881cc6072b50dacd40708d",
+    "candidates.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "case_and_cohort_mappings.jsonl": "f6e8560e5788295a514e57ca3de78d4fcbdc24bffbf4d9e12c5ab1dd11ef82e0",
+    "cases/baltimore.csv": "f3bb49b30041021e347a29d2f25d1b37df02a68dd80a732c0f3cede14e77d847",
+    "cases/baltimore.json": "3ba6c0d3ea5a09937349f9ae2076af88c53a9df112ebe5a44ae598590675bda8",
+    "cases/baltimore.png": "17a738fa51a3bd0ce216c08f2da5b9e1df641e7443c3dd1be717791cc71e86f5",
+    "cases/black-sea.csv": "51eb062689bcf68bdfadd0697de7793a86140807e77f87a42919aa7aefeba20b",
+    "cases/black-sea.json": "0ebc6cceedd306cebc2123fe6d53b911359e5e06a7f980c7ad0905f517780ee8",
+    "cases/black-sea.png": "40510d6ddd3ca72d3033c63ad3d856e6cbc174f6a80a86d9bb578ab287ebd4b6",
+    "cases/east-gulf-strike.csv": "873eaf608530da4dfb79236a9fee13e0072e4ee8e384dd0798305a05ac23f59e",
+    "cases/east-gulf-strike.json": "004d9f532178b560197afac721874cb4b87ef2c045f90b1bedbcda0acb5bc95e",
+    "cases/east-gulf-strike.png": "85228b2701591c0aaa116f1c99f274cb7cb49c839dedd60bd0f9db12359c2473",
+    "cases/red-sea.csv": "af9016dd94b466d7f835ba8905789551d3588d01f014501e4da2f138356fcb25",
+    "cases/red-sea.json": "4ff2ed3bcdd2d067507d286f6232148a09013d0a96deb21c224c1447c31a4ec3",
+    "cases/red-sea.png": "f0badebfa99eda8eb83cf2f5f011a0de37c2511c17a362bfd654f387a3ba4bc8",
+    "episode_eligibility.jsonl": "450790b822b6d749e057de95840538d3d3a43a47c0b6cb962da2b9f09812aa1a",
+    "evaluation.jsonl": "229c1b3261c243fac24e47fe706b44029861c5e23510d72b45fa4dc5199735b9",
+    "exposure.jsonl": "2a34e2b81a24add215dfb86f1d676b449548e1937a8bde46148e0b545aaa6078",
+    "match_states.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matches.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reference_alerts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "summary.json": "9c891f3873f7a7ddeac537e163832ae712ec68de9df0fede3b610b3431155ff1"
+  },
+  "scope": "provisional real retrospective validation"
+}

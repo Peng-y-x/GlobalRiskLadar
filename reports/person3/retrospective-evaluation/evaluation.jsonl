@@ -1,0 +1,5 @@
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "numerator": 0, "status": "not_estimable", "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "unmatched_alert_fraction", "numerator": 0, "status": "not_estimable", "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "numerator": null, "q1": null, "q3": null, "status": "not_estimable", "variant": "core"}
+{"denominator": 0.0, "estimate": null, "metric": "episodes_per_eligible_asset_year", "numerator": 0, "status": "not_estimable", "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "numerator": 0, "status": "not_estimable", "variant": "core"}
