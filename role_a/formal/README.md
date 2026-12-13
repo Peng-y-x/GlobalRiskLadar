@@ -15,7 +15,7 @@ Use `R=/user/yp2933_nyu_edu/global-risk-radar/formal/formal-2024-22yH5g`.
 | `pipeline-v3.tgz` | `ab4b487dab3be98315bbae3d7bf4e288acd37265824b06bd6c52f7a6b0f4bd58` |
 | `frozen.tgz` | `209676fc8370ee6822907d8252685164e9d5d1fd7dfdc85ff3c1293d01a6eaf0` |
 
-The hashes above were computed on the master's original archives. Check any downloaded copies before reuse. The frozen input and code archives cannot restore the 167 GiB of published Parquet on their own. A full independent restore has not been verified.
+The hashes above were computed on the master's original archives. Check any downloaded copies before reuse. The frozen input and code archives cannot restore the 167 GiB of published Parquet on their own. On December 13 P1 verified a separate copy of all 1,189 daily releases and checked the March 25 payloads. The [recovery instructions](../../docs/handoffs/person1-2026-12-13.md#snapshot-recovery) cover the seal and full offline reread. Recovery on a different cluster remains untested.
 
 ## How the run worked
 
