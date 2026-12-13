@@ -102,7 +102,7 @@ For normal replay omit `--drill`. Set `--manifest`, `--archives`, `--start`, `--
 
 ## Observed on December 12, 2026 UTC
 
-All checks below ran under Person 1. The issuer has a four-login allowlist. Persons 2–4 still need to return their own results. No one else's login was used. See the [access matrix](access-matrix.csv).
+All checks below ran under Person 1. The issuer has a four-login allowlist. [P2 independently verified two cycles](../docs/parsing-scoring/SHARED_KAFKA_V2.md) and [the bounded replay](../docs/parsing-scoring/B10_A09_INTEGRATION.md). P3 and P4 still need to return Kafka results. No one else's login was used. See the [access matrix](access-matrix.csv).
 
 | Check | Observed evidence |
 |---|---|
