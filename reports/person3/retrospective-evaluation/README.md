@@ -16,3 +16,5 @@ Extract the prior implementation archive's evidence/ directory and the actual sc
 Use the pinned requirements-person3.txt. The output directory must not exist.
 
 Sources: Person 2 PR #3; HISTORICAL_COMPLETION.md and the verified private HDFS release. Local score export and coverage SHA-256 in manifest.json.
+
+**Subsequent C08 update, December 13:** comparison inputs were obtained and the four leave-one-out variants and two count baselines have now been computed. See [C08 comparison results](../c08-comparisons/README.md). GKG remains unavailable; common eligible asset-days are zero. This earlier document is retained as the initial core-only run evidence.

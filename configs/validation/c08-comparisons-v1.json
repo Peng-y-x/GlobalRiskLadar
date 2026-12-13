@@ -1,0 +1,15 @@
+{
+  "status": "provisional reference recipes; joint scientific review pending",
+  "variant_definitions": {
+    "core": ["V","S","T","P"],
+    "drop_V": ["S","T","P"],
+    "drop_S": ["V","T","P"],
+    "drop_T": ["V","S","P"],
+    "drop_P": ["V","S","T"]
+  },
+  "aggregation": "100 * sigmoid(mean eligible required z values); all required values must be numeric",
+  "count_rank": "empirical CDF of prior complete-day raw event counts, ties inclusive, 365 calendar days, minimum 300 prior observations; missing cells/days remain unknown",
+  "neighborhood_count": "unweighted sum of observed mapped-cell raw event counts on complete source days; same two-cell and 20% mapped-weight support gate; no adjustment for changing observed cells",
+  "comparisons": "per-variant own prior-only P98; common support intersection across variants; independent traffic eligibility; no retrospective claim of actual publication or formal alert",
+  "note": "Drop-V retains the indirect volume dependence in P. GKG unavailable. Rank and neighborhood count recipes are descriptive proposals, not approved scoring models."
+}

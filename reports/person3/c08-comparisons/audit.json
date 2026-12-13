@@ -1,0 +1,15 @@
+{
+  "all_feature_component_keys_reconciled": true,
+  "core_component_rows": 364476,
+  "core_numeric_keys": 7791,
+  "core_score_max_abs_difference": 2.842170943040401e-14,
+  "duplicates": 0,
+  "feature_cells": 1001,
+  "feature_rows": 121492,
+  "future_injection_count_cells_passed": 30,
+  "future_injection_cutoff": "2024-07-01",
+  "future_injection_variants_passed": 7,
+  "mapped_cells": 1770,
+  "persistence_rows": 121492,
+  "scope": "retrospective prior-only reference check; historical as-published timestamps unavailable"
+}
