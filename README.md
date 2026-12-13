@@ -4,6 +4,8 @@ Use `main` for the 2024 evaluation and live GDELT ingestion. This repository con
 
 **Shared Kafka v2** · Sign in to the NYU Dataproc master and run `python3 role_a/shared_yarn.py --source replay-a09` for a bounded read on YARN. Use `python3 role_a/shared_yarn.py` for live Events and Mentions. See the [Kafka guide](role_a/KAFKA.md) for personal certificates, client settings, checkpoint paths, replay runs and recovery evidence. The old loopback mirror has been retired.
 
+**Shared PostgreSQL and delivery checks** · From the Dataproc master use `bash role_a/team_db.sh check 2` with your own person number. The [December 13 handoff](docs/handoffs/person1-2026-12-13.md) explains the catalog, private development areas, snapshot verification and recovery evidence. The frozen data files remain in HDFS.
+
 ## Start with your role
 
 | Owner | First step | What to share |
@@ -42,7 +44,7 @@ Use full paths. Parent directories allow traversal. Person 1 runs the three brok
 
 ## Verification
 
-The [owner's historical checks](role_a/evidence/team-verification.json) and [two live batches](role_a/live-verification.json) document successful reads and a clean restart. The [team Kafka audit](role_a/KAFKA.md) records the shared YARN restart test and group isolation. Independent teammate reads, downstream scores and a full backup restore require separate evidence. For older experiments and environment setup, see the [ingestion guide](role_a/README.md).
+The [owner's historical checks](role_a/evidence/team-verification.json) and [two live batches](role_a/live-verification.json) document successful reads and a clean restart. The [team Kafka audit](role_a/KAFKA.md) records the shared YARN restart test and group isolation. P2 verified the [historical inputs](docs/parsing-scoring/HISTORICAL_COMPLETION.md) and [two streaming cycles](docs/parsing-scoring/SHARED_KAFKA_V2.md). See P3’s [retrospective results](reports/person3/c08-comparisons/README.md) for support limits. The [delivery record](docs/handoffs/person1-2026-12-13.md) tracks remaining peer checks and the backup seal. For older experiments and environment setup, see the [ingestion guide](role_a/README.md).
 
 Run the offline checks from the repository root with Python 3.11.
 
