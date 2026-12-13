@@ -1,5 +1,5 @@
 role,formal_hdfs_acl,team_bundle_acl,formal_read_test,replay_audit,shared_postgres,shared_kafka,evidence
-Person 1,owner,owner,verified_core_and_gkg,verified,pending_endpoint,v2_owner_yarn_verified,See KAFKA.md and evidence/team-verification.json
-Person 2,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Earlier sample TSV counts and isolated integration reported separately
-Person 3,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Confirm inventory and validation scope
-Person 4,read_only,read_only,pending_peer,pending_peer,pending_endpoint,v2_read_acl_pending_peer,Confirm portable audit and clean setup
+Person 1,owner,owner,verified_core_and_gkg,verified,peer_verified,v2_owner_yarn_verified,See KAFKA.md and closeout evidence
+Person 2,read_only,read_only,verified_1189_releases,verified_b10_a09,role_verified_login_pending,v2_two_cycles_verified,docs/parsing-scoring/evidence and B10_A09_INTEGRATION.json
+Person 3,read_only,read_only,pending_peer,pending_peer,role_verified_login_pending,v2_read_acl_pending_peer,Verified P2 risk export separately under reports/person3/retrospective-evaluation
+Person 4,read_only,read_only,pending_peer,pending_peer,role_verified_login_pending,v2_read_acl_pending_peer,Confirm portable replay and clean setup
