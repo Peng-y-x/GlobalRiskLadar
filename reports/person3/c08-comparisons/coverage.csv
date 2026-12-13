@@ -1,0 +1,8 @@
+variant,numeric_cell_rows,numeric_cells,assets_with_exposure,exposure_days,assets_with_threshold,threshold_days,score_threshold_days,joint_days,max_prior_days,evaluable_disruptions,reference_alerts,matches,evaluable_alerts
+core,7791,23,1,218,0,0,0,0,217,0,0,0,0
+drop_V,7791,23,1,218,0,0,0,0,217,0,0,0,0
+drop_S,7791,23,1,218,0,0,0,0,217,0,0,0,0
+drop_T,7791,23,1,218,0,0,0,0,217,0,0,0,0
+drop_P,22062,39,2,360,1,366,354,354,354,0,7,0,6
+count_rank,21849,46,4,1176,2,506,461,461,362,0,5,0,4
+neighborhood_count,117133,998,31,4681,11,3941,3684,3684,363,1,25,1,21

@@ -1,0 +1,54 @@
+asset_id,name,primary,mapped_cells,numeric_cells_ever,numeric_weight_fraction_ever,days_with_any_numeric_cells_2024,exposure_eligible_days_2024,threshold_eligible_days_2024,joint_eligible_days_2024,max_prior_valid_days_2024,max_daily_coverage_2024
+chokepoint:chokepoint1,Suez Canal,True,34,1,0.012380059071239903,344,0,0,0,0,0.012380059071239903
+chokepoint:chokepoint10,Oresund Strait,True,47,1,0.07435560029583717,331,0,0,0,0,0.07435560029583717
+chokepoint:chokepoint11,Taiwan Strait,True,47,2,0.01704789921984399,103,0,0,0,0,0.009932778704484342
+chokepoint:chokepoint12,Korea Strait,True,51,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint13,Tsugaru Strait,True,44,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint14,Luzon Strait,True,42,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint15,Lombok Strait,True,46,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint16,Ombai Strait,True,37,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint17,Bohai Strait,True,62,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint18,Torres Strait,True,37,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint19,Sunda Strait,True,41,1,0.01598997057625553,344,0,0,0,0,0.01598997057625553
+chokepoint:chokepoint2,Panama Canal,True,38,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint20,Makassar Strait,True,37,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint21,Magellan Strait,True,43,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint22,Yucatan Channel,True,42,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint23,Windward Passage,True,53,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint24,Mona Passage,True,56,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint25,Balabac Strait,True,41,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint26,Bering Strait,True,37,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint27,Mindoro Strait,True,40,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint28,Kerch Strait,True,37,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint3,Bosporus Strait,True,36,1,0.09116320851942826,344,0,0,0,0,0.09116320851942826
+chokepoint:chokepoint4,Bab el-Mandeb Strait,True,44,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint5,Malacca Strait,True,36,2,0.026426041830073563,303,0,0,0,0,0.026426041830073563
+chokepoint:chokepoint6,Strait of Hormuz,True,42,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint7,Cape of Good Hope,True,44,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint8,Gibraltar Strait,True,39,0,0.0,0,0,0,0,0,0.0
+chokepoint:chokepoint9,Dover Strait,True,47,7,0.11121357780711312,345,0,0,0,0,0.07520846374619891
+port:port103,Baltimore,False,40,6,0.22621701668351024,345,0,0,0,0,0.19978427889852773
+port:port1065,Busan,True,53,0,0.0,0,0,0,0,0,0.0
+port:port1069,Qingdao Port,True,58,0,0.0,0,0,0,0,0,0.0
+port:port1114,Rotterdam,True,47,2,0.05786325384325305,345,0,0,0,0,0.05786325384325305
+port:port1128,Sakai-Semboku,True,48,1,0.07232102491877015,206,0,0,0,0,0.07232102491877015
+port:port1170,Savannah,False,47,1,0.007276254329282075,300,0,0,0,0,0.007276254329282075
+port:port1188,Shanghai,True,52,1,0.08368008306857128,344,0,0,0,0,0.08368008306857128
+port:port1201,Singapore,True,35,2,0.20477909640188016,303,218,0,0,217,0.20477909640188016
+port:port1291,Saigon,True,34,1,0.12014579449478213,334,0,0,0,0,0.12014579449478213
+port:port1297,Tianjin Xin Gang,True,57,0,0.0,0,0,0,0,0,0.0
+port:port1338,Ulsan,True,53,0,0.0,0,0,0,0,0,0.0
+port:port1417,Yokohama,True,44,1,0.04838140634131078,345,0,0,0,0,0.04838140634131078
+port:port239,Chiba,True,42,1,0.04740471889315879,345,0,0,0,0,0.04740471889315879
+port:port474,Hong Kong,True,42,1,0.008297303943905859,0,0,0,0,0,0.0
+port:port481,Houston (US-TX),False,36,2,0.13931222965686443,345,0,0,0,0,0.13931222965686443
+port:port504,Istanbul,True,36,1,0.10079040658824813,344,0,0,0,0,0.10079040658824813
+port:port541,Kaohsiung,True,45,0,0.0,0,0,0,0,0,0.0
+port:port57,Antwerp,True,46,2,0.06651029578930467,345,0,0,0,0,0.06651029578930467
+port:port581,Kobe,True,48,1,0.054701755636014565,206,0,0,0,0,0.054701755636014565
+port:port752,Mizushima,True,51,1,0.011998490699500916,51,0,0,0,0,0.011998490699500916
+port:port786,Nagoya,True,45,1,0.011798814487721746,206,0,0,0,0,0.011798814487721746
+port:port824,Ningbo,True,46,0,0.0,0,0,0,0,0,0.0
+port:port833,Novorossiysk,False,42,0,0.0,0,0,0,0,0,0.0
+port:port843,Odessa,False,39,2,0.12263276457707367,144,0,0,0,0,0.12263276457707367
+port:port862,Osaka,True,47,1,0.07994672566876958,206,0,0,0,0,0.07994672566876958

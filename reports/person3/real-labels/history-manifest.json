@@ -1,0 +1,1892 @@
+{
+  "mode": "real",
+  "start": "2019-01-01",
+  "end_exclusive": "2025-02-01",
+  "complete": true,
+  "revision_before": {
+    "port": {
+      "lastEditDate": 1796734377461,
+      "schemaLastEditDate": 1796734377461,
+      "dataLastEditDate": 1796734377461
+    },
+    "chokepoint": {
+      "lastEditDate": 1796735889152,
+      "schemaLastEditDate": 1796735889152,
+      "dataLastEditDate": 1796735889152
+    }
+  },
+  "revision_after": {
+    "port": {
+      "lastEditDate": 1796734377461,
+      "schemaLastEditDate": 1796734377461,
+      "dataLastEditDate": 1796734377461
+    },
+    "chokepoint": {
+      "lastEditDate": 1796735889152,
+      "schemaLastEditDate": 1796735889152,
+      "dataLastEditDate": 1796735889152
+    }
+  },
+  "requested_assets": 53,
+  "retrieved_assets": 53,
+  "rows": 117819,
+  "errors": [],
+  "sources": [
+    {
+      "asset_id": "chokepoint:chokepoint1",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint1%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "c621d95a3529f48f404bf66d298fcefeab87eb2644121cbf13bb4ef25b822adf",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint1%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "79b8f1721465b18131f988626e9c57e9e6af2c9f86d02fccfc053ecc70b79084",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint1%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "0297ac7436b71791f03ed408b90329f0c14e8eb1e9f74e473d0ff74ab3fd390d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint1%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "1915e328d6481bb02a84546e8e32d052ca80cd38d92a23e8af7cb0249344034f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint1%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint10",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint10%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "89b9a0d0bc96d9b4f9e6532ccf679277c76c7d4464d4ef097aa43aff8dd4b5ce",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint10%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "9fff2331a914d2442fe427233a572f1f28e629e6dcabc2dfdc69f5bb9a4c820a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint10%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "3171fa6799ae2be852b659351edf71aabcec3ff5ee05293797c1afb13eefedf6",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint10%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "c4fe131c634087171f078c5aa911c50b430e83a410b7104076c72bf406d792c5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint10%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint11",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint11%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "e401681fc4ef522baf3ec115dd6ffcc07f681ae6d0a53644762821025794d08b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint11%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "a77c103f658075e0322b09cd9a68c7af8baf9d87fc9b2b782a0783410cdf592f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint11%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "3b7597e8ae75dee32eb33471044551e891b59e021e6da19fe00479889eaeae41",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint11%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "545f08501058a19ea2fb5fd8c1438b3cc64b65ec6de1ddbc2e52734c8a52e4be",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint11%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint12",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint12%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "c54596680df5a0728335435fb10a686569f71e85056dac37bfd14466c3742cfd",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint12%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "56d216dffc951e747afc7a11388e9fed1d698926733e6b43be3378c0f0225812",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint12%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "d0e1f90d678b47562da3edc84a7c0a4144218318360838d021d0c8664cde6ac0",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint12%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "a27465b3356105076049bf16191e4f1ea2ab4b105aa3c28d51195f164aa85052",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint12%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint13",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint13%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "061d87340c7aa68b61c87c3890be500e8caa7bae41962567b774ca378dc89fc4",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint13%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "56109996689140668d8c7ed38dd98cfde82b48e307c059afbbadcf59895abb01",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint13%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "d6aff937b652dd25f2aac91ba892c3c20dc1efeda698dd8ca069452ea8de144f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint13%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "0b7b589808b1eac035dca7c910fa2abe33ce7d3ae8c04684e46f98e577f12e2d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint13%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint14",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint14%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "961c9da0f594511ebf01af40c3fe53cc84373bb3362fcbc056e7c8bb10617154",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint14%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "4a148c01c12194508eea14fca0b3aaff63d65f241dabc987229c3993330f7849",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint14%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "703db9f5845bd10b57488d03f7f286cf387d805b7f099dfbb42f08990d3fab53",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint14%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "a0306267068c1416bbde65479a33de3e614b5537ed7568b8726c772d4fc9a601",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint14%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint15",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint15%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "139f11e83a3058da016c58dcf2ab86753b93347f28d2922358e41f16146cb95e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint15%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "5686e470c4454cd8e77108cf7036423df378861db3b573f9b6602220b80902ac",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint15%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "ef71442fdaac46ef4da00d8a70aa785f314da093ffb11f60dccc844a8612e532",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint15%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f2a7b6cd2348ba4c872f118a0f4bed7a6834410f3ad3741a9a2ab7c24919fb6c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint15%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint16",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint16%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "257e8bcf1f0b8fc9825bf29d55a4be247443918e226e273c47fe118b7d4d7570",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint16%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "744c7d0ddaf19c35fd1f6b77c9630605b952208ad0d6a788145f783ee3163896",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint16%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "08280fd0913044c9ceeb6f8de08faffbca482025ef681c58b9493cfcc38a4838",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint16%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "7f06a056006e7597936499aabdef65ba4d9f0de60e412a27f3f3c0f609bc8c03",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint16%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint17",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint17%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "c1516189f8fd68b95ffef1d0bc0cf3b543c7a765ab5920e1ae98a3a5f5cea9ee",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint17%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "952823871928b24eb593d900d94f33062eb220302d9a94dbb0e86828ed53722f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint17%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "28c527578b9ccb5a46179202c94017a8bf18afb577c4ca0cb2518fcf6a9f26b8",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint17%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "e4c009bbd5c6718a069f39ce4c3832872f9eca33ca5a9fee0d77d13d38d57a63",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint17%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint18",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint18%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "133871e4e56524d890749511c4ea0b7b0939ac242606dc2d64bae579c1adce8e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint18%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "a6267cc3b3680b201b45076eefdf90d09c51f221dab4e430311497a21e88141f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint18%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "cd0999386c4afe81aecb57cb9ab4dc020dc46a964a90759fe59e6d2c9637a35b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint18%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "d4db04c6ac7b369d11c761d4a6975086e2d94c43ce635b0c17d3778571348e3b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint18%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint19",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint19%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "ec7c6f785f78456a946bfc58b09784d5584849f3357841d7f80245be62eb34fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint19%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "0f8b4db604f3ea20f5e353b9a4d33310f497f3bd30570affcb420913aa070a57",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint19%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "2eae3fe681b0d29f5151013a340f19fb75bcdeb87dc594557bad160d0356d028",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint19%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "fb7bd26891576a2eb4902eaba7ab79c29049a5587a9bcd2dd257bcbd2e0e3fb5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint19%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint2",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint2%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "cdb794ef84123243c6c954342643d5b6c469c91e030e31f280c09cd96d60297f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint2%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "62affbf224af7cfb6d440aaf18ac5451eb334b5adf794cf776f60e7b03c1b33a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint2%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "646fe915da261202817626cd604100118c9e6dd1deef3b22908ba2b4191516cb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint2%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "3482ef39fb6423f74d5ed805b9a3ba426da0864bf7db36d5f0830a5e39fd399a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint2%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint20",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint20%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "3892e462c190eea2d2a900678aeb95d491593433de3787fb4c9f58b7a62aff9e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint20%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "7e90073e73ba2b3ddb7345f552cf4409269d6359aa462a8e229bef104b54c80c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint20%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "94c8d73d9e948ebaf0c7e0cb5e583aae1b06637c4570fca5d83a1a27dbab232c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint20%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "e239e582af36d8a775bbcc952fb18eaa1ff7413ebea3759022a22dc51cdbbf56",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint20%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint21",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 59,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint21%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "8707a06acf98f20307dd9f56dd3309934d0ebb3530d22a3544ad4599c23ffab6",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint21%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "20043c647175a6ef2373ab7ba3314f3ba57f0b6d6a5bdaa72b0f4257ce8ec282",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint21%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "2e0e46b7e5ee77392be110c34a0be3af2c9a4a122ba6450374c3d38c6b309720",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint21%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "2ba4c515953f3de8f90d6ee3b8e49670018dad5eca6b0e7db0ccb12abc067c13",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint21%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint22",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint22%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "bc13a6236d94e8350d8913ed20cf24c3d5f0cda78e32af62635e8d38e4a34ac9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint22%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "3b3d71c11b148f885d9b64fc650548b90f6e2f3db3b5fb9eba696f2fe1a1359a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint22%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "92539f737122f39e00dda803f6eed0a7867d4ccf9489448688763dab9b89973f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint22%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f8329529b41b52134f4a892fd3041073b4ae07c30aa12f8d230631b833d17eaf",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint22%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint23",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint23%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "6ed55ba76c6d3bcdc83ab471ecd6a9648db5b98c9334540ef215d348eb9f36a8",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint23%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "5fcc1defb1e3590ccbd1a564dc325ecb32f4675b05cc7cc39eba667570eaf148",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint23%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "82aa7f67710420294808f8caa84cfb5b862f8fcd7fa291ccd01ddde8db4e565c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint23%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "213907bca5cd854f016cbe1d449d4711c50f58c30cc5359743b106192dc67f34",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint23%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint24",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint24%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "7d2fc7fb52c935f0aef154e6fecf1d635f51530a08cd7bd42a11b476d858ab5c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint24%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "b406ffda0678ec8bed28be24aff56206d55eb16195a10c9e572ef28ac758b508",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint24%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "98c0ebee077766587ce8b2d4bd94e12fd3dd6828b3aa27c87a59f8616f0568da",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint24%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "c5e843236e0334a3c854c9c0b29380e75a687088092679d86d333139b1d5854c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint24%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint25",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint25%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "6f81b478fe694c5b80e4163aa365a69dee16b9dab4aa05d74cc0db794122dfc3",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint25%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "be8a20aae1bdd057894244f2241ed23bf1e2e6de7a25003078592e5121e0d2d9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint25%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "84278a9b797784d51613d2c92534aed7e7f7d90a2ff7fa0cca425e3011a203ff",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint25%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "89425ae1d6deee6a19237763daea916ad0045b8f1bdcda3968ff1163ec4b7083",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint25%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint26",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1406,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint26%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "63f6809e54eeb688584b2a136cec270387bb6c31b56c9e4d44f82ef5248b3096",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint26%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "34f21a5bc32e95254146b1bc48fe35c7a93f0d139a80ed393d0bf1e3f320386d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint26%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "6c8ae09ec5e3b29634e79db9ba78902c1b0fce612e3e7c92351726e01380817f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint26%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "2b973637a249baf259730a9844f618f1a72d17aefe50ba00cbf848528d3c00a2",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint26%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint27",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint27%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "dded44972e137204dffce06414d35f9f9eb3434b0281d2efd16eed5576684578",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint27%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "47ae5636778381050dda9ae75246bbf2577291aac4e26b016b342b0f4dc5e915",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint27%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "4aebb6b087c88d6ffde4f78e654fa490d3236811e7f8b9e80e76cee771002422",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint27%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "68a9e13154c6cc02a5beb1431ede7cb9b6603897bf8f54a2affe24e9b917f65a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint27%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint28",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 183,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint28%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "ae903aa7ad7b5d799a4576abd4984c94d20be41bd7a160e31b1c3c5e315a20ba",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint28%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "3c54b3e7f8baa2a2b95fde4bba4d24fbd5e0d2d2e9494e259197f2230ad6526f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint28%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "9e1885a9f0c4b3a07aa89bf4f5b401c5adc248110a777d59c2abca10ce3d76d2",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint28%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9ad2f80c2f02baeadb8bec53d50c5a77d327c7addc14ac2db3b6e8bcbe6c2a01",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint28%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint3",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint3%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "1e0b59af66836b43c59e84838e085b1b07b5a6f817c0844ebbe02b4bb2065640",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint3%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "c25a9b23ae24d61192dce04ac86d4749943f2560dd34c0208ea858ea1ecb8d47",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint3%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "811f4f56db95aa1870fb887a76d50c2509c29bac1130cc1d296aa1fd8f4ebaf3",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint3%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "637bd9b14217b179a545818729a57bb1f0791c89db3ef795d7edb95f7e24a474",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint3%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint4",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "1606e8ace69f43a69d5d33da72a4ddcbf285bc48184ccd141e0e0ac336500a24",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint4%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "31f6320be30a390978f16c9b3661032a2299ad48dc62890b9608310da6df4850",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint4%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "0c74d3d7fe138a338d62b1884632ab6a1048024a0bbd87195cdd3bfb6398f9cb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint4%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "50d907cc017d5fe5fa06d67cd0d366da1d99369cfd1b1c45361007564a73dc56",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint4%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "664d1bf831873df2e5067ada68f995bc2edd8f31bbf7589e19f8c4026d98a424",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint4%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint5",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint5%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "de291dcfc0bcd50863e3e0800b469b660672691512a5a07608d7dfaaed88a1a9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint5%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "639209cf2c68e2b6ea3eb1b17e423091d5ecfb368fc21f86e36e0b9ff39d2bdf",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint5%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "069b21906d747dc408b221c10b055568d8309efee6fe03f0da0576d1fb5ed5ee",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint5%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f64ee21cc4be46d1b069bd2c2d2a04d5c57e49a9980f585d70b5a16ee3e8d226",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint5%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint6",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint6%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "395fae33ae26dbef7add3f495d3607675824b2bda20cd82e138e4a843128ce6d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint6%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "944e1418e282fdfa89adc59ff4a057d56e2a00835309d338a3bcef8d0f72665b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint6%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "e4047428ff69c70a50116976f41d56dd821bf626a88e742551e58d760c81d02f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint6%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "e23933119a6040620bc51b282775034f887e3ad7134c8e8f6494255cb983b0e8",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint6%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint7",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint7%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "e6d5a0fd2c7a2fbd3bd43bbff18095d9dd6a2a0e46f13f374f9da71c64daf84a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint7%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "330695329e611a0fa6db0a75a9007c52b92cb0685973ef24f77405040f3e0595",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint7%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "b59d86fb9085c550055857217f68379d47aa121a341c1a904c655daf3aa308c5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint7%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "5a3feb37ed22adbedef6162466bb0cc040532c6db3fc87a6938025ea77514a10",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint7%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint8",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint8%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "b7e98a137b86b4fd44f347311036e0973fcc2828731ceac0b3881594589d3ecb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint8%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "980384f5acd59b767672cf3a31b355297c5e70ff75c53b2619d750e97f77d8ef",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint8%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "f1cdac6704846402cc38002254d3261607b065bb826beb2be1b8598149c20321",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint8%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "18a3b999be53b2be48439fb01717bd27b0cfdeb7c51aa38595c26a426b4b487c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint8%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint9",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint9%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "dc7fc7655fde01e5fe6b8dd170164efebe645ccd24d7a63aa8c422eb564f0c68",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint9%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "f8a9bc16cac5004b1a0514ff43b3f91fd38272b5a54289444818c33d3e256fcb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint9%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "dce3351128e3e2568b201d1ca8f0de3de1daf334e96abd25d0523c807e006f69",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint9%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "c4830e1e32d14bfc22b706798b0ff1d08732eb7338a6c98935a2ae82782295b7",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27chokepoint9%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port103",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 31,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "1606e8ace69f43a69d5d33da72a4ddcbf285bc48184ccd141e0e0ac336500a24",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port103%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "d766207b50d65ed946911a0c5f0eab846c1859b79c61fbed4f13874bdf2afb93",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port103%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "af24ded8acf9cebcc2f140b96199f0467b0a4e921c75df2c8d1deb7fd8eef7a3",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port103%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "7d81e3c098d27bb603da508ccff76fe4fbfd07a8cb8d058b7079751f988ab890",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port103%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "7d6ce42a1ea12b3709f6a10e592d4f3d6c21cf770fd391a6d7e72bf44f0ce1ff",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port103%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1065",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1065%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "e58f031bf4e1085495783f1455ad1fa3dba63e757f4407f13771bf0be10b1bec",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1065%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "f198950844f97e4dc7cef00cae519a58b5c83160fccbd375c6ed3248c96d65cf",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1065%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "2978fbbe13cbc0589e6aff83f6226bde088b43a2925b928c8c24ccd8aec30663",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1065%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9dadcca9f0e7ab0cb785ab2d317d1688992be5cb72378d9b66451ce93e74a130",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1065%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1069",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 6,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1069%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "705ddab1051037941fd0f427087580924ed2a6b7af5ea13beaac14966d640657",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1069%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "8593ae8099933cd29a0506fe8000e11b484c8444221566270f75e276a511a8b8",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1069%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "e86247ec5d4719041b866ba678d2554f003383f369c598f317935f009f6979e5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1069%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9681a4c9a853e245b7d881436663537f721a3befdef2d2251787d3989aed9ef7",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1069%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1114",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1114%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "43af63942bc36445d33948f4cd66c151b5144c242f21e0d87a01101fbb58dd72",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1114%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "e617d9bf311792b0a1900460bf67abf9038fb76eb669993a5fbeff92f9c6f6de",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1114%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "c7d0083bf03e8b57d3af0e67cd661114c16602e0c6daacb7e7ba5cb2723a5536",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1114%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "942b40505de0ac479b754335f0f1c990e82ec4b7cd1da67552f5604759d7da5b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1114%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1128",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1128%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "6d3d796f6e2d830e3e2c449ac754bb1f0f661f4af8f93584cf0c4891edb4bd70",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1128%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "823c92ede69f646f36436481668df09cf2a975d2280c14a7bb886200367353f5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1128%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "dc5d332fbfef2dfda1274f8e868e7879dd099f165ba2b83f93462b33b2c9ea90",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1128%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9a5b3feb4a492f3678a9cd600383f554edf35b3467f0d2ea1ff4864be9a3d21c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1128%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1170",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 25,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1170%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "02682e9ca39c2ff88e85babf49e68acf1e03e2494027ab5e502531faa5154e4f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1170%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "f002485f659e76bc38f33f18fe189121e9a6dbf9ed11a39dc7514147debd4ad0",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1170%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "2e532f19659eca3bab2573264dbc7ebbd9767466af76e6927fa57b1ba339ea64",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1170%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "502becea96bdd3803b8c2782d43d9c563c223cc130a7b392b9a389f94ba6d33f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1170%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1188",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 4,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1188%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "f53ca3219c4564b7267d82af313ee07dd9b923745eb11b5bca9e74468cea0c74",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1188%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "f53c1c21aeaecbaae235854f3f129861b5670ae09c8b823381b87dd6ca3a2fdb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1188%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "f5c6d3627aeb35994e170a10b6ecac9b520a78efb3cc297c6b38e8751acc277e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1188%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "8eb29ea9d6d3dbf6eb1f9c6674bd6961625b810b3119aa24d1c4ab52c64aaf0a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1188%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1201",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1201%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "dc1a109747fdab1904c1b9e0668858d88268cdd1ddcd99942a4f00d7192df8ca",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1201%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "57437fe565d7a14b7a6ad014df913e3b474e9ba553979ec91f6b0ab80949869c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1201%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "95521ce39ec98780d731d5763e4c90ee6161a6ff386576518950daeb583cefe4",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1201%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "db56d772d458c3cb43f7268ab7a7f58d6f6ceb745fd945af4f21ff5938fb2f1b",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1201%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1291",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1291%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "ba9e874291ef37c44f7331d7ab1813e6eab6ddc5a99945ff665fe7f7bc2ff348",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1291%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "c118601e3e20f9fb5da7c86d4122760ab095f3254095fc531693dfd0804031fd",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1291%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "44cbbc97c4b12584a206d10140999556a252793d67d2fab7db2a80380078baa7",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1291%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "03f1947e4616ac1fc3d93164395b9fbb2d479633c9712f39fc0e34457bf54cc1",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1291%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1297",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 3,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1297%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "3334b405bc87e98e3d7adb9e7f354fe9c362db33d02db22b49971795896f9b99",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1297%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "37d3f6abee8b5433738068bc231959d9c6141af413093f2364935de71e83bb8d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1297%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "38d471b092ac992ff577d810962ee1c9928b68c8f8a5333f2cacb20a3c894bcb",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1297%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f36a2869f882b9ee416af9aa5f277c86c4e25dd10cef16b431ab3d33fe401e72",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1297%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1338",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 11,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1338%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "11ab395f9371255252ff50d9dd3dcf06fdb79a56e9d2772970fef1c7d5b15e35",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1338%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "ea04a07fd2ed224d56dacfd756d1187fed5aef7b3c99be2da73f64093cace20c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1338%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "f07fb5560a6378f654d1c17745a17be0738cc040023fbb0f59214db310611aea",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1338%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "dfd59041c5d4965b806bde2e5a0f5cdeb4ba70aae78d009f46c7db4e78288f05",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1338%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port1417",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1417%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "d57fda3ee6cbc7f44275d1babdc4fc20f7157380a3527a646d4b0e3e5e2cd567",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1417%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "6fc280cfc97d6c9778f084a24430570e4eace8fbc5f3a966fa094ae1dcb8152a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1417%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "1f08722cccf8d363abccf584122fe190fb7f357e42fa653dad26c4bc76bb5b31",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1417%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9555ecab69a7d7b12e60dfe0bdcc8167a3dba182be16829b03fb95755db5ccea",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port1417%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port239",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port239%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "e5875120359fe86e8b76ca9b32bf0e909268850cbd5be2d273016a5cf5961c06",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port239%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "dda12dd9368ec348a4c5c5338c9d8b8286f56e17a3e8d7be23cb4e29ebfd2b3e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port239%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "fecdc94683701eba482175315250c35902c9489e02d7f7efe43bae41468697d5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port239%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "748567b039f6eab5d065a4c4749dd4427a2d42cc0d9c44d1ca2b432c3c02261c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port239%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port474",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 2,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port474%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "7e8a5576f62bec9b3b2f175217697c850ea62e1ec892138325419ae1e9b06029",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port474%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "32e24be2d0da0c5ae19f030b09407e9f66012e06aa71f0fd2983b353f1c7c687",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port474%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "db85e18165b00de9158067827985684f62c7234bd56000e6cc3bce73aeaf2a91",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port474%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "5948e6879aa46b42665802c6b0ada19448e46246905e22ae85eb2da4bc548862",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port474%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port481",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 20,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port481%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "2e9f6be8bfb3d8184e79e185e7a1a98d70b86d3a6464559aa695857314162a96",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port481%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "3267f6ae3d12946e576b9e8b619adb1eeef3a2a3195e22725b68050a00f31910",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port481%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "77e5529c518ff2aefbf46a63b85217d9bfd7e94a8a840d76dcb297b3ece213fe",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port481%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "cd034450116acd711d29aa35e8e58fbfb8265ff08866b475ec4d98d1b046b334",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port481%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port504",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port504%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "7b40806a0344386e9840cd91c5f50e552c972a420bc1b2d105a8f7517f1677e3",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port504%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "d96a0b487382b9e6af20ae8f1d40304f2d4eb4518b1c744521479f99e65961ae",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port504%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "9e944ce0c092df355d3626bf31cca4adbe3bbcb4389d8e5296a1e5347e37e299",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port504%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "649dc4d99929c2fbf415ba34b1c769efa6ffcbc6637bfb6b0e0c404da8363a5a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port504%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port541",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 6,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port541%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "2ee767eae3f09b137928e9d6aa6bcd7340a3055bcb94b7c0096b505e27c571f3",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port541%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "184f8dc4fc009ab06cf01226d2b30f7d5e20f3868e3940c35cf705dbb958468e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port541%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "cc9acc9e3436ba120771c79a268cbcd9a4e016a34fc552f1d8b2071dadf66dea",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port541%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "3c95a25add31f953886d4d328c5b1ff2ba2f85df5d104389edbf9b126a52d682",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port541%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port57",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 0,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port57%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "bc8c52b35d1e9a0ff9290ed4215368b23afcff2da8488d094a44e76271c2625f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port57%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "656e4ba5a332d1ca09acc9965ef78b895996cce19ba974b502a99e236040845a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port57%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "5247ba83453344ae5d70e88fa0f34b6203248c108fdc350590ff4f084960ae68",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port57%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f5afeddacc8e1f24d41738b4b6e6c7f4c57aeb6d5ec176d0d1f6ac2b8a147080",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port57%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port581",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 2,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port581%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "80e636f62dbdee99c940aebe659ad86a02d354e28e8735c01577f52ecc929c0f",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port581%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "75f13b5e040dc08318a8ba4ca1a99363888d389af2d68271f488fa1c1bcaea04",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port581%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "9e623a453b54861321792a0a7fe7a29563e90baf0128a1205ee8b267c0c0c520",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port581%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "d90dfe4b910da73c696b4064361fb1116430c9ec40ad6a0c18c97d7040f018d5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port581%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port752",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port752%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "387d291ed05b40915584500f8d09cfe304684d8dadb1a0fa0480989ef3689189",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port752%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "7258ce1c4ab782ee5719222bcbb4f621ce9e6e4918a681e88eed4fe900f6fde9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port752%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "ae01fe8a4a7b951d8a7bd0c5f142626e9aeb0da31b6bc218b0d3891bb7e2a81a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port752%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "9f0650b16224344e49e9cf0abb4109e965fe6f1d2fa7f2271ea1b4dce5329c5e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port752%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port786",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port786%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "a87269a6db0e1d5f39500060cb0cc05ce7c077d413804834660c9db40313a1a5",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port786%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "1e74500fb567a2c3bbc6b0572c2d1f676c16178892ca02748c497e1510fe9a05",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port786%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "bd3fd5335ee111c61bf9553a62ba7a532d58f413f4f3bfd7777105530e1a4f3a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port786%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "0a963c483eca0e13783faf0a10f2d2b5865804de0b86957466388734f5864a31",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port786%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port824",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 14,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port824%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "a5b21052ee1a291095b741419f7ae6718a650a81e087c56072e94f2486838920",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port824%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "98564ed4113c11d737f69eadd06824518f3a1c87e193143064db9602afbea9b8",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port824%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "464daddf932fe2cdae84876cf0436b9bf469f78e4ed5e25355bd42eae939e14c",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port824%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "f128b33da178e1b6ff1b2591dbc66b420e475037a3d03d359ac57163790c23d4",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port824%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port833",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 68,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port833%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "1db014826b8002a1f43726b95f8f74d0babb46fba353dc151ac8421e9a3a399e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port833%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "287fabbe14360822db42b2aee2903ef292f6bea2a0532020721bff0de239dff9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port833%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "44e11468b33dca87cc6a8a2fdb9089dccbf5e8591749588f326e3f76481f8b1e",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port833%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "35aa82f70854c298fdd0dc8a8429399578ffd4f5105fe4f1c0a57f3e2ab0ef4d",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port833%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port843",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 636,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port843%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "e5fb34dcd013e2b23de349445bc9d4bea8070caac3cd785edd6db33da8dda1fd",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port843%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "d640de0deeefe964b58367473c1d5772731d37c4e62716954c1551a7c50f57a7",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port843%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "ca0b4ad8b3aa3c3a3df186ba80e8c208ab749dc646f179ba6c28cad156962053",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port843%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "5cee45a7a32fc1778c684fdcf726c7cf93717e5272d452f9163c75b16939af6a",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port843%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port862",
+      "expected": 2223,
+      "retrieved": 2223,
+      "nulls": 0,
+      "zeros": 1,
+      "missing_dates": [],
+      "receipts": [
+        {
+          "file": "count.json",
+          "sha256": "3b16de76be2f1a74a30b8d03c36a8076df67557b8858968b098dc9f877dd17fa",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port862%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnCountOnly=true"
+        },
+        {
+          "file": "ids.json",
+          "sha256": "8f0a31689cb4f21845546f0677dd384235b82a7523bd237afda4e2efe543dbe4",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port862%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&returnIdsOnly=true"
+        },
+        {
+          "file": "page-0.json",
+          "sha256": "217ce4300bbdb5be708676dbb6f53810449f2ee4207e7ac2c344f008ac914cd2",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port862%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=0&resultRecordCount=1000"
+        },
+        {
+          "file": "page-1000.json",
+          "sha256": "322e088dbe2b4ea689965f51b40ddb55b0b030a05a1433fc8f5835e5e80959f9",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port862%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=1000&resultRecordCount=1000"
+        },
+        {
+          "file": "page-2000.json",
+          "sha256": "0a8e8cc889312026209483272b68bd3968c94a086393b1d6619e7ceb25e16089",
+          "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?f=json&where=portid+%3D+%27port862%27+AND+date+%3E%3D+TIMESTAMP+%272019-01-01+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272025-02-01+00%3A00%3A00%27&outFields=%2A&resultOffset=2000&resultRecordCount=1000"
+        }
+      ]
+    }
+  ],
+  "attribution": "IMF PortWatch / UN Global Platform"
+}

@@ -1,0 +1,12 @@
+{
+  "status":"proposed defaults; teammate sign-off pending",
+  "evaluation_start":"2024-01-01","evaluation_end_exclusive":"2025-01-01",
+  "dry_run_start":"2024-03-25","dry_run_end_exclusive":"2024-03-27",
+  "traffic_start":"2019-01-01","traffic_end_exclusive":"2025-02-01",
+  "cohort_year":2021,"min_cohort_days":330,"top_ports":20,
+  "h3_resolution":4,"radius_km":150,"decay_km":50,
+  "minimum_cells":2,"minimum_weight_fraction":0.2,"threshold_quantile":0.98,
+  "threshold_min_days":300,"threshold_method":"nearest rank (ceil(p*n))",
+  "threshold_history_days":365,"leap_mapping":"Feb 28",
+  "publication_next_day_utc":"00:15","alert_close_days":2,"lead_days":30
+}

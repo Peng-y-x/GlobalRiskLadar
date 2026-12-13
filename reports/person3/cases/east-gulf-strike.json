@@ -1,0 +1,40 @@
+{
+  "case": {
+    "id": "east-gulf-strike",
+    "name": "US East / Gulf Coast strike",
+    "start": "2024-09-15",
+    "end_exclusive": "2024-10-15",
+    "assets": [
+      "port:port1170",
+      "port:port481"
+    ],
+    "coverage": "Core 2024 available; no GKG outside Baltimore; short disruption may not satisfy smoothing rule"
+  },
+  "traffic_sha256": "2f2b448f0067b1f1d213d1d843e65efe8a2e29b2a6208000d8fb4942d515c0bb",
+  "mode": "real traffic only",
+  "scores": "not supplied",
+  "summary": [
+    {
+      "asset_id": "port:port1170",
+      "observed_days": 30,
+      "eligible_days": 30,
+      "episodes": [
+        {
+          "onset": "2024-10-01",
+          "confirmation": "2024-10-03",
+          "recovery": "2024-10-07",
+          "decline": 0.3095238095238094,
+          "right_censored": false,
+          "left_censored": false,
+          "end_confirmed": "2024-10-13"
+        }
+      ]
+    },
+    {
+      "asset_id": "port:port481",
+      "observed_days": 30,
+      "eligible_days": 30,
+      "episodes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "real independent traffic labels; no scoring",
+  "history_rows": 117819,
+  "history_assets": 53,
+  "history_nulls": 0,
+  "history_missing_dates": 0,
+  "history_zeros": 2483,
+  "evaluation_days": 17568,
+  "traffic_eligible_days": 17219,
+  "traffic_ineligible_days": 349,
+  "episodes_2024": 41,
+  "ports_episodes": 21,
+  "choke_episodes": 20,
+  "left_censored": 0,
+  "right_censored": 1,
+  "pilot_history_overlap": 106,
+  "pilot_history_mismatch": 0,
+  "cohort_aggregate_crosscheck_assets": 53,
+  "cohort_aggregate_mismatch": 0,
+  "warning_metrics": null,
+  "reason": "No reviewed Person 2 as-published risk score release"
+}

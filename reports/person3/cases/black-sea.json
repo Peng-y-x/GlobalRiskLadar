@@ -1,0 +1,56 @@
+{
+  "case": {
+    "id": "black-sea",
+    "name": "Black Sea",
+    "start": "2022-02-01",
+    "end_exclusive": "2022-04-01",
+    "assets": [
+      "port:port833",
+      "port:port843",
+      "chokepoint:chokepoint3"
+    ],
+    "coverage": "Descriptive pre-2024 window; formal core not available before 2022-06-28; no GKG or risk scores"
+  },
+  "traffic_sha256": "2f2b448f0067b1f1d213d1d843e65efe8a2e29b2a6208000d8fb4942d515c0bb",
+  "mode": "real traffic only",
+  "scores": "not supplied",
+  "summary": [
+    {
+      "asset_id": "port:port833",
+      "observed_days": 59,
+      "eligible_days": 59,
+      "episodes": []
+    },
+    {
+      "asset_id": "port:port843",
+      "observed_days": 59,
+      "eligible_days": 59,
+      "episodes": [
+        {
+          "onset": "2022-02-26",
+          "confirmation": "2022-02-28",
+          "recovery": null,
+          "decline": 0.47619047619047616,
+          "right_censored": true,
+          "left_censored": false
+        }
+      ]
+    },
+    {
+      "asset_id": "chokepoint:chokepoint3",
+      "observed_days": 59,
+      "eligible_days": 59,
+      "episodes": [
+        {
+          "onset": "2022-03-10",
+          "confirmation": "2022-03-12",
+          "recovery": "2022-03-15",
+          "decline": 0.30834512022630833,
+          "right_censored": false,
+          "left_censored": false,
+          "end_confirmed": "2022-03-21"
+        }
+      ]
+    }
+  ]
+}

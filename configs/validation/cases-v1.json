@@ -1,0 +1,6 @@
+[
+  {"id":"black-sea","name":"Black Sea","start":"2022-02-01","end_exclusive":"2022-04-01","assets":["port:port833","port:port843","chokepoint:chokepoint3"],"coverage":"Descriptive pre-2024 window; formal core not available before 2022-06-28; no GKG or risk scores"},
+  {"id":"red-sea","name":"Red Sea / Bab el-Mandeb","start":"2023-11-01","end_exclusive":"2024-03-01","assets":["chokepoint:chokepoint4"],"coverage":"Spans warm-up and evaluation; GKG case layer scoped to Baltimore; no risk release supplied"},
+  {"id":"baltimore","name":"Baltimore","start":"2024-03-01","end_exclusive":"2024-05-01","assets":["port:port103"],"coverage":"Core and Baltimore GKG window available in Bronze; no scored Silver release supplied"},
+  {"id":"east-gulf-strike","name":"US East / Gulf Coast strike","start":"2024-09-15","end_exclusive":"2024-10-15","assets":["port:port1170","port:port481"],"coverage":"Core 2024 available; no GKG outside Baltimore; short disruption may not satisfy smoothing rule"}
+]

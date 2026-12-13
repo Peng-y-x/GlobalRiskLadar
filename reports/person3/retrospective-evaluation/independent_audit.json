@@ -1,0 +1,9 @@
+{
+  "method": "independent reverse cell-to-asset join and simple rolling-day count; comparison to exported exposure rows",
+  "supported_2024": 218,
+  "max_prior_days": 217,
+  "max_abs_difference": 0.0,
+  "threshold_available_2024": 0,
+  "all_primary_thresholds_null": true,
+  "assertions": "passed"
+}

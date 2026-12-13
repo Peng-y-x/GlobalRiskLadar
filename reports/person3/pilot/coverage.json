@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "port",
+    "day": "2024-03-25",
+    "count": 2071,
+    "distinct_assets": 2071,
+    "provider_null": 0,
+    "reported_zero": 925
+  },
+  {
+    "kind": "port",
+    "day": "2024-03-26",
+    "count": 2071,
+    "distinct_assets": 2071,
+    "provider_null": 0,
+    "reported_zero": 979
+  },
+  {
+    "kind": "chokepoint",
+    "day": "2024-03-25",
+    "count": 28,
+    "distinct_assets": 28,
+    "provider_null": 0,
+    "reported_zero": 1
+  },
+  {
+    "kind": "chokepoint",
+    "day": "2024-03-26",
+    "count": 28,
+    "distinct_assets": 28,
+    "provider_null": 0,
+    "reported_zero": 1
+  }
+]

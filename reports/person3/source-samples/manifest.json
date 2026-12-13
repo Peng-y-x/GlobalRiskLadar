@@ -1,0 +1,90 @@
+{
+  "mode": "real source sample",
+  "attribution": "IMF PortWatch / UN Global Platform",
+  "receipts": [
+    {
+      "name": "port-asset.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_ports_database/FeatureServer/0/query?where=portid+%3D+%27port1325%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "4dd3bd3894a3c77dc97ee553eb22dff0773f7e0829f51fdfb75d743987295e98",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-asset-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_ports_database/FeatureServer/0?f=json",
+      "sha256": "1174f3a01aa8c6d43275ecfa03522f6f540183653ff68e6d4d00afa6cebb6a1f",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-traffic-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0?f=json",
+      "sha256": "d74f13617adcb1736313d9ec2941581748780dbf11b81d991e06fb8e8aadccfd",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-count-25.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-26+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "a0251e9396ee777824cdc2336a3a81a12dcdd9d6b8b34cd3deb17566866c84a0",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-count-26.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-26+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "c6a4751b595862932db79f067ea16d1d1d0a8af14149eaedcbf47b56d8a45bfb",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-count-27.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-27+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-28+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "c6a4751b595862932db79f067ea16d1d1d0a8af14149eaedcbf47b56d8a45bfb",
+      "status": "retrieved"
+    },
+    {
+      "name": "port-traffic-sample.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=portid%2Cdate%2Cportcalls&f=json&resultRecordCount=1",
+      "sha256": "6c13b25a83a7b0d676f0d48b95098d4b9da67261ffbc05a76dc0a280ee683ccf",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-asset.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query?where=portid+%3D+%27chokepoint1%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "sha256": "90a548a4117404767bd43c25de1ad440783d0cd987b2ce7b71e33ddc270d2eb7",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-asset-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0?f=json",
+      "sha256": "6cf807730d7b4846b76197299da419ec7d67d1cc130a3515d9a7740c2581588c",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-traffic-metadata.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0?f=json",
+      "sha256": "a13521f49ffc71ff318d700291b76e5511b7aa58ecb183c7d41c10b7464430e1",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-count-25.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-26+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "5602ad3b0c42879392bd704c44054f17546821f62f24d6212ad2617d19594e84",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-count-26.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-26+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "5602ad3b0c42879392bd704c44054f17546821f62f24d6212ad2617d19594e84",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-count-27.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-27+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-28+00%3A00%3A00%27&returnCountOnly=true&f=json",
+      "sha256": "5602ad3b0c42879392bd704c44054f17546821f62f24d6212ad2617d19594e84",
+      "status": "retrieved"
+    },
+    {
+      "name": "chokepoint-traffic-sample.json",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=date+%3E%3D+TIMESTAMP+%272024-03-25+00%3A00%3A00%27+AND+date+%3C+TIMESTAMP+%272024-03-27+00%3A00%3A00%27&outFields=portid%2Cdate%2Cn_total&f=json&resultRecordCount=1",
+      "sha256": "0c3703760858c55df671616b24e4a62dc002d1603bed2c96d7a9ef1116c99a54",
+      "status": "retrieved"
+    }
+  ]
+}

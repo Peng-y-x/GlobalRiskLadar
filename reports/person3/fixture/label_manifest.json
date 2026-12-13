@@ -1,0 +1,16 @@
+{
+  "disruption_rows": 1,
+  "evaluation_window": [
+    "2024-01-01",
+    "2025-01-01"
+  ],
+  "input_hashes": {
+    "/tmp/grr-fixture/assets.jsonl": "db5cf5be135b0a80440edbf3270aa125ea0b987bc6175591410f6dde4f8cc477",
+    "/tmp/grr-fixture/traffic.jsonl": "f6227efa44e53686fdfb1d1b66129e6a8d184252817198354e49806b2b072657",
+    "configs/validation/person3-v1.json": "853eb8f24165126e8907e43461f512ab899de0f6d2691022134ecbd5fe71d642"
+  },
+  "label_rows": 4446,
+  "mode": "fixture",
+  "score_status": "not supplied",
+  "selected_assets": 2
+}

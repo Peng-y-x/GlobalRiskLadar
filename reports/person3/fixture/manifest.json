@@ -1,0 +1,33 @@
+{
+  "disruption_rows": 1,
+  "evaluation_window": [
+    "2024-01-01",
+    "2025-01-01"
+  ],
+  "input_hashes": {
+    "/tmp/grr-fixture/assets.jsonl": "db5cf5be135b0a80440edbf3270aa125ea0b987bc6175591410f6dde4f8cc477",
+    "/tmp/grr-fixture/traffic.jsonl": "f6227efa44e53686fdfb1d1b66129e6a8d184252817198354e49806b2b072657",
+    "configs/validation/person3-v1.json": "853eb8f24165126e8907e43461f512ab899de0f6d2691022134ecbd5fe71d642"
+  },
+  "label_rows": 4446,
+  "mode": "fixture",
+  "outputs": {
+    "alert_match_states.jsonl": "cea1ac5411f7d6b5fe5f4b6f9cb12e2f60b9dbdc1ddfcfc41078c4803fd6b5b9",
+    "alerts.jsonl": "63cacf8457cf62d84f6668ac1dd401af9db6e4fbd2d11ca9bc50df7300693773",
+    "asset_cells.jsonl": "8ed4a2a5cf8c89c5fa3ea9703c99553c18c9d9afe91d61f212ca6ac2d598e91e",
+    "candidates.jsonl": "ce8c34df26f4ed5d10158c88ec91ea61597c05df2820d1df41ade0ca6db30681",
+    "cohort.jsonl": "af16e5eb44f5dd7237bab7be6768a882499885c40f584ab75689b92d25772e84",
+    "common_eligible_days.jsonl": "8a50ca679a42ecd2cb868c79aaa7bd0fce754d13f265459e3dc35074e53cc226",
+    "disruptions.jsonl": "f356e35ff1da18bd9f420bc979f6c41d518cc1c190a15232d56c2750feb0bfa9",
+    "evaluation.jsonl": "24ad25bbfcf7052d06f89819646aa4ac498fc573751ea1e80b25158900cb439f",
+    "exposure.jsonl": "76a85ff3e10036b2d43c3c2a11a0cd62ec930c0c1397f8085ae5c999b948485c",
+    "labels_daily.jsonl": "f7545826ebc28be220db0c5b6cdfc50772d0cc267ebad9059fad559202e9ef76",
+    "matches.jsonl": "5d4b5b730c153a19e4dc52ff7361b75f09e48cb430d5f190a1be1382dccc094f"
+  },
+  "score_hash": "8a57bb09427aada8b11dc9975d1ff879e853c017eb0576e53d024649a9bbf4f4",
+  "score_status": "computed; review pending",
+  "score_variants": [
+    "fixture_core"
+  ],
+  "selected_assets": 2
+}

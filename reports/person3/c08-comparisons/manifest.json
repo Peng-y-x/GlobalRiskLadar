@@ -1,0 +1,29 @@
+{
+  "formal_alerts_enabled": false,
+  "input_hashes": {
+    "../actual_run/input/evidence/cohort/asset_cells.jsonl": "578faa8f4038ed62da5e46748295ec6e7385209a9a5d30362dc2af609b063248",
+    "../actual_run/input/evidence/cohort/cohort.jsonl": "201bc0116435cd0c6f60f031226671f46257df98b3d5adff074222709b5970a4",
+    "../actual_run/input/evidence/real-labels/disruptions.jsonl": "19a01a2c2480d29f2102c7329f2b4bb5dce6973abc14cd7e050eefac031f2a46",
+    "../actual_run/input/evidence/real-labels/labels_daily.jsonl": "0fea8b7c13276d18693e3f5a80c7b6542d49ddd6fce93f3ea58b82c08a0fe5cb",
+    "../actual_run/input/person3_scores.jsonl.gz": "e6d1d21fe63616b17d90e56312d0be65954a7a627ec291d7e85c7c21f99a8564",
+    "../comparisons/input/person3_core_baselines.jsonl.gz": "0e01b4e4214a0e7daecc6ed258f3f3bf27a3ce501458a6e8aa22813d3e577c09",
+    "../comparisons/input/person3_features.jsonl.gz": "048667af1c24f67cf7224379b8c9bc30fcd06610689ec817387743ec27dafe9d",
+    "../comparisons/input/person3_persistence.jsonl.gz": "467e0ddfc9d476cc1076881bd0da730003162ed4b724b687761c453cc8f99437",
+    "configs/validation/c08-comparisons-v1.json": "93ecb1a687311151c78b9378162c13fdea7910525aa9a028abfd3163a3085506",
+    "configs/validation/person3-v1.json": "853eb8f24165126e8907e43461f512ab899de0f6d2691022134ecbd5fe71d642"
+  },
+  "mode": "provisional retrospective real",
+  "output_hashes": {
+    "asset_coverage.csv": "149016811a654ecaec7a48c3d039c8c95c3a545ec5e9469b5aa9862da015ad60",
+    "asset_daily.jsonl.gz": "a9d2a6d335b4ba3ce56d3cda7dc4876e5b1e643fdedf266b0f929b854c3db1ea",
+    "audit.json": "36a3dccca3f91c1f62d355d237b5b72cf5a6ebb40037723fd8f8c03480c7dbac",
+    "common_eligible_asset_days.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "coverage.csv": "bfdd7c4f59bf2cdb832ededb3d5c4e3f4d375f1b7cc61ea628b8c6ac9c87b83a",
+    "episodes.jsonl": "b29ae7075b51e1090d8ecbdbfc08c2bed4d30f4757a6f61eaab7923e7ff04da2",
+    "matched_preperiod_alerts.jsonl": "6b051bffe289791dce63d0eeb848e3aca9500f1b649bb5dda563fc689c197ad7",
+    "matches.jsonl": "525b77773cbce017b2aa90071df88d52340a68c84623a71442678fce30e8e880",
+    "metrics.jsonl": "c6735d3cb1c326f5aec8a3405579e7e2ce80858c56829a3c2593355c60d5599e",
+    "reference_alerts.jsonl": "c656a620f7b2ec6e1069106ad49b363d17deb8e741fa31bff3dc82dc8dc6b9f4",
+    "summary.json": "dae6398c0d260a10095d5d4bbf601b2ca28ef2191f6b8169c13b5c400f255a4d"
+  }
+}

@@ -1,0 +1,20 @@
+test_rank_ties_calendar_future (test_comparisons.ComparisonTests.test_rank_ties_calendar_future) ... ok
+test_sigmoid (test_comparisons.ComparisonTests.test_sigmoid) ... ok
+test_threshold_history_and_neighborhood (test_comparisons.ComparisonTests.test_threshold_history_and_neighborhood) ... ok
+test_cohort (test_validation.TestMethods.test_cohort) ... ok
+test_count_baseline (test_validation.TestMethods.test_count_baseline) ... ok
+test_exact_window_and_followup (test_validation.TestMethods.test_exact_window_and_followup) ... ok
+test_label_future_injection (test_validation.TestMethods.test_label_future_injection) ... ok
+test_labels (test_validation.TestMethods.test_labels) ... ok
+test_mapping (test_validation.TestMethods.test_mapping) ... ok
+test_matching (test_validation.TestMethods.test_matching) ... ok
+test_repeated_crossing (test_validation.TestMethods.test_repeated_crossing) ... ok
+test_strict_and_leap (test_validation.TestMethods.test_strict_and_leap) ... ok
+test_support (test_validation.TestMethods.test_support) ... ok
+test_threshold_future (test_validation.TestMethods.test_threshold_future) ... ok
+test_unknown_and_censor (test_validation.TestMethods.test_unknown_and_censor) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.669s
+
+OK
