@@ -1,5 +1,7 @@
 # Global Risk Radar
 
+**[2026 calibration data and team handoff](docs/handoffs/calibration-2026-12-14.md)** · Read the verified 189-day Events and Mentions history on Dataproc, then use the separate December 14 live index. Person 2 owns the scoring snapshots. The frozen 2024 evaluation and benchmark replays stay separate.
+
 Use `main` for the 2024 evaluation and live GDELT ingestion. This repository contains the code, data contracts, verification results and team instructions. The Bronze tables, full release index and Spark dependencies are on **NYU Dataproc HDFS**. Sign in with your own course account to read them.
 
 **Shared Kafka v2** · Sign in to the NYU Dataproc master and run `python3 role_a/shared_yarn.py --source replay-a09` for a bounded read on YARN. Use `python3 role_a/shared_yarn.py` for live Events and Mentions. See the [Kafka guide](role_a/KAFKA.md) for personal certificates, client settings, checkpoint paths, replay runs and recovery evidence. The old loopback mirror has been retired.
