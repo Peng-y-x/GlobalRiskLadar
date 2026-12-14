@@ -1,0 +1,29 @@
+{
+  "dataset": "b06-daily-v1",
+  "mode": "fixture",
+  "start": "2026-11-28T00:00:00Z",
+  "end": "2026-11-29T00:00:00Z",
+  "cutoff": "2026-11-29T00:15:00Z",
+  "keys": [
+    [
+      "handbook",
+      "country:GB",
+      "2026-11-28"
+    ],
+    [
+      "shared-document",
+      "country:GB",
+      "2026-11-28"
+    ]
+  ],
+  "files": {
+    "tests/fixtures/b06/handbook/coverage.json": "2a8f4af49e58d59f6f2fe64005cc9684d3d55f23064b1902abf7ed314d05221a",
+    "tests/fixtures/b06/handbook/events.jsonl": "64e72e570418ecd32600c201c6f3397a6b8dac7d73a71412e29dc6888f398679",
+    "tests/fixtures/b06/handbook/expected.json": "5bb2d9d091c896f19598a07a326100175d74f15c526e7ee2baa0b35075c6d8f5",
+    "tests/fixtures/b06/handbook/mentions.jsonl": "55ef7ffd5ba9441b4b4a8b5c7d8d7f5c87c6f4c3c70a51e36518f09ed509d21c",
+    "tests/fixtures/b06/shared-document/coverage.json": "2a8f4af49e58d59f6f2fe64005cc9684d3d55f23064b1902abf7ed314d05221a",
+    "tests/fixtures/b06/shared-document/events.jsonl": "64e72e570418ecd32600c201c6f3397a6b8dac7d73a71412e29dc6888f398679",
+    "tests/fixtures/b06/shared-document/expected.json": "200d613ebf338881610068efa29f02fbab80a535a33eebe060e0b3fe5a92e021",
+    "tests/fixtures/b06/shared-document/mentions.jsonl": "1c2b8f0494adc181dc4a49bdee21b60d52ec69b98fea5da37eaea70d4900abd1"
+  }
+}

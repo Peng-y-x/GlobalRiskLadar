@@ -14,7 +14,7 @@ Use `main` for the 2024 evaluation and live GDELT ingestion. This repository con
 |---|---|---|
 | Person 2 · Parsing and scoring | [Read historical Bronze](role_a/HANDOFF.md). For live input choose [Kafka](role_a/KAFKA.md) or [published Delta](role_a/LIVE.md). Use the [Bronze field definitions](role_a/HANDOFF.md#bronze-v1-fields) for both. | Two `CONSUMER_OK` lines, `LIVE_CONSUMER_OK` with YARN IDs, and `SHARED_YARN_OK` with your own output path. Then share Silver paths and eligible scoring dates. |
 | Person 3 · PortWatch validation | Check [coverage and gaps](role_a/COVERAGE.md) and [excluded dates](role_a/formal/closeout/excluded.csv). Start with March 25–26, 2024 UTC. | Agreed evaluation dates, missing-data policy and Baltimore case window. |
-| Person 4 · Dashboard and benchmarks | Follow the [recorded replay audit](role_a/HANDOFF.md) and review [live run evidence](role_a/live-verification.json) and the [SQL schema](role_a/001_namespaces.sql). | `PORTABLE_STREAM_OK`, environment versions and which results came from live tests. |
+| Person 4 · Dashboard and benchmarks | [Run the local D01 fixture dashboard](dashboard/README.md). Follow the [recorded replay audit](role_a/HANDOFF.md) and review [live run evidence](role_a/live-verification.json) and the [SQL schema](role_a/001_namespaces.sql). | `PORTABLE_STREAM_OK`, environment versions and which results came from live tests. |
 | Person 1 · Ingestion and recovery | Maintain the [historical pipeline](role_a/formal/README.md), [live writer](role_a/LIVE.md) and [recovery tests](role_a/RECOVERY.md). | Published manifests, read checks and [access status](role_a/access-matrix.csv). |
 
 ## First read on Dataproc

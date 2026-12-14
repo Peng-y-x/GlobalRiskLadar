@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="535" viewBox="0 0 1040 535" font-family="Arial,sans-serif" fill="#153451"><rect width="1040" height="535" rx="15" fill="#f4f8fb"/>
+<text x="34" y="43" font-size="26" font-weight="700">NYU Dataproc   /   March 25 GKG article mapping</text>
+<text x="34" y="75" font-size="17" font-weight="400">Median seconds · range across 3 measured trials per configuration · one warm-up excluded</text>
+<text x="34" y="119" font-size="21" font-weight="700">Strong scaling</text>
+<text x="795" y="119" font-size="19" font-weight="700">1.55× speedup</text>
+<text x="34" y="167" font-size="17" font-weight="400">1 executor   ·   1.552 GB</text>
+<rect x="268" y="145" width="465.8148309029639" height="28" rx="4" fill="#497195"/>
+<text x="768" y="167" font-size="17" font-weight="400">10.35 s   (10.32–10.47)</text>
+<text x="34" y="218" font-size="17" font-weight="400">2 executors   ·   1.552 GB</text>
+<rect x="268" y="196" width="301.13636509515345" height="28" rx="4" fill="#047a73"/>
+<text x="768" y="218" font-size="17" font-weight="400">6.69 s   (6.56–7.65)</text>
+<text x="34" y="293" font-size="21" font-weight="700">Approximate weak scaling</text>
+<text x="795" y="293" font-size="19" font-weight="700">127.0% time ratio</text>
+<text x="34" y="341" font-size="17" font-weight="400">1 executor   ·   0.755 GB</text>
+<rect x="268" y="319" width="382.58368894457817" height="28" rx="4" fill="#497195"/>
+<text x="768" y="341" font-size="17" font-weight="400">8.50 s   (8.42–8.74)</text>
+<text x="34" y="392" font-size="17" font-weight="400">2 executors   ·   1.552 GB</text>
+<rect x="268" y="370" width="301.13636509515345" height="28" rx="4" fill="#047a73"/>
+<text x="768" y="392" font-size="17" font-weight="400">6.69 s   (6.56–7.65)</text>
+<text x="34" y="465" font-size="16" font-weight="400">Compressed file sizes. The two-executor run is shared by both comparisons. Each executor used one core.</text>
+<text x="34" y="495" font-size="16" font-weight="400">Rows per executor grew 2.92% in the weak test. Shared-cluster load and cache state were uncontrolled.</text></svg>

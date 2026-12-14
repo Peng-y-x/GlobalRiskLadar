@@ -1,0 +1,61 @@
+{
+  "date": "2024-03-25",
+  "started": "2026-12-14T18:14:55.149119+00:00",
+  "engine": "2.0.1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "threads": 4,
+  "memory": "4GB",
+  "ram_bytes": 25769803776,
+  "free_bytes": 69670948864,
+  "cache": "uncontrolled",
+  "tolerance": 1e-09,
+  "validation_manifest": "fb662bf6c20f3848d9d14d088285eb77488873e461ffdfc1e1b44f9fdb1d2511",
+  "inventory": "0dc2269d73ce4fd151338e77766fb2675b57120d273742cc0be87253f6b7e9a6",
+  "runner": "a64a7662a46cc1f5d343ca7459b4dffd0bff56922ac44e26fe9be8a3f0f2f83d",
+  "source_application": "application_1788279331828_16692",
+  "limits": [
+    "W3 uses shared parsed assignments",
+    "W4 reuses prior persistence mean, SD and count",
+    "Annual threshold computation excluded"
+  ],
+  "inputs": {
+    "associations": {
+      "rows": 406745,
+      "parquet_bytes": 79352837
+    },
+    "core": {
+      "rows": 508782,
+      "parquet_bytes": 100749499
+    },
+    "core_baselines": {
+      "rows": 18888,
+      "parquet_bytes": 2901123
+    },
+    "coverage": {
+      "rows": 10383,
+      "parquet_bytes": 84703
+    },
+    "features": {
+      "rows": 410517,
+      "parquet_bytes": 71716961
+    },
+    "gkg": {
+      "rows": 151247,
+      "parquet_bytes": 1551577916
+    },
+    "persistence_baselines": {
+      "rows": 4722,
+      "parquet_bytes": 950097
+    },
+    "risk_scores": {
+      "rows": 9444,
+      "parquet_bytes": 1362153
+    }
+  },
+  "queries": {
+    "w2": "a3db60cc3c7f46bdc3608421de1b0bd990caedec3e56571ac2742f2ae32e6eab",
+    "w3": "ba92163fa08d11913f4439a9f1c13436a7c5f1661ba2481db7f50b6a4a545034",
+    "w4": "3e784570147ba33ea3d1d6e683b687fc72a4ffbf5da8a7f189f4d2dc0c60d960"
+  }
+}

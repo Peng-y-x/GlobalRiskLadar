@@ -1,0 +1,14 @@
+{
+  "workload": "W2",
+  "engine": "python-reference",
+  "input_manifest": "b06.json",
+  "input_sha256": "392af7303aa8de187f39b9b184d0a9c0ebbdb7b05b647d119cacec13c7cfd8a0",
+  "run_id": "auto",
+  "workers": 1,
+  "threads": 1,
+  "memory_limit_mib": null,
+  "cache": "uncontrolled",
+  "repetitions": 3,
+  "timeout_s": 30,
+  "absolute_tolerance": 1e-09
+}
