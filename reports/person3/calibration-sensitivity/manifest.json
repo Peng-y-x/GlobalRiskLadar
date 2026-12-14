@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "actual_run/input/evidence/cohort/cohort.jsonl": "201bc0116435cd0c6f60f031226671f46257df98b3d5adff074222709b5970a4",
+    "actual_run/input/evidence/real-labels/disruptions.jsonl": "19a01a2c2480d29f2102c7329f2b4bb5dce6973abc14cd7e050eefac031f2a46",
+    "actual_run/input/evidence/real-labels/labels_daily.jsonl": "0fea8b7c13276d18693e3f5a80c7b6542d49ddd6fce93f3ea58b82c08a0fe5cb",
+    "comparisons/results_final/asset_daily.jsonl.gz": "a9d2a6d335b4ba3ce56d3cda7dc4876e5b1e643fdedf266b0f929b854c3db1ea",
+    "comparisons/results_final/summary.json": "dae6398c0d260a10095d5d4bbf601b2ca28ef2191f6b8169c13b5c400f255a4d"
+  },
+  "output_sha256": {
+    "asset_coverage.csv": "421a010d1226c3922a93cf469bedb0fcbf100529b0e1b798b80c621ecc1c3379",
+    "coverage.csv": "ccf68c136282897733e19f339fdff493786f06f503de4009719d8babb141a53f",
+    "episodes.jsonl": "cf589357a39597f4d2ef3b9702606ebeb0ff78ff597c5cc237da10248d653b9a",
+    "matches.jsonl": "cfaeec1ffe0adad1ad30931602715471c0ed15b0b852bdba1c5d0063e187a652",
+    "metrics.jsonl": "5844e81c1bf7b5534a23bf6a5a6f6afbdc11633859a7ae367e212d20da470e97",
+    "reference_alerts.jsonl": "de369e1d3e796b131c188970b75502e892c7afbc28d58b79ed56511e700c3c28",
+    "summary.json": "07df83f3ecae7e46e1160e78a89549c63bdf9a74ac5b906921195f2d63217b4b"
+  },
+  "source_script_sha256": "587b486d6095b9efcbdf261f18e214c1e04accaed674f65b012cd33d4223e20b"
+}
