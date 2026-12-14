@@ -1,0 +1,175 @@
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "core"}
+{"denominator": 0.0, "estimate": null, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "core"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 4, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "core"}
+{"denominator": 0.2026009582477755, "estimate": 19.743243243243242, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 4, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "core"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 4, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "core"}
+{"denominator": 0.3668720054757016, "estimate": 10.902985074626866, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 4, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "core"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 5, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "core"}
+{"denominator": 0.4490075290896646, "estimate": 11.135670731707316, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 5, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "core"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 5, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "core"}
+{"denominator": 0.5311430527036276, "estimate": 9.413659793814434, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 5, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "core"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "drop_V"}
+{"denominator": 0.0, "estimate": null, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "drop_V"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 4, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "drop_V"}
+{"denominator": 0.2026009582477755, "estimate": 19.743243243243242, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 4, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "drop_V"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 4, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "drop_V"}
+{"denominator": 0.3668720054757016, "estimate": 10.902985074626866, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 4, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "drop_V"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 5, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "drop_V"}
+{"denominator": 0.4490075290896646, "estimate": 11.135670731707316, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 5, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "drop_V"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 5, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "drop_V"}
+{"denominator": 0.5311430527036276, "estimate": 9.413659793814434, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 5, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "drop_V"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "drop_S"}
+{"denominator": 0.0, "estimate": null, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "drop_S"}
+{"denominator": 3, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 3, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "drop_S"}
+{"denominator": 0.2026009582477755, "estimate": 14.807432432432433, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 3, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "drop_S"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 4, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "drop_S"}
+{"denominator": 0.3668720054757016, "estimate": 10.902985074626866, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 4, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "drop_S"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 5, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "drop_S"}
+{"denominator": 0.4490075290896646, "estimate": 11.135670731707316, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 5, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "drop_S"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 5, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "drop_S"}
+{"denominator": 0.5311430527036276, "estimate": 9.413659793814434, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 5, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "drop_S"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "drop_T"}
+{"denominator": 0.0, "estimate": null, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "drop_T"}
+{"denominator": 2, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 2, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "drop_T"}
+{"denominator": 0.2026009582477755, "estimate": 9.871621621621621, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 2, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "drop_T"}
+{"denominator": 2, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 2, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "drop_T"}
+{"denominator": 0.3668720054757016, "estimate": 5.451492537313433, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 2, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "drop_T"}
+{"denominator": 3, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 3, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "drop_T"}
+{"denominator": 0.4490075290896646, "estimate": 6.6814024390243905, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 3, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "drop_T"}
+{"denominator": 3, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 3, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "drop_T"}
+{"denominator": 0.5311430527036276, "estimate": 5.648195876288661, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 3, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "drop_T"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "drop_P"}
+{"denominator": 6, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "drop_P"}
+{"denominator": 0.9691991786447639, "estimate": 6.190677966101695, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "drop_P"}
+{"denominator": 6, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "drop_P"}
+{"denominator": 0.971937029431896, "estimate": 6.173239436619718, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "drop_P"}
+{"denominator": 6, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "drop_P"}
+{"denominator": 0.9856262833675564, "estimate": 6.0875, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "drop_P"}
+{"denominator": 6, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "drop_P"}
+{"denominator": 0.9856262833675564, "estimate": 6.0875, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "drop_P"}
+{"denominator": 6, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "drop_P"}
+{"denominator": 0.9856262833675564, "estimate": 6.0875, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 6, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "drop_P"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 0, "variant": "count_rank"}
+{"denominator": 4, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 4, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": null, "q3": null, "variant": "count_rank"}
+{"denominator": 1.2621492128678986, "estimate": 3.1691973969631237, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 4, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 0, "variant": "count_rank"}
+{"denominator": 5, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 5, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": null, "q3": null, "variant": "count_rank"}
+{"denominator": 2.2559890485968515, "estimate": 2.2163228155339807, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 5, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 0, "variant": "count_rank"}
+{"denominator": 7, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 7, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": null, "q3": null, "variant": "count_rank"}
+{"denominator": 2.622861054072553, "estimate": 2.6688413361169103, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 7, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 0, "variant": "count_rank"}
+{"denominator": 7, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 7, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": null, "q3": null, "variant": "count_rank"}
+{"denominator": 2.7871321013004793, "estimate": 2.511542239685658, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 7, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 0, "variant": "count_rank"}
+{"denominator": 8, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 8, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": null, "q3": null, "variant": "count_rank"}
+{"denominator": 2.951403148528405, "estimate": 2.710575139146568, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 8, "variant": "count_rank"}
+{"denominator": 0, "estimate": null, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "count_rank"}
+{"denominator": 1, "estimate": 1.0, "metric": "disruption_recall", "min_prior_days": 300, "numerator": 1, "variant": "neighborhood_count"}
+{"denominator": 21, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 300, "numerator": 21, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 14, "metric": "median_lead_days", "min_prior_days": 300, "numerator": null, "q1": 14, "q3": 14, "variant": "neighborhood_count"}
+{"denominator": 10.08624229979466, "estimate": 2.082043973941368, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 300, "numerator": 21, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 0.0, "metric": "concurrent_detection", "min_prior_days": 300, "numerator": 0, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 1.0, "metric": "disruption_recall", "min_prior_days": 180, "numerator": 1, "variant": "neighborhood_count"}
+{"denominator": 22, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 180, "numerator": 22, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 14, "metric": "median_lead_days", "min_prior_days": 180, "numerator": null, "q1": 14, "q3": 14, "variant": "neighborhood_count"}
+{"denominator": 10.806297056810404, "estimate": 2.035850012667849, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 180, "numerator": 22, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 0.0, "metric": "concurrent_detection", "min_prior_days": 180, "numerator": 0, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 1.0, "metric": "disruption_recall", "min_prior_days": 120, "numerator": 1, "variant": "neighborhood_count"}
+{"denominator": 24, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 120, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 14, "metric": "median_lead_days", "min_prior_days": 120, "numerator": null, "q1": 14, "q3": 14, "variant": "neighborhood_count"}
+{"denominator": 11.252566735112936, "estimate": 2.1328467153284674, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 120, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 0.0, "metric": "concurrent_detection", "min_prior_days": 120, "numerator": 0, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 1.0, "metric": "disruption_recall", "min_prior_days": 90, "numerator": 1, "variant": "neighborhood_count"}
+{"denominator": 24, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 90, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 14, "metric": "median_lead_days", "min_prior_days": 90, "numerator": null, "q1": 14, "q3": 14, "variant": "neighborhood_count"}
+{"denominator": 11.58110882956879, "estimate": 2.0723404255319147, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 90, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 0.0, "metric": "concurrent_detection", "min_prior_days": 90, "numerator": 0, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 1.0, "metric": "disruption_recall", "min_prior_days": 60, "numerator": 1, "variant": "neighborhood_count"}
+{"denominator": 24, "estimate": 1.0, "metric": "unmatched_alert_fraction", "min_prior_days": 60, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 14, "metric": "median_lead_days", "min_prior_days": 60, "numerator": null, "q1": 14, "q3": 14, "variant": "neighborhood_count"}
+{"denominator": 11.852156057494867, "estimate": 2.0249480249480247, "metric": "episodes_per_eligible_asset_year", "min_prior_days": 60, "numerator": 24, "variant": "neighborhood_count"}
+{"denominator": 1, "estimate": 0.0, "metric": "concurrent_detection", "min_prior_days": 60, "numerator": 0, "variant": "neighborhood_count"}
