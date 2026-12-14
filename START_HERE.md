@@ -1,4 +1,4 @@
-> Latest live update, December 12: shared-v2 migration and two fresh-data checkpoint cycles passed. See [current v2 verification](docs/parsing-scoring/SHARED_KAFKA_V2.md). The stale-v1 observations below are historical; current calibration and team approvals remain separate gates. The review branch and draft pull request are authorized; merging and canonical serving publication remain subject to team approval.
+> December 14 update · [2026 Bronze calibration inputs and verification](docs/handoffs/calibration-2026-12-14.md) are available on NYU Dataproc. The [shared-v2 transport](docs/parsing-scoring/SHARED_KAFKA_V2.md) and the historical evaluation have separate checks. Snapshot readiness and team approvals remain open.
 
 # Global Risk Radar — parsing and scoring
 
@@ -12,7 +12,7 @@ This branch is prepared for a draft pull request and teammate review. A branch p
 - **Parser and scoring tests pass.** The latest pre-push validation is recorded in [push readiness](docs/parsing-scoring/PUSH_READINESS.md). Earlier ticket documents retain their dated test counts.
 - **Shared-v2 Kafka and private parsing are verified:** 2 complete cycles, 180,000 unique records, no quarantine or duplicates. See [current v2 execution](docs/parsing-scoring/SHARED_KAFKA_V2.md).
 - **Fresh live delivery has resumed:** the private parser matched canonical source digests through `live-20261212193000`. The old v1 endpoint is retired.
-- **Live calibration remains missing:** no complete current coverage or current same-slot baseline registry was supplied. Historical 2022–2024 data does not fill the required 2026 window. Scores remain provisional and formal alerts disabled.
+- **Live calibration inputs are available.** Person 1 supplied 189 complete Events and Mentions days from June 8 through December 13, 2026. Person 2 must verify the private Silver inputs, valid history per UTC slot and current snapshot registry. Scores remain provisional and formal alerts disabled.
 - **Team review remains open:** methodology/geography decisions, GKG theme approval and teammate acceptance are not established by passing implementation tests.
 
 ## Set up and review
