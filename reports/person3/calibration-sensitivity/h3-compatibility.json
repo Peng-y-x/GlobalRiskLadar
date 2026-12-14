@@ -1,0 +1,128 @@
+{
+  "all_asset_centroids_equal": true,
+  "person2": {
+    "added_pairs": 0,
+    "all_score_ids_valid_r4": true,
+    "assets": 53,
+    "fixtures": [
+      {
+        "cell": "8428309ffffffff",
+        "lat": 37.775,
+        "lon": -122.418,
+        "name": "san_francisco"
+      },
+      {
+        "cell": "847eb57ffffffff",
+        "lat": 0,
+        "lon": 180,
+        "name": "antimeridian_pos"
+      },
+      {
+        "cell": "847eb57ffffffff",
+        "lat": 0,
+        "lon": -180,
+        "name": "antimeridian_neg"
+      },
+      {
+        "cell": "8403263ffffffff",
+        "lat": 90,
+        "lon": 0,
+        "name": "north_pole"
+      },
+      {
+        "cell": "84f2939ffffffff",
+        "lat": -90,
+        "lon": 0,
+        "name": "south_pole"
+      },
+      {
+        "cell": "84754a9ffffffff",
+        "lat": 0,
+        "lon": 0,
+        "name": "zero"
+      },
+      {
+        "cell": "846520dffffffff",
+        "lat": 1.264,
+        "lon": 103.82,
+        "name": "singapore"
+      }
+    ],
+    "mapped_pairs": 2333,
+    "max_distance_delta": 4.860112312599085e-12,
+    "max_weight_delta": 4.007905118896815e-14,
+    "missing_pairs": 0,
+    "original_pair_keys_match": true,
+    "original_pairs": 2333,
+    "roundtrip_count": 2300,
+    "roundtrip_total": 2300,
+    "runtime": {
+      "c": "4.5.0",
+      "python": "4.5.1"
+    },
+    "unique_score_cells": 382
+  },
+  "person3": {
+    "added_pairs": 0,
+    "all_score_ids_valid_r4": true,
+    "assets": 53,
+    "fixtures": [
+      {
+        "cell": "8428309ffffffff",
+        "lat": 37.775,
+        "lon": -122.418,
+        "name": "san_francisco"
+      },
+      {
+        "cell": "847eb57ffffffff",
+        "lat": 0,
+        "lon": 180,
+        "name": "antimeridian_pos"
+      },
+      {
+        "cell": "847eb57ffffffff",
+        "lat": 0,
+        "lon": -180,
+        "name": "antimeridian_neg"
+      },
+      {
+        "cell": "8403263ffffffff",
+        "lat": 90,
+        "lon": 0,
+        "name": "north_pole"
+      },
+      {
+        "cell": "84f2939ffffffff",
+        "lat": -90,
+        "lon": 0,
+        "name": "south_pole"
+      },
+      {
+        "cell": "84754a9ffffffff",
+        "lat": 0,
+        "lon": 0,
+        "name": "zero"
+      },
+      {
+        "cell": "846520dffffffff",
+        "lat": 1.264,
+        "lon": 103.82,
+        "name": "singapore"
+      }
+    ],
+    "mapped_pairs": 2333,
+    "max_distance_delta": 0.0,
+    "max_weight_delta": 0.0,
+    "missing_pairs": 0,
+    "original_pair_keys_match": true,
+    "original_pairs": 2333,
+    "roundtrip_count": 2300,
+    "roundtrip_total": 2300,
+    "runtime": {
+      "c": "4.3.0",
+      "python": "4.3.1"
+    },
+    "unique_score_cells": 382
+  },
+  "shared_fixture_ids_equal": true
+}
