@@ -1,9 +1,10 @@
 import os
 from pathlib import Path
 import sys
-sys.path.insert(0,'dashboard')
+dashboard = Path("dashboard").resolve()
+sys.path.insert(0, str(dashboard))
 from streamlit.testing.v1 import AppTest
-app=AppTest.from_file('dashboard/app.py',default_timeout=45)
+app = AppTest.from_file(str(dashboard / "app.py"), default_timeout=45)
 def check():
     app.run()
     if app.exception or app.error:
