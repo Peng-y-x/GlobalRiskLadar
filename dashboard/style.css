@@ -1,0 +1,58 @@
+[data-testid="stHeader"] {display:none}
+.stApp {background:#f5f7fb;color:#14273f}
+.stMainBlockContainer {max-width:1290px;padding:1.4rem 3.3rem 3rem}
+.stMainBlockContainer [data-testid="stVerticalBlock"] {gap:.85rem}
+[data-testid="stWidgetLabel"] p {font-size:13px;font-weight:600;color:#455872}
+[data-baseweb="select"]>div,[data-baseweb="input"] {background:white;border-color:#d5dfe9}
+.st-key-views button {min-height:42px !important;background:white !important;border-color:#d9e1ea !important;padding:.65rem .3rem !important}
+.st-key-views button p {font-weight:600;font-size:15px;color:#53657b}
+.st-key-views button[aria-checked=true],.st-key-views button[kind*=Active] {background:#244fc5 !important;border-color:#244fc5 !important}
+.st-key-views button[aria-checked=true] p,.st-key-views button[kind*=Active] p {color:white}
+.st-key-views button:hover {background:#e6edff !important}
+.st-key-views button:hover p {color:#193782}
+.hero,.bar,.strip,.legend,.track {display:flex;align-items:center}
+.hero,.bar,.track {justify-content:space-between;gap:1rem}
+.hero {background:linear-gradient(115deg,#10253e,#163963);border-radius:15px;padding:23px 28px;color:white;position:relative;overflow:hidden;flex-wrap:wrap}
+.hero .bar,.hero aside {position:relative}
+.hero aside {text-align:right}
+.hero strong {display:block;font-size:26px;letter-spacing:-.8px;line-height:1.2}
+.hero small {color:#cee0f1;font-size:13px;display:block;margin-top:5px}
+.hero span,.tag {display:inline-block;border-radius:5px;letter-spacing:1.2px;font-size:11px;font-weight:750;padding:4px 9px}
+.hero span {background:#ffdf9f;color:#633900}
+.hero .rings {position:absolute;left:59%;top:-83px;opacity:.24}
+.card,.strip {background:white;border:1px solid #dbe3ed;border-radius:13px;box-shadow:0 2px 4px #1b305005}
+.card {padding:20px 24px}
+.card .bar {flex-wrap:wrap}
+.strip {display:grid;grid-template-columns:repeat(4,1fr);padding:16px 0;gap:12px 0}
+.strip>div {padding:0 23px;border-left:1px solid #dde4ed}
+.strip>div:first-child {border:0}
+.strip b {display:block;font-size:28px;letter-spacing:-.8px;font-weight:650;line-height:1.3;margin:3px 0}
+.strip small,.note {display:block;color:#576a80;font-size:13px}
+.strip label,.eyebrow {color:#53677e;font-size:11px;font-weight:700;letter-spacing:1.15px;text-transform:uppercase}
+.head {font-size:20px;letter-spacing:-.45px;font-weight:650}
+.legend {gap:18px;flex-wrap:wrap;font-size:13px;color:#40546e}
+.legend i {vertical-align:middle;display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.plot {margin:15px 0;overflow:auto}
+.plot img {display:block;min-width:690px}
+.tag {background:#e4f5f0;color:#09655f;text-transform:uppercase}
+.tag.warn {background:#fff1d7;color:#854512}
+.track {gap:10px;margin-top:12px;align-items:baseline;flex-wrap:wrap}
+.path {display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.path img {display:block}
+.rule {height:1px;background:#e1e8f0;margin:16px 0}
+.stButton button {border-color:#c5d4ed;color:#204eba;background:white;font-weight:600}
+@media(max-width:760px){
+ .stMainBlockContainer {padding:1rem}
+ .hero {padding:18px}
+ .hero strong {font-size:21px}
+ .hero aside {text-align:left}
+ .strip {grid-template-columns:1fr 1fr}
+ .strip>div {padding:0 12px}
+ .path {grid-template-columns:1fr}
+ .card {padding:14px}
+ .st-key-views button p {font-size:13px}
+}
+
+.plot img,.path img {width:100%}
+.hero .radar {width:45px;height:45px}
+.hero .rings {width:280px}

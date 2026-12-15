@@ -1,0 +1,49 @@
+{
+  "trials": {
+    "1-2": {
+      "median": 8.50185975432396,
+      "low": 8.420703077688813,
+      "high": 8.735608395189047,
+      "hosts": [
+        1,
+        1,
+        1
+      ],
+      "app": "application_1788279331828_16832",
+      "rows": 73480,
+      "compressed_bytes": 754545687,
+      "repetitions": 3
+    },
+    "1-4": {
+      "median": 10.35144068673253,
+      "low": 10.315536407753825,
+      "high": 10.474975369870663,
+      "hosts": [
+        1,
+        1,
+        1
+      ],
+      "app": "application_1788279331828_16833",
+      "rows": 151247,
+      "compressed_bytes": 1551577916,
+      "repetitions": 3
+    },
+    "2-4": {
+      "median": 6.691919224336743,
+      "low": 6.56093411706388,
+      "high": 7.650132769718766,
+      "hosts": [
+        2,
+        2,
+        2
+      ],
+      "app": "application_1788279331828_16835",
+      "rows": 151247,
+      "compressed_bytes": 1551577916,
+      "repetitions": 3
+    }
+  },
+  "executor_speedup": 1.5468567894673735,
+  "executor_efficiency": 0.7734283947336867,
+  "approximate_weak_efficiency": 1.2704665835482503
+}

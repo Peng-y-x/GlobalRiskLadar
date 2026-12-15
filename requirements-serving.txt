@@ -1,0 +1,2 @@
+-r requirements-dashboard.txt
+psycopg[binary]==3.2.13

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Global Risk Radar D04 local evidence v1",
+  "oneOf": [
+    {"$ref":"#/$defs/manifest"},
+    {"$ref":"#/$defs/iteration"},
+    {"$ref":"#/$defs/summary"}
+  ],
+  "$defs": {
+    "hash": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "manifest": {
+      "type":"object",
+      "required":["schema","run_id","config","config_sha256","input","input_bytes","input_rows","environment","cost","purpose","created_utc"],
+      "properties":{
+        "schema":{"const":"grr.benchmark.v1"},
+        "config_sha256":{"$ref":"#/$defs/hash"},
+        "config":{"type":"object","required":["workload","engine","workers","threads","memory_limit_mib","cache","repetitions","timeout_s","absolute_tolerance","input_sha256"]},
+        "input":{"type":"object","required":["files","keys","mode","start","end","cutoff"]},
+        "input_bytes":{"type":"integer","minimum":1},
+        "input_rows":{"type":"integer","minimum":1},
+        "environment":{"type":"object","required":["system","arch","ram_bytes","logical_cpus","git_head","code_sha256","python","packages","file_hashes"]},
+        "cost":{"type":"object","required":["currency","total"]}
+      }
+    },
+    "iteration": {
+      "type":"object",
+      "required":["run_id","workload","engine","iteration","warmup","status","validated","censored","reason","observed_wall_s","phase_s","output_sha256","output_keys","output_rows","cpu_user_s","cpu_system_s","peak_rss_bytes","spill_bytes","shuffle_bytes"],
+      "properties":{
+        "iteration":{"type":"integer","minimum":0},
+        "warmup":{"type":"boolean"},
+        "observed_wall_s":{"type":"number","minimum":0},
+        "status":{"enum":["ok","timeout","failed"]}
+      },
+      "if":{"properties":{"status":{"const":"ok"}}},
+      "then":{"properties":{
+        "validated":{"const":true},"censored":{"const":false},
+        "phase_s":{"type":"object","required":["setup","network","staging","parse","compute","validation","export","commit"]},
+        "output_sha256":{"$ref":"#/$defs/hash"},
+        "output_rows":{"type":"integer","minimum":1}
+      }},
+      "else":{"properties":{"validated":{"const":false},"reason":{"type":"string"}}}
+    },
+    "summary": {
+      "type":"object",
+      "required":["run_id","valid","timed_attempts","failed","timeouts","compute_s","wall_s"],
+      "properties":{"valid":{"type":"boolean"},"timed_attempts":{"type":"integer","minimum":0}},
+      "if":{"properties":{"valid":{"const":false}}},
+      "then":{"properties":{"compute_s":{"type":"null"},"wall_s":{"type":"null"}}}
+    }
+  }
+}
